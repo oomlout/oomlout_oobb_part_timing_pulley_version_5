@@ -1,0 +1,18 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.dependencies/
+temporary/
+*.pyc
+
+# Catalogue caches and retained recovery material (not publication assets)
+/build/
+/.archives/
+/.venv/
+/.dependencies/
+/temporary/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+/.codex-remote-attachments/

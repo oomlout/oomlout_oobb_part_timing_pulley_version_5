@@ -1,0 +1,1589 @@
+{
+  "schema": 1,
+  "renders": [
+    {
+      "id": "oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3/3dpr.stl",
+      "source_sha256": "38243cc2e4d1fedbde8f2705081b07fc17b73bd4da3171d0f68df6d599baaa15",
+      "image": "parts/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3/3dpr_presentation.png",
+      "dimensions_mm": [
+        81.28,
+        128.32,
+        15.182
+      ],
+      "key": "1c5726581f90ca72cc74806b",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Coupler Gt2 6 Depth Draw Tensioner M3 \u2014 Print layout",
+      "image_sha256": "0f86bd73fac9415257df69b7b0a0abc57d231cd626add385cc2d3d9804a4432f"
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3/true.stl",
+      "source_sha256": "91d60503a3c1a17c9709f356b1595347af4151fefaa9d1801c7f1d81eec00f62",
+      "image": "parts/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3/true_presentation.png",
+      "dimensions_mm": [
+        79.28,
+        37.44,
+        15.182
+      ],
+      "key": "64710a7e4674e5d43feac0ab",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Coupler Gt2 6 Depth Draw Tensioner M3 \u2014 Nominal / assembly",
+      "image_sha256": "e51b04430a3449567aa2e5fba7e0a816a4467199a9b3ae7c12d80a6fac0abd1c"
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_independent_m3",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_independent_m3/3dpr.stl",
+      "source_sha256": "974e808638f295771aad2847c9e26974147165e02ddf57c49add315143014cde",
+      "image": "parts/oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_independent_m3/3dpr_presentation.png",
+      "dimensions_mm": [
+        81.28,
+        36.88,
+        15.182
+      ],
+      "key": "b83efa005d27ee545297488c",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Coupler Gt2 6 Depth Fold Back Independent M3 \u2014 Print layout",
+      "image_sha256": "673b0e413c18b0af67df0f3e7dd5ef66f01c7f47134551ea254c1039b916d116"
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_independent_m3",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_independent_m3/true.stl",
+      "source_sha256": "5dbdc51c1379340939e806f39174049eef145d51d4b0fcedaf5eb2e5ab87bb85",
+      "image": "parts/oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_independent_m3/true_presentation.png",
+      "dimensions_mm": [
+        73.28,
+        14.44,
+        15.182
+      ],
+      "key": "4da22297e3ffc51cfae50ae8",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Coupler Gt2 6 Depth Fold Back Independent M3 \u2014 Nominal / assembly",
+      "image_sha256": "277496c992c5f44dc43b95ed244c4a50db9f5c0d1a586ce134fb5b1986c777fa"
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3/3dpr.stl",
+      "source_sha256": "078076cce4f7f7e6d69c1742c26394965d62adfe6351b6a2a33e6060586df4d7",
+      "image": "parts/oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3/3dpr_presentation.png",
+      "dimensions_mm": [
+        62.08,
+        36.88,
+        15.182
+      ],
+      "key": "4a2a9748314abeebc585a5bd",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Coupler Gt2 6 Depth Fold Back M3 \u2014 Print layout",
+      "image_sha256": "8425b294dff02b11e2f10aacdc98355645a0a47d6a405fa399992eb165b8ece2"
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3/true.stl",
+      "source_sha256": "443892d7ad569e947af0599ccf1abc1e286e0848065fc3275c9d936190f025c0",
+      "image": "parts/oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3/true_presentation.png",
+      "dimensions_mm": [
+        62.08,
+        14.44,
+        15.182
+      ],
+      "key": "7fdad50379439b3d250cba3a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Coupler Gt2 6 Depth Fold Back M3 \u2014 Nominal / assembly",
+      "image_sha256": "32b10de0391a5867c3bfbc77488063449a05595c4a46ba938d721134095fe20d"
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_gt2_9_depth_draw_tensioner_m3",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_belt_coupler_gt2_9_depth_draw_tensioner_m3/3dpr.stl",
+      "source_sha256": "38243cc2e4d1fedbde8f2705081b07fc17b73bd4da3171d0f68df6d599baaa15",
+      "image": "parts/oobb_part_timing_belt_coupler_gt2_9_depth_draw_tensioner_m3/3dpr_presentation.png",
+      "dimensions_mm": [
+        81.28,
+        128.32,
+        15.182
+      ],
+      "key": "4402b1d204e02af4aa6187cd",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Coupler Gt2 9 Depth Draw Tensioner M3 \u2014 Print layout",
+      "image_sha256": "47c7f91f20b11d54a5ecbed1ae69011f943a237019d5626b577e73bf6373d8bc"
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_gt2_9_depth_draw_tensioner_m3",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_belt_coupler_gt2_9_depth_draw_tensioner_m3/true.stl",
+      "source_sha256": "91d60503a3c1a17c9709f356b1595347af4151fefaa9d1801c7f1d81eec00f62",
+      "image": "parts/oobb_part_timing_belt_coupler_gt2_9_depth_draw_tensioner_m3/true_presentation.png",
+      "dimensions_mm": [
+        79.28,
+        37.44,
+        15.182
+      ],
+      "key": "f0bb72dc667b576574c3779a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Coupler Gt2 9 Depth Draw Tensioner M3 \u2014 Nominal / assembly",
+      "image_sha256": "f42001e5745d863e8ea9b3e0d612b74236f3411c90875f66c8425f08ae4c71da"
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_independent_m3",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_independent_m3/3dpr.stl",
+      "source_sha256": "974e808638f295771aad2847c9e26974147165e02ddf57c49add315143014cde",
+      "image": "parts/oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_independent_m3/3dpr_presentation.png",
+      "dimensions_mm": [
+        81.28,
+        36.88,
+        15.182
+      ],
+      "key": "caf38f045724b8c91e63b869",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Coupler Gt2 9 Depth Fold Back Independent M3 \u2014 Print layout",
+      "image_sha256": "9948889dc73eca2e9f84ed58da3d29b7eb7664d863ac37f314b7dad9d6cb56e9"
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_independent_m3",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_independent_m3/true.stl",
+      "source_sha256": "5dbdc51c1379340939e806f39174049eef145d51d4b0fcedaf5eb2e5ab87bb85",
+      "image": "parts/oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_independent_m3/true_presentation.png",
+      "dimensions_mm": [
+        73.28,
+        14.44,
+        15.182
+      ],
+      "key": "ad42cf999f02386f29743095",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Coupler Gt2 9 Depth Fold Back Independent M3 \u2014 Nominal / assembly",
+      "image_sha256": "55904699331eb5ea17dc309d971d931e9c6394223498fea8e1d245a98c269cd5"
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_m3",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_m3/3dpr.stl",
+      "source_sha256": "078076cce4f7f7e6d69c1742c26394965d62adfe6351b6a2a33e6060586df4d7",
+      "image": "parts/oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_m3/3dpr_presentation.png",
+      "dimensions_mm": [
+        62.08,
+        36.88,
+        15.182
+      ],
+      "key": "a29628b9cba34b24fd3085fb",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Coupler Gt2 9 Depth Fold Back M3 \u2014 Print layout",
+      "image_sha256": "51f44cd1d2db7896b18f9795d0b82c14e1dbd624cb752a52900c832c3358b907"
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_m3",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_m3/true.stl",
+      "source_sha256": "443892d7ad569e947af0599ccf1abc1e286e0848065fc3275c9d936190f025c0",
+      "image": "parts/oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_m3/true_presentation.png",
+      "dimensions_mm": [
+        62.08,
+        14.44,
+        15.182
+      ],
+      "key": "382570701693291e4a09edf6",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Coupler Gt2 9 Depth Fold Back M3 \u2014 Nominal / assembly",
+      "image_sha256": "96d6b618eb8e6187ec378a66d9cf5143b24bd04b8904e3241a179cd368646d9a"
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/3dpr.stl",
+      "source_sha256": "f824afc19a0caf9f1b31eefe2707695e09f49dd01ea7ec75d7f34ad01cf29a92",
+      "image": "parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/3dpr_presentation.png",
+      "dimensions_mm": [
+        144.44,
+        160.06,
+        18.6
+      ],
+      "key": "7230d1992e2ce61046762588",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Coupler Htd5M 15 Depth Draw Tensioner M3 \u2014 Print layout",
+      "image_sha256": "1ade27c6a0fc20623c3002d0291486d4c2fed1a42fcc800558497b5fe8cee0ab"
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/true.stl",
+      "source_sha256": "db52760b3efdad1c763cd9802ab65c775c0bbd4c980c9f29898aeb4f2eb84517",
+      "image": "parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/true_presentation.png",
+      "dimensions_mm": [
+        142.44,
+        48.02,
+        18.6
+      ],
+      "key": "911c0adab254028ed77bc203",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Coupler Htd5M 15 Depth Draw Tensioner M3 \u2014 Nominal / assembly",
+      "image_sha256": "99be8ad4244fe1ab451d9e1415e6ea7da3b7be87e3f7ba8c9c83b64987d260c3"
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4/3dpr.stl",
+      "source_sha256": "d950558dd556c6ceca71c042c62f216e2fe52829213d9ca016548d6ad5194afa",
+      "image": "parts/oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4/3dpr_presentation.png",
+      "dimensions_mm": [
+        148.84,
+        58.04,
+        18.6
+      ],
+      "key": "2ba7e487743ad69a0c197bcf",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Coupler Htd5M 15 Depth Fold Back Independent M4 \u2014 Print layout",
+      "image_sha256": "a95e4cf59c9a965db216d9412ebb55d4454feaa7a8a56fd1cc57e52c1191797d"
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4/true.stl",
+      "source_sha256": "d46d8546e766a7c26d0f92467ba314b5fbd0c49e9cd9f46a9b189bea0ce12c44",
+      "image": "parts/oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4/true_presentation.png",
+      "dimensions_mm": [
+        140.84,
+        25.02,
+        18.6
+      ],
+      "key": "64b7e76f33e4aa5f43d5eecb",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Coupler Htd5M 15 Depth Fold Back Independent M4 \u2014 Nominal / assembly",
+      "image_sha256": "705209b1eb9f962f83d50d4894ac7f0cbeef68f2d690c6350834ab49fd289a2f"
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_m4",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_m4/3dpr.stl",
+      "source_sha256": "ee37183ad126de7e3ee26eba893cd7e1d274d35e56bac40ed8e38ee5e6cef70a",
+      "image": "parts/oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_m4/3dpr_presentation.png",
+      "dimensions_mm": [
+        127.44,
+        58.04,
+        18.6
+      ],
+      "key": "87266b44b233b89f5a56357b",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Coupler Htd5M 15 Depth Fold Back M4 \u2014 Print layout",
+      "image_sha256": "694a3c3fec7cc87d611bbc9c17f318d9c72da6c5230480801b6d7423ba389795"
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_m4",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_m4/true.stl",
+      "source_sha256": "ac20148f70572954179b3bc33b01596e88476913709f20267f71eca6b83ca1e1",
+      "image": "parts/oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_m4/true_presentation.png",
+      "dimensions_mm": [
+        127.44,
+        25.02,
+        18.6
+      ],
+      "key": "0433d907ece0e6a6cd4f53ec",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Coupler Htd5M 15 Depth Fold Back M4 \u2014 Nominal / assembly",
+      "image_sha256": "9459555f34f789d9cca90709e87e6f4aa3385ed52643e5c3d72c43e6445f9204"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_16_number_of_teeth_basic_6_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_16_number_of_teeth_basic_6_depth_gt2/3dpr.stl",
+      "source_sha256": "0b99a01f96fddfb4fe9a37f3d99134d8d43b5b8899181d18123e5903e3d6fb0f",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_16_number_of_teeth_basic_6_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        11.678,
+        11.655,
+        8.5
+      ],
+      "key": "2d475925f842f9931a8d8434",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 16 Number Of Teeth Basic 6 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "fe83dbc6b468e31b13f383da4441c2859e3c0ced3406d81b3dca69dd48fc6d91"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_16_number_of_teeth_basic_6_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_16_number_of_teeth_basic_6_depth_gt2/true.stl",
+      "source_sha256": "94be2eabfc698a019b82a43f25342a33bdfc71efe5c978017ba5ae44787cd7ff",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_16_number_of_teeth_basic_6_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        11.678,
+        11.655,
+        8.5
+      ],
+      "key": "3de75251b537bdeb53428a44",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 16 Number Of Teeth Basic 6 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "60c1a5a759e0b3042575b74e49d951b3bba4d98d481cc17dee901b6c5b2f15de"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_16_number_of_teeth_basic_9_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_16_number_of_teeth_basic_9_depth_gt2/3dpr.stl",
+      "source_sha256": "2f7928993587d95488af505fe60c2c282529402600f7fac9815698806cbe7420",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_16_number_of_teeth_basic_9_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        11.678,
+        11.655,
+        11.5
+      ],
+      "key": "588ca901676d30f292224e26",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 16 Number Of Teeth Basic 9 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "ab4e4b7905d7c95e32dddb5ced8880ca9c5cd052d3cdc9cbb0cc31c5cf289e32"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_16_number_of_teeth_basic_9_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_16_number_of_teeth_basic_9_depth_gt2/true.stl",
+      "source_sha256": "80923afa9d0b30272c7e473a0667351c8c0d17ff5f568b1a789f94f2ca0ca0e4",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_16_number_of_teeth_basic_9_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        11.678,
+        11.655,
+        11.5
+      ],
+      "key": "320e034dfe2bd9f43c8b7e38",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 16 Number Of Teeth Basic 9 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "f3e9daa2cdfa581d321e935ea1d7827b876ba1cb7ee92ce4823cb0406c4b0c92"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_20_number_of_teeth_basic_6_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_20_number_of_teeth_basic_6_depth_gt2/3dpr.stl",
+      "source_sha256": "02f4945fc8fc0a6354282062f2a9a85c779bd12ff307f99cfa534a4428da7930",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_20_number_of_teeth_basic_6_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        14.224,
+        14.196,
+        8.5
+      ],
+      "key": "64c3e3b3affd3c67872fdf11",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 20 Number Of Teeth Basic 6 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "cef15b9dbe824608e0eff41b27ed5d3f0eddf84c40c5b30d2bded99fe47596b2"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_20_number_of_teeth_basic_6_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_20_number_of_teeth_basic_6_depth_gt2/true.stl",
+      "source_sha256": "75696f2f33e87fa0bc8e5350009b654b6f678223793473436eb3aaae096f28c5",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_20_number_of_teeth_basic_6_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        14.224,
+        14.196,
+        8.5
+      ],
+      "key": "8d13115e3c433d60ac0a1a90",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 20 Number Of Teeth Basic 6 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "01fabcf7ba89e39edb2f5dab60a1f5b4cc7d5c4e5440b77637ed623925088d23"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_20_number_of_teeth_basic_9_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_20_number_of_teeth_basic_9_depth_gt2/3dpr.stl",
+      "source_sha256": "a83eab076f80e324d25cc95dea1cfca36de2af0304c6f534de141fac8821d4fc",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_20_number_of_teeth_basic_9_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        14.224,
+        14.196,
+        11.5
+      ],
+      "key": "f231c2b8331a0279041047f9",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 20 Number Of Teeth Basic 9 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "e872eb53e43a07524c387ae8090c448404735338d376b6ec6c7cb29cfd3a27ad"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_20_number_of_teeth_basic_9_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_20_number_of_teeth_basic_9_depth_gt2/true.stl",
+      "source_sha256": "9f8c8a45814cc839374134049393bbc025c808fc458ecca6a73f5b8ede7901ec",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_20_number_of_teeth_basic_9_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        14.224,
+        14.196,
+        11.5
+      ],
+      "key": "a5a5a67482a30e6e338140f3",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 20 Number Of Teeth Basic 9 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "e2684e2417a7059865bd277ff19cefd80872bed33218e68ab5594c73f2b90e69"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_24_number_of_teeth_basic_6_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_24_number_of_teeth_basic_6_depth_gt2/3dpr.stl",
+      "source_sha256": "02f7c4bc1577cf0c03ea7616173bf1a9948b1370e0b2268e1bc7561c7e30f90f",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_24_number_of_teeth_basic_6_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        16.771,
+        16.738,
+        8.5
+      ],
+      "key": "524d18b3624f50b84e9a3e70",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 24 Number Of Teeth Basic 6 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "c07d2df7b4f12e77f58b719c4819b3495e52b45df187fd464e0f2ccc7ebb168a"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_24_number_of_teeth_basic_6_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_24_number_of_teeth_basic_6_depth_gt2/true.stl",
+      "source_sha256": "960dc797cc0564d61cba53e281017a6bafccdbdd597d02c247c6a68b7e1ed781",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_24_number_of_teeth_basic_6_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        16.771,
+        16.738,
+        8.5
+      ],
+      "key": "e8816995e721ae413408f398",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 24 Number Of Teeth Basic 6 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "9acfa0db10ed9bc17eebeff1635a285fed1c61559fd6d3abc3014c6ed33a8080"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_24_number_of_teeth_basic_9_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_24_number_of_teeth_basic_9_depth_gt2/3dpr.stl",
+      "source_sha256": "075300bce843cffaccc91f91da2026e1e4192424bdcd50f705828709d9cd4867",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_24_number_of_teeth_basic_9_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        16.771,
+        16.738,
+        11.5
+      ],
+      "key": "5e628c58a072eb03e2e61d47",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 24 Number Of Teeth Basic 9 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "5147f14c7738e14c2d86e58e8cf74f5f134e834a29e25f0301eead5b183f0312"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_24_number_of_teeth_basic_9_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_24_number_of_teeth_basic_9_depth_gt2/true.stl",
+      "source_sha256": "a87190090029600efba406486d95255a7ff3a649b6cf3f62d40e414e59bc29c3",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_24_number_of_teeth_basic_9_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        16.771,
+        16.738,
+        11.5
+      ],
+      "key": "0dca789ac7e4c513cf1bfe5f",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 24 Number Of Teeth Basic 9 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "bdb18cec423d50dd2182985ef9eeb832b909a8bb1d97159c32fa6e44739feff1"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_30_number_of_teeth_basic_6_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_30_number_of_teeth_basic_6_depth_gt2/3dpr.stl",
+      "source_sha256": "f824db672f5039fa9c152b688c6f3c11544efead45d51cddf3038655fb5da327",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_30_number_of_teeth_basic_6_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        20.591,
+        20.55,
+        8.5
+      ],
+      "key": "45c265b9ca58bdfd69d72311",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 30 Number Of Teeth Basic 6 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "ae80d714e6bb88c12424f4ff8ce362be2badc58f2043846114feea372f330d6e"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_30_number_of_teeth_basic_6_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_30_number_of_teeth_basic_6_depth_gt2/true.stl",
+      "source_sha256": "aeb9a35b765377c0d73b4cc6526ceec69bb709045be4f1cb02acbb7da9737a5e",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_30_number_of_teeth_basic_6_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        20.591,
+        20.55,
+        8.5
+      ],
+      "key": "65900b62e8185d465bc87eec",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 30 Number Of Teeth Basic 6 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "568b541e3518b840f2754ec3a5b96bd8bdbd3e2b9252d404ac2f15a52933253c"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_30_number_of_teeth_basic_9_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_30_number_of_teeth_basic_9_depth_gt2/3dpr.stl",
+      "source_sha256": "c6b9a4bf3f206ea09970e847b23f21a2c15b6a3faf37ebcf92cce335d87a3202",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_30_number_of_teeth_basic_9_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        20.591,
+        20.55,
+        11.5
+      ],
+      "key": "8cf5dae62fe94142a4c3c7a7",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 30 Number Of Teeth Basic 9 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "297818b17e82c18ace61dde6a557defe15538be3dca29a29fc7ebddb7556b534"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_30_number_of_teeth_basic_9_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_30_number_of_teeth_basic_9_depth_gt2/true.stl",
+      "source_sha256": "a29340521ef68652b951eec01b7f63b3b07dbfd6eb6c1142cc8d798ef66abeb5",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_30_number_of_teeth_basic_9_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        20.591,
+        20.55,
+        11.5
+      ],
+      "key": "789ce86d567ffc9d86ce37ad",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 30 Number Of Teeth Basic 9 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "963606fff1f08ab1ece2c67cf8c4544c2a361ec8d403375ce30893ad99defff3"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_36_number_of_teeth_basic_6_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_36_number_of_teeth_basic_6_depth_gt2/3dpr.stl",
+      "source_sha256": "ddc1b4c3e5d8ce21713d049541911b14ce4dc92d17177246bb3ec6856b6ed7ed",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_36_number_of_teeth_basic_6_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        24.41,
+        24.362,
+        8.5
+      ],
+      "key": "418cf8d271154eac9d3de1d8",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 36 Number Of Teeth Basic 6 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "16b915fe69a451b168ff90a9ef858f0891af453d60e51ed09e18631092bab270"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_36_number_of_teeth_basic_6_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_36_number_of_teeth_basic_6_depth_gt2/true.stl",
+      "source_sha256": "3c8fe5d7e3a0221ebaa0a6ad8fd2225f48491edb7eec27df36b214d2ab5e91a0",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_36_number_of_teeth_basic_6_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        24.41,
+        24.362,
+        8.5
+      ],
+      "key": "051325b8c91945f50de82a1a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 36 Number Of Teeth Basic 6 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "e1aa119c016e64da238172d4d67d2864f01559838751c67b2f39450eef916f92"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_36_number_of_teeth_basic_9_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_36_number_of_teeth_basic_9_depth_gt2/3dpr.stl",
+      "source_sha256": "925f097fbf04a9658a6988a2dd9a04d57de462f0a5f589956223b8f0d2a69e98",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_36_number_of_teeth_basic_9_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        24.41,
+        24.362,
+        11.5
+      ],
+      "key": "64ddf822567f21f6d77d7d35",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 36 Number Of Teeth Basic 9 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "1b96a5de38d25f2729880d77b997b9308d9ef1bc93618882ca38e9e6b630e744"
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_36_number_of_teeth_basic_9_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_1_diameter_36_number_of_teeth_basic_9_depth_gt2/true.stl",
+      "source_sha256": "66ff26b127b74d96a572c94aec4c5a5879f6f7a8441c596222e301f2f7c25b13",
+      "image": "parts/oobb_part_timing_pulley_1_diameter_36_number_of_teeth_basic_9_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        24.41,
+        24.362,
+        11.5
+      ],
+      "key": "99403b4169cc6cd358d526dd",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 1 Diameter 36 Number Of Teeth Basic 9 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "216506c857b84cbfc8bada4ad7feebb1b9e85ba727c31793eb4354f85f280963"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_20_number_of_teeth_basic_15_depth_htd5m",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_20_number_of_teeth_basic_15_depth_htd5m/3dpr.stl",
+      "source_sha256": "6b2da35497b6790112db25495ee419d1456673b76c7a0446b3e06c479489a404",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_20_number_of_teeth_basic_15_depth_htd5m/3dpr_presentation.png",
+      "dimensions_mm": [
+        75.376,
+        32.623,
+        8.75
+      ],
+      "key": "26ead4a7748869ce897e094c",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 20 Number Of Teeth Basic 15 Depth Htd5M \u2014 Print layout",
+      "image_sha256": "ea03ff69a79cf0d4cc653e1ad416c73710dbe5136d1b5265d96620ce6b89e01e"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_20_number_of_teeth_basic_15_depth_htd5m",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_20_number_of_teeth_basic_15_depth_htd5m/true.stl",
+      "source_sha256": "5e8e0745c64b07f40972886fd71e381641cd5f0518adc76536bdbb4f5d63e165",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_20_number_of_teeth_basic_15_depth_htd5m/true_presentation.png",
+      "dimensions_mm": [
+        32.688,
+        32.623,
+        17.5
+      ],
+      "key": "1938ae4107ca6af249c21fb2",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 20 Number Of Teeth Basic 15 Depth Htd5M \u2014 Nominal / assembly",
+      "image_sha256": "23397103c70b7aef1a424f6e96b773ac5cf00505303c3bb7c5895590d63b8293"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m/3dpr.stl",
+      "source_sha256": "8b4d1bf7d61d44723a54046c7a5b2eefe788de473e550bbca46b94adf090fa14",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m/3dpr_presentation.png",
+      "dimensions_mm": [
+        88.108,
+        38.977,
+        8.75
+      ],
+      "key": "319aa7096f2d7b87970b2688",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 24 Number Of Teeth Basic 15 Depth Htd5M \u2014 Print layout",
+      "image_sha256": "bfca70df523edbe5888aedc9acb1fae60220b60c4f67cbd9ccc0d85d849d8a7a"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m/true.stl",
+      "source_sha256": "ea0a860b915d9a2d28234c1b7ff95b5a482d3ccf7ebd08747504380f6112d951",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m/true_presentation.png",
+      "dimensions_mm": [
+        39.054,
+        38.977,
+        17.5
+      ],
+      "key": "9ee8d404b2b38f83db6cee82",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 24 Number Of Teeth Basic 15 Depth Htd5M \u2014 Nominal / assembly",
+      "image_sha256": "926645ac4d7a44d886fe16766e8a2712ac56f872ae08d3c88f47d14d71c35a5a"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_6_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_6_depth_gt2/3dpr.stl",
+      "source_sha256": "03a3781bb6b2da080ea81b5822795e2eb1965f4cd5a29607cf71488abe97a606",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_6_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        63.914,
+        26.904,
+        4.25
+      ],
+      "key": "a87f17bfefd46f8fe7a95d83",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 40 Number Of Teeth Basic 6 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "9a4dd1a817e423fcef9c81685534e5b866f98b0a1e944aa2a69b4428d01abe89"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_6_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_6_depth_gt2/true.stl",
+      "source_sha256": "91f606eb39104b4336836bd8e15fa395685380fd24dd262795b6e49cba96170b",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_6_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        26.957,
+        26.904,
+        8.5
+      ],
+      "key": "962129627e9d29ddbeb270fb",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 40 Number Of Teeth Basic 6 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "6a85db43cc7ea6fcd8600c377acaa51a94c9b0250092cc012374df2db4c8c47d"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_9_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_9_depth_gt2/3dpr.stl",
+      "source_sha256": "f21903580f1e7e6610ef1dccda8bdca3ef528f5ff5f81d63dbc671947b7a579c",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_9_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        63.914,
+        26.904,
+        5.75
+      ],
+      "key": "4504b52d3888595295705d1a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 40 Number Of Teeth Basic 9 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "1897e8c5e8097fcec932b634eb7832a71c76f8c34e13b5889b282342d01b28c8"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_9_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_9_depth_gt2/true.stl",
+      "source_sha256": "11885d322a1adef5b4b2160d717febcb217a33dddd65ce0329c92cb112e779e4",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_9_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        26.957,
+        26.904,
+        11.5
+      ],
+      "key": "5b1be02d15f6353ecb109cfd",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 40 Number Of Teeth Basic 9 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "8407bf1f174c172a317ea0d82ebc80f98f660653ee0ecd56bc652364cb59467c"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_6_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_6_depth_gt2/3dpr.stl",
+      "source_sha256": "e7f9e84ed2f9d4f6b94ae13ba8c3fa6e6f7d11fc3293e925ec8f5e4ac8c5cbaa",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_6_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.099,
+        31.987,
+        4.25
+      ],
+      "key": "23f95d30e1ded7f47c18f4ba",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 48 Number Of Teeth Basic 6 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "8df85ca7058c8f37a4a62c958f0860d101f13dbecdeb6052869ec110391c6d6d"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_6_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_6_depth_gt2/true.stl",
+      "source_sha256": "addc4df7c7c3d3784ee3ada68b966baed6c42052b90d55086d814c94b8a9260c",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_6_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        32.05,
+        31.987,
+        8.5
+      ],
+      "key": "3c5256cf1aecae9cccf95a6f",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 48 Number Of Teeth Basic 6 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "757c03266336db5920c50b0b7f036c53ee3e3b1500f9f791c83320a6e6d49de5"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_9_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_9_depth_gt2/3dpr.stl",
+      "source_sha256": "30fbead9d37eb0e065d94f0e163bf2ceb3f7aa8159e014f0643f58d51c7f9b8e",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_9_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.099,
+        31.987,
+        5.75
+      ],
+      "key": "d3c079d988872be78a1320cf",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 48 Number Of Teeth Basic 9 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "e41a943895f2177832752ca78a0841084feb1351e0661dd57d37636f3f1de924"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_9_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_9_depth_gt2/true.stl",
+      "source_sha256": "8d209ed73a1db53e5feffa3d2e1deb5de5392087e40fd5646bc982781cd22d8e",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_9_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        32.05,
+        31.987,
+        11.5
+      ],
+      "key": "ffe0981ea6556e7608c04566",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 48 Number Of Teeth Basic 9 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "4cfca67934de1a21e0dc3cb2cecb5f701a59aa3e81d0cd2e161c900a40299421"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_6_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_6_depth_gt2/3dpr.stl",
+      "source_sha256": "79d7dce3a236be49bf63a0b945e592b04b7198b2ffc19d7472498687c0bb5dce",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_6_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.378,
+        39.611,
+        4.25
+      ],
+      "key": "2aba50864013c64e265acb36",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 60 Number Of Teeth Basic 6 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "31223018ebac93caf0d86dec779926ba38ba1f0f3bd9076d8ed103aa88a5e6ad"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_6_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_6_depth_gt2/true.stl",
+      "source_sha256": "3a7eef8a6f96218016d8a85e97c81670e29e5ac1e21fd02cfc07768b8d3102b6",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_6_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        39.689,
+        39.611,
+        8.5
+      ],
+      "key": "ba41c409664fcdcf3151944b",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 60 Number Of Teeth Basic 6 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "341b19acd0e7116d180af583b4df6fe60dbe9e02ca27a96c1c9a698401742949"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_9_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_9_depth_gt2/3dpr.stl",
+      "source_sha256": "fdc4658e9285169caa445399db47d71bf224458138a99f7bb823579350c01e8f",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_9_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.378,
+        39.611,
+        5.75
+      ],
+      "key": "25c148fa7bffc19724521583",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 60 Number Of Teeth Basic 9 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "cf686f15008fe850f3d7c22204d698c8684a7c072b5c01ed04bcc8bf9d84d2ac"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_9_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_9_depth_gt2/true.stl",
+      "source_sha256": "bf8910164a4126294eee9de934f4f6521a0a777aae22fd5ab6203f6452882061",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_9_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        39.689,
+        39.611,
+        11.5
+      ],
+      "key": "e296787d0f1792f7ed7c42d5",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 60 Number Of Teeth Basic 9 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "0eaf0f9c06e75c2bc21a000c4f2b835984e8fdd3ac2adb502775e3068511347a"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_60_number_of_teeth_idler_bearing_606_6_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_idler_bearing_606_6_depth_gt2/3dpr.stl",
+      "source_sha256": "f284e2b5c4ce685b125bfc51d531241d055bf61b2379c55bed299448c1ae5b7a",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_idler_bearing_606_6_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.378,
+        39.611,
+        4.25
+      ],
+      "key": "145944104b4d2aa74fda8819",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 60 Number Of Teeth Idler Bearing 606 6 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "e0b696161d4b240d4357d72d83a3ffcad30d1f934461b14e16ef53575894a8e9"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_60_number_of_teeth_idler_bearing_606_6_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_idler_bearing_606_6_depth_gt2/true.stl",
+      "source_sha256": "6e7a210a6a62f8c6bab575d300729de49586d49e29d36b1ad12b339e86ca403c",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_idler_bearing_606_6_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        39.689,
+        39.611,
+        8.5
+      ],
+      "key": "3f762ce585f8227ecd185c31",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 60 Number Of Teeth Idler Bearing 606 6 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "1b54adef2af7d4904242a26ec2aa3edfc9cd725f500b59bbe919b4277f57dc99"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_60_number_of_teeth_idler_bearing_606_9_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_idler_bearing_606_9_depth_gt2/3dpr.stl",
+      "source_sha256": "e0d03ffcf50738862388450438d05e14860ed7c11ee92ba2f383b5bb58181c97",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_idler_bearing_606_9_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.378,
+        39.611,
+        5.75
+      ],
+      "key": "aaf72241841714229cedc9c2",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 60 Number Of Teeth Idler Bearing 606 9 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "4a2593b7452df6d1799b70be5c4ca84c82f5c69cb56dcf352de89b493298949c"
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_60_number_of_teeth_idler_bearing_606_9_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_idler_bearing_606_9_depth_gt2/true.stl",
+      "source_sha256": "70bfbdf48a0f4c15d6c361ffd9e53cc2ea3f2c4ec6e2f3206f84a3dbf7a337ae",
+      "image": "parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_idler_bearing_606_9_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        39.689,
+        39.611,
+        11.5
+      ],
+      "key": "bdda3269185e579b9ffbd79c",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 2 Diameter 60 Number Of Teeth Idler Bearing 606 9 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "1b0237b27c975d000b49124779c9fe77b76716308207b8909df17eada8de86e2"
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_6_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_6_depth_gt2/3dpr.stl",
+      "source_sha256": "728df021c7d26ab748a1123f94c8f8762f0b6be439ac2794a57f6ffaab1c191e",
+      "image": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_6_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.657,
+        47.235,
+        4.25
+      ],
+      "key": "23616b88299f82a1a2f51298",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 3 Diameter 72 Number Of Teeth Basic 6 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "fa34d70c5f3915144ab929045a009c7228846b827a3d5edab8b44641df8d4092"
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_6_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_6_depth_gt2/true.stl",
+      "source_sha256": "2ee772675121549769d063ff4f8d6442e8468510925ab6b4b9a190cfa2d5ac82",
+      "image": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_6_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        47.329,
+        47.235,
+        8.5
+      ],
+      "key": "fb5654f27f77fd535a8ee4e9",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 3 Diameter 72 Number Of Teeth Basic 6 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "bc5dc6ed71b17a537e5afe180af5161bf0e61c7b4416e5bbb7681133b5242d2b"
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2/3dpr.stl",
+      "source_sha256": "5cba88d6f82a569cc78b71ecf3ca27a1dfc830145103061af489895e7509c2a4",
+      "image": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.657,
+        47.235,
+        5.75
+      ],
+      "key": "b84eebd3f10015bb2b83d0b1",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 3 Diameter 72 Number Of Teeth Basic 9 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "40d460bea8b71e83c17b6d75ae504b476a4d2cf8fbdf41c14347649b432cddb5"
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2/true.stl",
+      "source_sha256": "dc37f6f5565e23badedbfcaf53a1daf43d4e6f9c299e66135903a08c2be9f9f4",
+      "image": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        47.329,
+        47.235,
+        11.5
+      ],
+      "key": "7a878ad066430ba88cd8497b",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 3 Diameter 72 Number Of Teeth Basic 9 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "921b84454eda8028d7cae6a1ae5945bc4ba4cee047edb4ed548f51af535ba1f8"
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_6_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_6_depth_gt2/3dpr.stl",
+      "source_sha256": "fffc42d45729ee995d5bb9f1c25be656b56bfebe200e7c4843f0c9e10904d5cc",
+      "image": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_6_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.657,
+        47.235,
+        4.25
+      ],
+      "key": "8ca46858983fd765b36826ce",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 3 Diameter 72 Number Of Teeth Idler Bearing 606 6 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "e831f6d210a9ed9eb08ad5457860ef1a3ca67920933d57ec4d7902730acdb956"
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_6_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_6_depth_gt2/true.stl",
+      "source_sha256": "daa5c838e8ccf739bf373398846ebd4b0d3e0587894fb1405990b0afb09d738a",
+      "image": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_6_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        47.329,
+        47.235,
+        8.5
+      ],
+      "key": "5a2c3782bd10b95ad645c493",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 3 Diameter 72 Number Of Teeth Idler Bearing 606 6 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "4b40a5208d6e0e85e82f6e40f7ce29f8e2fc9e953db956f1881da2115edbf97e"
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_9_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_9_depth_gt2/3dpr.stl",
+      "source_sha256": "b95f86229b5a9835a1dad4bd1611fb8a88996d2271c0756d3ff51ceceefe4cf2",
+      "image": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_9_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.657,
+        47.235,
+        5.75
+      ],
+      "key": "f96cf94496b6032454d98311",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 3 Diameter 72 Number Of Teeth Idler Bearing 606 9 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "ad3c76bc48195bcac89a54cfaa7f4b39a3a8978bf7c6ee8edb9138a90e46cbc4"
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_9_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_9_depth_gt2/true.stl",
+      "source_sha256": "c0ae2abbd4266a471fa56a56d2ed09cc373ed32210d597567664445b3282dfcd",
+      "image": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_9_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        47.329,
+        47.235,
+        11.5
+      ],
+      "key": "1c1b6be2ef255ca771af22b9",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 3 Diameter 72 Number Of Teeth Idler Bearing 606 9 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "b46b1859005c7e741d2ecdb8e512de104c7d2850111638cd7f7ccb4472e45e9f"
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_6_depth_5_mm_bore_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_6_depth_5_mm_bore_gt2/3dpr.stl",
+      "source_sha256": "6342464fd4dada6d7e5628cbf6c84303b7102291295e3b26d58165b52d57def1",
+      "image": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_6_depth_5_mm_bore_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.657,
+        47.235,
+        5.0
+      ],
+      "key": "af93aa69a15c42b2c1d94dec",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 3 Diameter 72 Number Of Teeth Mechanical Coupling Recessed 6 Depth 5 Mm Bore Gt2 \u2014 Print layout",
+      "image_sha256": "9fba7f6e1ec96193730a616e15b7378ee34a89d4259bdd163e5191f71c56ad79"
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_6_depth_5_mm_bore_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_6_depth_5_mm_bore_gt2/true.stl",
+      "source_sha256": "149652f24b0236d0e7e221d873fc4b732cd7c07331f75b4ef5a544a35e1cc194",
+      "image": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_6_depth_5_mm_bore_gt2/true_presentation.png",
+      "dimensions_mm": [
+        47.329,
+        47.235,
+        8.5
+      ],
+      "key": "e70ffed360b50bfc9e278ccd",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 3 Diameter 72 Number Of Teeth Mechanical Coupling Recessed 6 Depth 5 Mm Bore Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "a1fe06199ab704cd3a7fdde6d98313b9b428d7b7a2d9dd885fe471888360f759"
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2/3dpr.stl",
+      "source_sha256": "beb3b87c415d64c128896d13c3a037351ce0acbd2b891024bd9ecb206151f542",
+      "image": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.574,
+        47.235,
+        6.5
+      ],
+      "key": "9917387424c4edeac81f8d99",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 3 Diameter 72 Number Of Teeth Mechanical Coupling Recessed 9 Depth 5 Mm Bore Gt2 \u2014 Print layout",
+      "image_sha256": "2620d40bf0f5426ef9a1707dfa1909f86b6c5b2efb5f3751c390434cc36a8bc2"
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2/true.stl",
+      "source_sha256": "b895c62ece931aa97c4d48240a215d74756b331d743c70094a82a1d54ac49acb",
+      "image": "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2/true_presentation.png",
+      "dimensions_mm": [
+        47.329,
+        47.235,
+        11.5
+      ],
+      "key": "71b933ba50d5aa85a6f45f1f",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 3 Diameter 72 Number Of Teeth Mechanical Coupling Recessed 9 Depth 5 Mm Bore Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "f1496ecad4cd4ccaed6e0fabf5a7c42347b3aaae9b1363ab19ba3cd1bc0f47ce"
+    },
+    {
+      "id": "oobb_part_timing_pulley_4_diameter_36_number_of_teeth_basic_15_depth_htd5m",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_basic_15_depth_htd5m/3dpr.stl",
+      "source_sha256": "eda5c6f79b065d11c532be023aee1ec53ffe828543a16ccbb8f1e6fe66c0862c",
+      "image": "parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_basic_15_depth_htd5m/3dpr_presentation.png",
+      "dimensions_mm": [
+        126.306,
+        58.038,
+        8.75
+      ],
+      "key": "352e60f2812e89e0b8dfc980",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 4 Diameter 36 Number Of Teeth Basic 15 Depth Htd5M \u2014 Print layout",
+      "image_sha256": "060c89be1b2db026c496b9922fb2bbba23e91c144675fcf198fde58f8d8d988d"
+    },
+    {
+      "id": "oobb_part_timing_pulley_4_diameter_36_number_of_teeth_basic_15_depth_htd5m",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_basic_15_depth_htd5m/true.stl",
+      "source_sha256": "0265954e6f23ef62baa8dbb1e1274c3ba417ad2347334c111019cd2fcd27b601",
+      "image": "parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_basic_15_depth_htd5m/true_presentation.png",
+      "dimensions_mm": [
+        58.153,
+        58.038,
+        17.5
+      ],
+      "key": "835553f4c61a7eb5c5e05bd6",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 4 Diameter 36 Number Of Teeth Basic 15 Depth Htd5M \u2014 Nominal / assembly",
+      "image_sha256": "532e5945bf73c4d15b643fddc8204fa96bb09c873275e47d7bbd268f4feb40a4"
+    },
+    {
+      "id": "oobb_part_timing_pulley_4_diameter_36_number_of_teeth_idler_bearing_606_15_depth_htd5m",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_idler_bearing_606_15_depth_htd5m/3dpr.stl",
+      "source_sha256": "00986e5a447e788fb5e45a7b46a5033fa40c8ac9b89cf73ff81c538a67c86fcc",
+      "image": "parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_idler_bearing_606_15_depth_htd5m/3dpr_presentation.png",
+      "dimensions_mm": [
+        126.306,
+        58.038,
+        8.75
+      ],
+      "key": "a3a7e1282b2686898b23fca7",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 4 Diameter 36 Number Of Teeth Idler Bearing 606 15 Depth Htd5M \u2014 Print layout",
+      "image_sha256": "2ac49404de3ab3cfabd3e2392fc84d3fea752b1e2da0cbcb1e29bd2f9290d8bd"
+    },
+    {
+      "id": "oobb_part_timing_pulley_4_diameter_36_number_of_teeth_idler_bearing_606_15_depth_htd5m",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_idler_bearing_606_15_depth_htd5m/true.stl",
+      "source_sha256": "1dbf0d5f71390d7707a00d961fe100d5ea63b79f79ec00945bcc0216366f62ca",
+      "image": "parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_idler_bearing_606_15_depth_htd5m/true_presentation.png",
+      "dimensions_mm": [
+        58.153,
+        58.038,
+        17.5
+      ],
+      "key": "d6f811995185687e3d643f3a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 4 Diameter 36 Number Of Teeth Idler Bearing 606 15 Depth Htd5M \u2014 Nominal / assembly",
+      "image_sha256": "7b361c56adbac363eccd38cefa5f4bddd7ffea5142e2e751eccc2bab0e2e061d"
+    },
+    {
+      "id": "oobb_part_timing_pulley_4_diameter_36_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/3dpr.stl",
+      "source_sha256": "450788e2584b9d52c268d1d150104fad9b828cc3bc252bb2602b178abcbaca58",
+      "image": "parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/3dpr_presentation.png",
+      "dimensions_mm": [
+        126.306,
+        58.038,
+        8.75
+      ],
+      "key": "0ab1a10ecaa52a73176b1fdc",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 4 Diameter 36 Number Of Teeth Mechanical Coupling Recessed 15 Depth 5 Mm Bore Htd5M \u2014 Print layout",
+      "image_sha256": "338ea5fe006c8551bb15d32b897fb34be4fcaa2563b79d3313d917033b524a79"
+    },
+    {
+      "id": "oobb_part_timing_pulley_4_diameter_36_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/true.stl",
+      "source_sha256": "193094737c362f6f3b58e09f6917cb1d9b8783ad8352419278908e4f631f7f3d",
+      "image": "parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/true_presentation.png",
+      "dimensions_mm": [
+        58.153,
+        58.038,
+        17.5
+      ],
+      "key": "4b5728b3161879c928e17fd0",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 4 Diameter 36 Number Of Teeth Mechanical Coupling Recessed 15 Depth 5 Mm Bore Htd5M \u2014 Nominal / assembly",
+      "image_sha256": "6269d0c8d87f2694ef84b114e138c8e938ccfc44f03fd68adcdd61a634e2bff5"
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_144_number_of_teeth_basic_6_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_basic_6_depth_gt2/3dpr.stl",
+      "source_sha256": "5561e51a63bcf1d62404ac8fe1fc8ec3f4577a15879f78092108d243db63e4a4",
+      "image": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_basic_6_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        196.33,
+        92.981,
+        4.25
+      ],
+      "key": "8888f19839b2258d8bf00e2a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 6 Diameter 144 Number Of Teeth Basic 6 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "b42014134b806112efa47b13a78fe444c0b5b4036ddd57dd5867d6a0f52735f2"
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_144_number_of_teeth_basic_6_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_basic_6_depth_gt2/true.stl",
+      "source_sha256": "dc3aaccfdd240238feb2d37e70e8469f41a2e80eafaedb2aedda079a12de203c",
+      "image": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_basic_6_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        93.165,
+        92.981,
+        8.5
+      ],
+      "key": "311ea58c738fdaa04ec88bf7",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 6 Diameter 144 Number Of Teeth Basic 6 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "4342d7822162684bf62fce30c10216164b61d8afbaf194c2c3c9b1566c6930df"
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_144_number_of_teeth_basic_9_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_basic_9_depth_gt2/3dpr.stl",
+      "source_sha256": "e79b5d41ff4573a923d9bbb4f0d95e61f7bb1894927a3dc95060ef5fe1b3d2b2",
+      "image": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_basic_9_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        196.33,
+        92.981,
+        5.75
+      ],
+      "key": "608b30c9d425e17aca04999e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 6 Diameter 144 Number Of Teeth Basic 9 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "cff7aca25988894419fb12084362129b13afca4dc051ffa88369e051b41d5215"
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_144_number_of_teeth_basic_9_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_basic_9_depth_gt2/true.stl",
+      "source_sha256": "413667c7b75527a3dd588db43afcddf295cdb6489f5f4e9383761bffcdc9716f",
+      "image": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_basic_9_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        93.165,
+        92.981,
+        11.5
+      ],
+      "key": "5825e05d3ade669a53a069bb",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 6 Diameter 144 Number Of Teeth Basic 9 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "1e40cbce59bfd71d1ad206294294d913820ee7237b57ab8977430643b9961367"
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_144_number_of_teeth_idler_bearing_606_6_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_idler_bearing_606_6_depth_gt2/3dpr.stl",
+      "source_sha256": "020699b1dc874dd9745e310e34f30e8e8bc83b2b69def76536a4fa4e0bf6534e",
+      "image": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_idler_bearing_606_6_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        196.33,
+        92.981,
+        4.25
+      ],
+      "key": "bd3880c475d84ce8d8e5066c",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 6 Diameter 144 Number Of Teeth Idler Bearing 606 6 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "276fb7817a0f5625f613f1c0fdd1ea11ea0ac7bf276e8e3687e7d03723aced69"
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_144_number_of_teeth_idler_bearing_606_6_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_idler_bearing_606_6_depth_gt2/true.stl",
+      "source_sha256": "618b94da54fcf18858fbae4af1fb7efbd03b3fcc40f2eb14625e48dd9749206e",
+      "image": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_idler_bearing_606_6_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        93.165,
+        92.981,
+        8.5
+      ],
+      "key": "abc99e795e7371abcad64772",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 6 Diameter 144 Number Of Teeth Idler Bearing 606 6 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "2b86087c6c9a7855b26469277159bcad580e0358185ce50b1534b055051ecd73"
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_144_number_of_teeth_idler_bearing_606_9_depth_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_idler_bearing_606_9_depth_gt2/3dpr.stl",
+      "source_sha256": "06c1f5bd711570ebea3d3916196eecb6b7d2d743eeb9343e9e650ef53cdb41d8",
+      "image": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_idler_bearing_606_9_depth_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        196.33,
+        92.981,
+        5.75
+      ],
+      "key": "ab6e277d2742cca93a27091a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 6 Diameter 144 Number Of Teeth Idler Bearing 606 9 Depth Gt2 \u2014 Print layout",
+      "image_sha256": "64402e1291751a6fd4df4ae379e35bddce7fe9b287ba692a995aebf623c9ffba"
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_144_number_of_teeth_idler_bearing_606_9_depth_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_idler_bearing_606_9_depth_gt2/true.stl",
+      "source_sha256": "4faf1b1df6c79215ac78aac43a74271a034f204e44158e124e93428acedcae04",
+      "image": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_idler_bearing_606_9_depth_gt2/true_presentation.png",
+      "dimensions_mm": [
+        93.165,
+        92.981,
+        11.5
+      ],
+      "key": "d4c682e17857d7bf9b3a4fd0",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 6 Diameter 144 Number Of Teeth Idler Bearing 606 9 Depth Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "4975d20b2a8676fe188b229af3915e26764f4cc865f6b3677f19eba85abe1986"
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_144_number_of_teeth_mechanical_coupling_recessed_6_depth_5_mm_bore_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_mechanical_coupling_recessed_6_depth_5_mm_bore_gt2/3dpr.stl",
+      "source_sha256": "c3a675c98524a27a182dff2d569aa9c50ac645e145f9013313349e47dd45df4b",
+      "image": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_mechanical_coupling_recessed_6_depth_5_mm_bore_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        196.33,
+        92.981,
+        5.0
+      ],
+      "key": "8dd4e6c1c3a5e480e6498f7a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 6 Diameter 144 Number Of Teeth Mechanical Coupling Recessed 6 Depth 5 Mm Bore Gt2 \u2014 Print layout",
+      "image_sha256": "96a92086aa889830102a67018120e37df4a23bc0fd3895707515581f02f3dcd2"
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_144_number_of_teeth_mechanical_coupling_recessed_6_depth_5_mm_bore_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_mechanical_coupling_recessed_6_depth_5_mm_bore_gt2/true.stl",
+      "source_sha256": "8341ae04ddd2126c6a734010f5b81a7989a6d6223d14ad03597bf9e462827c71",
+      "image": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_mechanical_coupling_recessed_6_depth_5_mm_bore_gt2/true_presentation.png",
+      "dimensions_mm": [
+        93.165,
+        92.981,
+        8.5
+      ],
+      "key": "5ec6cf71eef14c35c1c230f0",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 6 Diameter 144 Number Of Teeth Mechanical Coupling Recessed 6 Depth 5 Mm Bore Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "9fce2f42f412673bca6b4c30ab2de9dff60971b1b9b022658f4ba488e7b659e9"
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_144_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2/3dpr.stl",
+      "source_sha256": "720707e1a7572fb3cfe0215bfd0702c9081ff68c19f2b2ed4a48543580e34701",
+      "image": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2/3dpr_presentation.png",
+      "dimensions_mm": [
+        196.248,
+        92.981,
+        6.5
+      ],
+      "key": "c5d70b14927f80e8347981ad",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 6 Diameter 144 Number Of Teeth Mechanical Coupling Recessed 9 Depth 5 Mm Bore Gt2 \u2014 Print layout",
+      "image_sha256": "f2ad8e17b100bdd12d42622efa84c82f3253bf02dfa0f635e6bb9b91dad011a8"
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_144_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2/true.stl",
+      "source_sha256": "5dfb8fb2c449630b9fc756e67f879a0df5be621e9ebc26a771f283a56b4ff838",
+      "image": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2/true_presentation.png",
+      "dimensions_mm": [
+        93.165,
+        92.981,
+        11.5
+      ],
+      "key": "598b7cd9017ff6f0f8f34f6f",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Pulley 6 Diameter 144 Number Of Teeth Mechanical Coupling Recessed 9 Depth 5 Mm Bore Gt2 \u2014 Nominal / assembly",
+      "image_sha256": "4c57d1914849b570fb57f3cfcc92aea6d1f344f106f582c14a8942e29f40ba0e"
+    }
+  ]
+}

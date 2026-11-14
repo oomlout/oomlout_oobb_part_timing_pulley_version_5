@@ -1,0 +1,147 @@
+adjustment_gap: 6
+assembled_dimensions:
+  adjustment_gap: 6.0
+  adjustment_max: 10.0
+  adjustment_min: 2.0
+  adjustment_pitch: 0.5
+  adjustment_travel: 8.0
+  assembled_depth: 15.182337649086286
+  base_thickness: 3.0
+  belt_profile: gt2
+  belt_thickness: 1.52
+  belt_width: 6.0
+  bend_radius: 2.0
+  body_length: 79.28
+  body_width: 37.44
+  bridge_width: 14.44
+  central_web: 22.4
+  channel_depth: 1.0
+  channel_floor: 2.0
+  channel_width: 6.6
+  cheek_height: 12.182337649086286
+  clamp_axis:
+  - 0
+  - 1
+  - 0
+  clamp_length: 10.0
+  clamp_screw_length: 16
+  compression_gap: 0.5
+  depth: 6.0
+  draw_axis:
+  - 1
+  - 0
+  - 0
+  draw_screw_count: 2
+  draw_screw_length: 50
+  draw_screw_size: m3
+  draw_x: 16.31
+  draw_y: 12.719999999999999
+  draw_z: 8.75
+  end_dimensions:
+    assembled_depth: 15.182337649086286
+    base_thickness: 3.0
+    belt_profile: gt2
+    belt_thickness: 1.52
+    belt_width: 6.0
+    bend_radius: 2.0
+    body_length: 73.28
+    body_width: 14.44
+    bridge_width: 14.44
+    central_web: 22.4
+    channel_depth: 1.0
+    channel_floor: 2.0
+    channel_width: 6.6
+    cheek_height: 12.182337649086286
+    clamp_length: 10.0
+    clamp_screw_length: 16
+    compression_gap: 0.5
+    depth: 6.0
+    guide_extension: 2.0
+    island_tip: 23.599999999999998
+    layout: print
+    loop_centre: 18.419999999999998
+    loop_radius: 4.22
+    oobb_hole_positions: &id001 []
+    overlap_teeth: 5
+    piece_count: 3
+    pitch: 2.0
+    post_radius: 2.0
+    print_spacing: 8.0
+    screw_positions:
+    - -5.6
+    - 5.6
+    screw_size: m3
+    screw_z: 9.091168824543143
+    slide_clearance: 0.25
+    split: true
+    stack_height: 2.2800000000000002
+    style: fold_back_independent
+    tooth_height: 0.76
+    transition_x: 26.639999999999997
+    wall: 3.0
+    width_clearance: 0.6
+  end_offset: 3.0
+  guide_extension: 2.0
+  island_tip: 23.599999999999998
+  layout: print
+  loop_centre: 18.419999999999998
+  loop_radius: 4.22
+  lug_back: 19.31
+  lug_front: 10.309999999999999
+  lug_height: 15.182337649086286
+  lug_inner: 5.22
+  lug_outer: 18.72
+  oobb_hole_positions: *id001
+  overlap_teeth: 5
+  piece_count: 4
+  pitch: 2.0
+  post_radius: 2.0
+  print_spacing: 8.0
+  screw_positions:
+  - -8.6
+  - 8.6
+  screw_size: m3
+  screw_z: 9.091168824543143
+  slide_clearance: 0.25
+  split: true
+  stack_height: 2.2800000000000002
+  style: draw_tensioner
+  tooth_height: 0.76
+  transition_x: 26.639999999999997
+  wall: 3.0
+  width_clearance: 0.6
+belt_profile: gt2
+compression_gap: 0.5
+depth: 6
+description: GT2 6 mm belt ends, identical bodies without interlock, two side M3x50
+  draw screws and perpendicular M3 clamp screws, 8 mm adjustment travel
+id: oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3
+layout: print
+oobb_details:
+  adjustment_gap: 6
+  belt_profile: gt2
+  compression_gap: 0.5
+  depth: 6
+  layout: print
+  oobb_name: timing_belt_coupler
+  overlap_teeth: 5
+  screw_size: m3
+  style: draw_tensioner
+overlap_teeth: 5
+screw_size: m3
+style: draw_tensioner
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: timing_belt_coupler
+taxonomy_4: gt2
+taxonomy_5: 6_depth
+taxonomy_6: draw_tensioner
+taxonomy_7: m3
+taxonomy_8: ''
+taxonomy_9: ''

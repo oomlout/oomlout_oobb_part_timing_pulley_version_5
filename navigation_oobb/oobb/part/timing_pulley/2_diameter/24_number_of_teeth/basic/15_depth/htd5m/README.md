@@ -1,0 +1,402 @@
+<!-- oobb-presentation:start -->
+# Oobb Part Timing Pulley 2 Diameter 24 Number Of Teeth Basic 15 Depth Htd5M
+
+AI-generated images and instructions. Errors possible.
+
+## Summary
+
+Parametric timing pulleys, idlers and belt couplers with profile, tooth-count and style variants.
+
+This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+
+![CAD preview](../../../../../../../../../parts/oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m/3dpr_presentation.png)
+
+## Details
+
+**Full OOMP ID:** `oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m`
+
+[Part folder](../../../../../../../../../parts/oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m/) · [OOBB navigation](../../../../../../../../)
+
+| Field | Value |
+| --- | --- |
+| Additional Tooth Depth | 0 |
+| Additional Tooth Width | 0.2 |
+| Belt Clearance | 0.5 |
+| Belt Profile | htd5m |
+| Depth | 15 |
+| Diameter | 2 |
+| Flange Depth | 1 |
+| Flange Extension | 1 |
+| Joining Rotation | 45 |
+| Layout | print |
+| Minimum Web | 1 |
+| Number Of Teeth | 24 |
+| Oobb Hole Minimum Web | 0.3 |
+| Oobb Holes | True |
+| Oobb Name | timing_pulley |
+| Shaft Diameter | 6.5 |
+| Style | basic |
+| Taxonomy | oobb / part / timing_pulley / 2_diameter / 24_number_of_teeth / basic / 15_depth / htd5m |
+
+<details>
+<summary>Full part details: all working.yaml fields</summary>
+
+```yaml
+additional_tooth_depth: 0
+additional_tooth_width: 0.2
+assembled_dimensions:
+  additional_tooth_depth: 0.0
+  additional_tooth_width: 0.2
+  allen_key_access_diameter: 0
+  allen_key_access_z: 0
+  assembled_depth: 17.5
+  bearing_axial_clearance: 0.2
+  bearing_radial_clearance: 0.15
+  belt_bottom: -7.75
+  belt_center: 0
+  belt_depth: 15.5
+  belt_profile: htd5m
+  belt_top: 7.75
+  bottom: -8.75
+  centre_hole_diameter: 6.5
+  centre_keepout: 3.25
+  coupler: {}
+  coupler_axial_clearance: 0.2
+  coupler_mount_rotation: 0
+  coupler_radial_clearance: 0.2
+  depth: 15.0
+  flange_depth: 1.0
+  flange_radius: 19.527093171027442
+  joining_head_radius: 3.6
+  joining_positions:
+  - - 5.550788232314398
+    - 5.550788232314398
+  - - -5.550788232314397
+    - 5.550788232314398
+  - - -5.550788232314399
+    - -5.550788232314397
+  - - 5.550788232314397
+    - -5.550788232314399
+  joining_rotation: 45.0
+  layout: print
+  lower_half_depth: 8.75
+  minimum_web: 1.0
+  mounting_head_radius: 3.6
+  mounting_positions: []
+  mounting_radius_name: m3
+  number_of_teeth: 24
+  oobb_hole_minimum_web: 0.3
+  oobb_hole_positions:
+  - position:
+    - -7.5
+    - 0.0
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 0.0
+    - -7.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 0.0
+    - 7.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 7.5
+    - 0.0
+    radius: 1.8
+    radius_name: m3
+  oobb_holes: true
+  oobb_holes_excluded:
+  - position:
+    - -15.0
+    - 0.0
+    radius: 3.25
+    radius_name: m6
+    reason: tooth_root
+  - position:
+    - -7.5
+    - -7.5
+    radius: 1.8
+    radius_name: m3
+    reason: joining_fastener
+  - position:
+    - -7.5
+    - 7.5
+    radius: 1.8
+    radius_name: m3
+    reason: joining_fastener
+  - position:
+    - 0.0
+    - -15.0
+    radius: 3.25
+    radius_name: m6
+    reason: tooth_root
+  - position:
+    - 0.0
+    - 15.0
+    radius: 3.25
+    radius_name: m6
+    reason: tooth_root
+  - position:
+    - 7.5
+    - -7.5
+    radius: 1.8
+    radius_name: m3
+    reason: joining_fastener
+  - position:
+    - 7.5
+    - 7.5
+    radius: 1.8
+    radius_name: m3
+    reason: joining_fastener
+  - position:
+    - 15.0
+    - 0.0
+    radius: 3.25
+    radius_name: m6
+    reason: tooth_root
+  outside_radius: 18.527093171027442
+  pitch: 5
+  pitch_diameter: 38.197186342054884
+  print_spacing: 49.054186342054884
+  root_radius: 16.220855892974072
+  shaft_diameter: 6.5
+  shared_joining_fasteners: false
+  split: true
+  split_z: 0
+  style: basic
+  top: 8.75
+  upper_half_depth: 8.75
+belt_clearance: 0.5
+belt_profile: htd5m
+bip_39_2_word_array:
+- guide
+- absent
+bip_39_2_word_no_space: guideabsent
+bip_39_2_word_space: guide absent
+bip_39_2_word_underscore: guide_absent
+bip_39_3_word_array:
+- guide
+- absent
+- fix
+bip_39_3_word_no_space: guideabsentfix
+bip_39_3_word_space: guide absent fix
+bip_39_3_word_underscore: guide_absent_fix
+bip_39_full_array:
+- guide
+- absent
+- fix
+- turn
+- execute
+- jar
+- scrub
+- leave
+- frame
+- border
+- join
+- flock
+bip_39_full_no_space: guideabsentfixturnexecutejarscrubleaveframeborderjoinflock
+bip_39_full_space: guide absent fix turn execute jar scrub leave frame border join
+  flock
+bip_39_full_underscore: guide_absent_fix_turn_execute_jar_scrub_leave_frame_border_join_flock
+depth: 15
+description: HTD5M 24 teeth, 15 mm belt, basic
+diameter: 2
+directory: parts/oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m
+flange_depth: 1
+flange_extension: 1
+id: oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m
+id_no_class: oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m
+id_no_size: oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m
+id_no_type: oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m
+joining_rotation: 45
+layout: print
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m
+md5: 678015607564f2eeb073f75c8339e0ac
+md5_10: '6780156075'
+md5_10_upper: '6780156075'
+md5_5: '67801'
+md5_5_upper: '67801'
+md5_6: '678015'
+md5_6_alpha: 41dsl
+md5_6_alpha_upper: 41DSL
+md5_6_upper: '678015'
+minimum_web: 1
+name: Oobb Part Timing Pulley 2 Diameter 24 Number Of Teeth Basic 15 Depth Htd5M
+name_no_class: Oobb Part Timing Pulley 2 Diameter 24 Number Of Teeth Basic 15 Depth
+  Htd5M
+name_no_size: Oobb Part Timing Pulley 2 Diameter 24 Number Of Teeth Basic 15 Depth
+  Htd5M
+name_no_type: Oobb Part Timing Pulley 2 Diameter 24 Number Of Teeth Basic 15 Depth
+  Htd5M
+number_of_teeth: 24
+oobb_details:
+  additional_tooth_depth: 0
+  additional_tooth_width: 0.2
+  belt_clearance: 0.5
+  belt_profile: htd5m
+  depth: 15
+  diameter: 2
+  flange_depth: 1
+  flange_extension: 1
+  joining_rotation: 45
+  layout: print
+  minimum_web: 1
+  number_of_teeth: 24
+  oobb_hole_minimum_web: 0.3
+  oobb_holes: true
+  oobb_name: timing_pulley
+  shaft_diameter: 6.5
+  style: basic
+oobb_hole_minimum_web: 0.3
+oobb_holes: true
+oomp_key: oomp_oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m
+shaft_diameter: 6.5
+style: basic
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: timing_pulley
+taxonomy_3_capital: Timing Pulley
+taxonomy_3_first_letter: t
+taxonomy_3_first_letter_upper: T
+taxonomy_3_length_1: t
+taxonomy_3_length_2: ti
+taxonomy_3_length_3: tim
+taxonomy_3_length_4: timi
+taxonomy_3_length_5: timin
+taxonomy_3_upper: TIMING_PULLEY
+taxonomy_3_upper_length_1: T
+taxonomy_3_upper_length_2: TI
+taxonomy_3_upper_length_3: TIM
+taxonomy_3_upper_length_4: TIMI
+taxonomy_3_upper_length_5: TIMIN
+taxonomy_4: 2_diameter
+taxonomy_4_capital: 2 Diameter
+taxonomy_4_first_letter: '2'
+taxonomy_4_first_letter_upper: '2'
+taxonomy_4_length_1: '2'
+taxonomy_4_length_2: '2_'
+taxonomy_4_length_3: 2_d
+taxonomy_4_length_4: 2_di
+taxonomy_4_length_5: 2_dia
+taxonomy_4_upper: 2_DIAMETER
+taxonomy_4_upper_length_1: '2'
+taxonomy_4_upper_length_2: '2_'
+taxonomy_4_upper_length_3: 2_D
+taxonomy_4_upper_length_4: 2_DI
+taxonomy_4_upper_length_5: 2_DIA
+taxonomy_5: 24_number_of_teeth
+taxonomy_5_capital: 24 Number Of Teeth
+taxonomy_5_first_letter: '2'
+taxonomy_5_first_letter_upper: '2'
+taxonomy_5_length_1: '2'
+taxonomy_5_length_2: '24'
+taxonomy_5_length_3: '24_'
+taxonomy_5_length_4: 24_n
+taxonomy_5_length_5: 24_nu
+taxonomy_5_upper: 24_NUMBER_OF_TEETH
+taxonomy_5_upper_length_1: '2'
+taxonomy_5_upper_length_2: '24'
+taxonomy_5_upper_length_3: '24_'
+taxonomy_5_upper_length_4: 24_N
+taxonomy_5_upper_length_5: 24_NU
+taxonomy_6: basic
+taxonomy_6_capital: Basic
+taxonomy_6_first_letter: b
+taxonomy_6_first_letter_upper: B
+taxonomy_6_length_1: b
+taxonomy_6_length_2: ba
+taxonomy_6_length_3: bas
+taxonomy_6_length_4: basi
+taxonomy_6_length_5: basic
+taxonomy_6_upper: BASIC
+taxonomy_6_upper_length_1: B
+taxonomy_6_upper_length_2: BA
+taxonomy_6_upper_length_3: BAS
+taxonomy_6_upper_length_4: BASI
+taxonomy_6_upper_length_5: BASIC
+taxonomy_7: 15_depth
+taxonomy_7_capital: 15 Depth
+taxonomy_7_first_letter: '1'
+taxonomy_7_first_letter_upper: '1'
+taxonomy_7_length_1: '1'
+taxonomy_7_length_2: '15'
+taxonomy_7_length_3: '15_'
+taxonomy_7_length_4: 15_d
+taxonomy_7_length_5: 15_de
+taxonomy_7_upper: 15_DEPTH
+taxonomy_7_upper_length_1: '1'
+taxonomy_7_upper_length_2: '15'
+taxonomy_7_upper_length_3: '15_'
+taxonomy_7_upper_length_4: 15_D
+taxonomy_7_upper_length_5: 15_DE
+taxonomy_8: ''
+taxonomy_9: htd5m
+taxonomy_9_capital: Htd5M
+taxonomy_9_first_letter: h
+taxonomy_9_first_letter_upper: H
+taxonomy_9_length_1: h
+taxonomy_9_length_2: ht
+taxonomy_9_length_3: htd
+taxonomy_9_length_4: htd5
+taxonomy_9_length_5: htd5m
+taxonomy_9_upper: HTD5M
+taxonomy_9_upper_length_1: H
+taxonomy_9_upper_length_2: HT
+taxonomy_9_upper_length_3: HTD
+taxonomy_9_upper_length_4: HTD5
+taxonomy_9_upper_length_5: HTD5M
+name_proper: Oobb Part Timing Pulley 2 Diameter 24 Number Of Teeth Basic 15 Depth
+  Htd5M
+```
+
+</details>
+
+## Parts
+
+Choose the belt profile and pulley or coupler style. Print layouts and nominal assembled views are alternatives, not additional hardware.
+
+## Assembly
+
+Use the existing project guide for the applicable pulley or coupler assembly. Check the belt, shaft and fastener specifications in the selected part’s metadata.
+
+[Project guide and existing assembly notes](../../../../../../../../../PROJECT_GUIDE.md)
+<!-- oobb-presentation:end -->

@@ -1,0 +1,272 @@
+<!-- oobb-presentation:start -->
+# Oobb Part Timing Belt Coupler Gt2 6 Depth Fold Back M3
+
+AI-generated images and instructions. Errors possible.
+
+## Summary
+
+Parametric timing pulleys, idlers and belt couplers with profile, tooth-count and style variants.
+
+This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+
+![CAD preview](3dpr_presentation.png)
+
+## Details
+
+**Full OOMP ID:** `oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3`
+
+[Part folder](./) · [OOBB navigation](../../navigation_oobb/)
+
+| Field | Value |
+| --- | --- |
+| Belt Profile | gt2 |
+| Compression Gap | 0.5 |
+| Depth | 6 |
+| Layout | print |
+| Oobb Name | timing_belt_coupler |
+| Overlap Teeth | 5 |
+| Style | fold_back |
+| Taxonomy | oobb / part / timing_belt_coupler / gt2 / 6_depth / fold_back / m3 |
+
+<details>
+<summary>Full part details: all working.yaml fields</summary>
+
+```yaml
+assembled_dimensions:
+  assembled_depth: 15.182337649086286
+  base_thickness: 3.0
+  belt_profile: gt2
+  belt_thickness: 1.52
+  belt_width: 6.0
+  bend_radius: 2.0
+  body_length: 62.08
+  body_width: 14.44
+  bridge_width: 14.44
+  central_web: 11.2
+  channel_depth: 1.0
+  channel_floor: 2.0
+  channel_width: 6.6
+  cheek_height: 12.182337649086286
+  clamp_length: 10.0
+  clamp_screw_length: 16
+  compression_gap: 0.5
+  depth: 6.0
+  guide_extension: 2.0
+  island_tip: 18.0
+  layout: print
+  loop_centre: 12.82
+  loop_radius: 4.22
+  oobb_hole_positions: []
+  overlap_teeth: 5
+  piece_count: 2
+  pitch: 2.0
+  post_radius: 2.0
+  print_spacing: 8.0
+  screw_positions:
+  - 0
+  screw_size: m3
+  screw_z: 9.091168824543143
+  slide_clearance: 0.25
+  split: true
+  stack_height: 2.2800000000000002
+  style: fold_back
+  tooth_height: 0.76
+  transition_x: 21.04
+  wall: 3.0
+  width_clearance: 0.6
+belt_profile: gt2
+bip_39_2_word_array:
+- there
+- chaos
+bip_39_2_word_no_space: therechaos
+bip_39_2_word_space: there chaos
+bip_39_2_word_underscore: there_chaos
+bip_39_3_word_array:
+- there
+- chaos
+- loud
+bip_39_3_word_no_space: therechaosloud
+bip_39_3_word_space: there chaos loud
+bip_39_3_word_underscore: there_chaos_loud
+bip_39_full_array:
+- there
+- chaos
+- loud
+- volume
+- today
+- group
+- thank
+- impulse
+- add
+- canal
+- canal
+- quote
+bip_39_full_no_space: therechaosloudvolumetodaygroupthankimpulseaddcanalcanalquote
+bip_39_full_space: there chaos loud volume today group thank impulse add canal canal
+  quote
+bip_39_full_underscore: there_chaos_loud_volume_today_group_thank_impulse_add_canal_canal_quote
+compression_gap: 0.5
+depth: 6
+description: GT2 open belt coupler, 6 mm belt, solid base and upright wrap posts,
+  1 M3 countersunk screw(s), fold_back
+directory: parts/oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3
+id: oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3
+id_no_class: oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3
+id_no_size: oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3
+id_no_type: oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3
+layout: print
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3
+md5: e064ca10faee34cdf7f3910324208458
+md5_10: e064ca10fa
+md5_10_upper: E064CA10FA
+md5_5: e064c
+md5_5_upper: E064C
+md5_6: e064ca
+md5_6_alpha: 8r74a
+md5_6_alpha_upper: 8R74A
+md5_6_upper: E064CA
+name: Oobb Part Timing Belt Coupler Gt2 6 Depth Fold Back M3
+name_no_class: Oobb Part Timing Belt Coupler Gt2 6 Depth Fold Back M3
+name_no_size: Oobb Part Timing Belt Coupler Gt2 6 Depth Fold Back M3
+name_no_type: Oobb Part Timing Belt Coupler Gt2 6 Depth Fold Back M3
+oobb_details:
+  belt_profile: gt2
+  compression_gap: 0.5
+  depth: 6
+  layout: print
+  oobb_name: timing_belt_coupler
+  overlap_teeth: 5
+  style: fold_back
+oomp_key: oomp_oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3
+overlap_teeth: 5
+style: fold_back
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: timing_belt_coupler
+taxonomy_3_capital: Timing Belt Coupler
+taxonomy_3_first_letter: t
+taxonomy_3_first_letter_upper: T
+taxonomy_3_length_1: t
+taxonomy_3_length_2: ti
+taxonomy_3_length_3: tim
+taxonomy_3_length_4: timi
+taxonomy_3_length_5: timin
+taxonomy_3_upper: TIMING_BELT_COUPLER
+taxonomy_3_upper_length_1: T
+taxonomy_3_upper_length_2: TI
+taxonomy_3_upper_length_3: TIM
+taxonomy_3_upper_length_4: TIMI
+taxonomy_3_upper_length_5: TIMIN
+taxonomy_4: gt2
+taxonomy_4_capital: Gt2
+taxonomy_4_first_letter: g
+taxonomy_4_first_letter_upper: G
+taxonomy_4_length_1: g
+taxonomy_4_length_2: gt
+taxonomy_4_length_3: gt2
+taxonomy_4_length_4: gt2
+taxonomy_4_length_5: gt2
+taxonomy_4_upper: GT2
+taxonomy_4_upper_length_1: G
+taxonomy_4_upper_length_2: GT
+taxonomy_4_upper_length_3: GT2
+taxonomy_4_upper_length_4: GT2
+taxonomy_4_upper_length_5: GT2
+taxonomy_5: 6_depth
+taxonomy_5_capital: 6 Depth
+taxonomy_5_first_letter: '6'
+taxonomy_5_first_letter_upper: '6'
+taxonomy_5_length_1: '6'
+taxonomy_5_length_2: '6_'
+taxonomy_5_length_3: 6_d
+taxonomy_5_length_4: 6_de
+taxonomy_5_length_5: 6_dep
+taxonomy_5_upper: 6_DEPTH
+taxonomy_5_upper_length_1: '6'
+taxonomy_5_upper_length_2: '6_'
+taxonomy_5_upper_length_3: 6_D
+taxonomy_5_upper_length_4: 6_DE
+taxonomy_5_upper_length_5: 6_DEP
+taxonomy_6: fold_back
+taxonomy_6_capital: Fold Back
+taxonomy_6_first_letter: f
+taxonomy_6_first_letter_upper: F
+taxonomy_6_length_1: f
+taxonomy_6_length_2: fo
+taxonomy_6_length_3: fol
+taxonomy_6_length_4: fold
+taxonomy_6_length_5: fold_
+taxonomy_6_upper: FOLD_BACK
+taxonomy_6_upper_length_1: F
+taxonomy_6_upper_length_2: FO
+taxonomy_6_upper_length_3: FOL
+taxonomy_6_upper_length_4: FOLD
+taxonomy_6_upper_length_5: FOLD_
+taxonomy_7: m3
+taxonomy_7_capital: M3
+taxonomy_7_first_letter: m
+taxonomy_7_first_letter_upper: M
+taxonomy_7_length_1: m
+taxonomy_7_length_2: m3
+taxonomy_7_length_3: m3
+taxonomy_7_length_4: m3
+taxonomy_7_length_5: m3
+taxonomy_7_upper: M3
+taxonomy_7_upper_length_1: M
+taxonomy_7_upper_length_2: M3
+taxonomy_7_upper_length_3: M3
+taxonomy_7_upper_length_4: M3
+taxonomy_7_upper_length_5: M3
+taxonomy_8: ''
+taxonomy_9: ''
+name_proper: Oobb Part Timing Belt Coupler Gt2 6 Depth Fold Back M3
+```
+
+</details>
+
+## Parts
+
+Choose the belt profile and pulley or coupler style. Print layouts and nominal assembled views are alternatives, not additional hardware.
+
+## Assembly
+
+Use the existing project guide for the applicable pulley or coupler assembly. Check the belt, shaft and fastener specifications in the selected part’s metadata.
+
+[Project guide and existing assembly notes](../../PROJECT_GUIDE.md)
+<!-- oobb-presentation:end -->

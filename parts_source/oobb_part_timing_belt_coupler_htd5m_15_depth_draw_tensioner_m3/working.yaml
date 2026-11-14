@@ -1,0 +1,147 @@
+adjustment_gap: 6
+assembled_dimensions:
+  adjustment_gap: 6.0
+  adjustment_max: 10.0
+  adjustment_min: 2.0
+  adjustment_pitch: 0.5
+  adjustment_travel: 8.0
+  assembled_depth: 18.6
+  base_thickness: 3.0
+  belt_profile: htd5m
+  belt_thickness: 3.81
+  belt_width: 15.0
+  bend_radius: 5.0
+  body_length: 142.44
+  body_width: 48.019999999999996
+  bridge_width: 25.02
+  central_web: 22.4
+  channel_depth: 1.0
+  channel_floor: 2.0
+  channel_width: 15.6
+  cheek_height: 15.6
+  clamp_axis:
+  - 0
+  - 1
+  - 0
+  clamp_length: 25.0
+  clamp_screw_length: 25
+  compression_gap: 0.5
+  depth: 15.0
+  draw_axis:
+  - 1
+  - 0
+  - 0
+  draw_screw_count: 2
+  draw_screw_length: 55
+  draw_screw_size: m3
+  draw_x: 18.955000000000002
+  draw_y: 18.009999999999998
+  draw_z: 8.75
+  end_dimensions:
+    assembled_depth: 18.6
+    base_thickness: 3.0
+    belt_profile: htd5m
+    belt_thickness: 3.81
+    belt_width: 15.0
+    bend_radius: 5.0
+    body_length: 136.44
+    body_width: 25.02
+    bridge_width: 25.02
+    central_web: 22.4
+    channel_depth: 1.0
+    channel_floor: 2.0
+    channel_width: 15.6
+    cheek_height: 15.6
+    clamp_length: 25.0
+    clamp_screw_length: 25
+    compression_gap: 0.5
+    depth: 15.0
+    guide_extension: 5.0
+    island_tip: 35.6
+    layout: print
+    loop_centre: 23.71
+    loop_radius: 9.51
+    oobb_hole_positions: &id001 []
+    overlap_teeth: 5
+    piece_count: 3
+    pitch: 5.0
+    post_radius: 5.0
+    print_spacing: 8.0
+    screw_positions:
+    - -5.6
+    - 5.6
+    screw_size: m3
+    screw_z: 10.8
+    slide_clearance: 0.25
+    split: true
+    stack_height: 5.5600000000000005
+    style: fold_back_independent
+    tooth_height: 2.06
+    transition_x: 43.22
+    wall: 3.0
+    width_clearance: 0.6
+  end_offset: 3.0
+  guide_extension: 5.0
+  island_tip: 35.6
+  layout: print
+  loop_centre: 23.71
+  loop_radius: 9.51
+  lug_back: 21.955000000000002
+  lug_front: 12.955000000000002
+  lug_height: 18.6
+  lug_inner: 10.51
+  lug_outer: 24.009999999999998
+  oobb_hole_positions: *id001
+  overlap_teeth: 5
+  piece_count: 4
+  pitch: 5.0
+  post_radius: 5.0
+  print_spacing: 8.0
+  screw_positions:
+  - -8.6
+  - 8.6
+  screw_size: m3
+  screw_z: 10.8
+  slide_clearance: 0.25
+  split: true
+  stack_height: 5.5600000000000005
+  style: draw_tensioner
+  tooth_height: 2.06
+  transition_x: 43.22
+  wall: 3.0
+  width_clearance: 0.6
+belt_profile: htd5m
+compression_gap: 0.5
+depth: 15
+description: HTD5M 15 mm belt ends, identical bodies without interlock, two side M3x55
+  draw screws and perpendicular M3 clamp screws, 8 mm adjustment travel
+id: oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3
+layout: print
+oobb_details:
+  adjustment_gap: 6
+  belt_profile: htd5m
+  compression_gap: 0.5
+  depth: 15
+  layout: print
+  oobb_name: timing_belt_coupler
+  overlap_teeth: 5
+  screw_size: m3
+  style: draw_tensioner
+overlap_teeth: 5
+screw_size: m3
+style: draw_tensioner
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: timing_belt_coupler
+taxonomy_4: htd5m
+taxonomy_5: 15_depth
+taxonomy_6: draw_tensioner
+taxonomy_7: m3
+taxonomy_8: ''
+taxonomy_9: ''

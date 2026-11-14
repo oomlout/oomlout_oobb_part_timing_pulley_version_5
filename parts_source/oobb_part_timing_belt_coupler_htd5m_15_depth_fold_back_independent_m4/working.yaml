@@ -1,0 +1,75 @@
+assembled_dimensions:
+  assembled_depth: 18.6
+  base_thickness: 3.0
+  belt_profile: htd5m
+  belt_thickness: 3.81
+  belt_width: 15.0
+  bend_radius: 5.0
+  body_length: 140.84
+  body_width: 25.02
+  bridge_width: 25.02
+  central_web: 26.8
+  channel_depth: 1.0
+  channel_floor: 2.0
+  channel_width: 15.6
+  cheek_height: 15.6
+  clamp_length: 25.0
+  clamp_screw_length: 25
+  compression_gap: 0.5
+  depth: 15.0
+  guide_extension: 5.0
+  island_tip: 37.800000000000004
+  layout: print
+  loop_centre: 25.91
+  loop_radius: 9.51
+  oobb_hole_positions: []
+  overlap_teeth: 5
+  piece_count: 3
+  pitch: 5.0
+  post_radius: 5.0
+  print_spacing: 8.0
+  screw_positions:
+  - -6.7
+  - 6.7
+  screw_size: m4
+  screw_z: 10.8
+  slide_clearance: 0.25
+  split: true
+  stack_height: 5.5600000000000005
+  style: fold_back_independent
+  tooth_height: 2.06
+  transition_x: 45.42
+  wall: 3.0
+  width_clearance: 0.6
+belt_profile: htd5m
+compression_gap: 0.5
+depth: 15
+description: HTD5M open belt coupler, 15 mm belt, solid base and upright wrap posts,
+  2 M4 countersunk screw(s), fold_back_independent
+id: oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4
+layout: print
+oobb_details:
+  belt_profile: htd5m
+  compression_gap: 0.5
+  depth: 15
+  layout: print
+  oobb_name: timing_belt_coupler
+  overlap_teeth: 5
+  style: fold_back_independent
+overlap_teeth: 5
+style: fold_back_independent
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: timing_belt_coupler
+taxonomy_4: htd5m
+taxonomy_5: 15_depth
+taxonomy_6: fold_back_independent
+taxonomy_7: m4
+taxonomy_8: ''
+taxonomy_9: ''

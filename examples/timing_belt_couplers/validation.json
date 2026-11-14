@@ -1,0 +1,125 @@
+{
+  "design": "Full-width regular middles; identical tensioner ends with chunky rectangular jaw/base mounts; standard OOBB screw and nut primitives with overhang=True, without custom teardrop reliefs",
+  "part_count": 9,
+  "parts": [
+    {
+      "id": "oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3",
+      "watertight": true,
+      "connected_parts": 2,
+      "all_pieces_on_bed": true,
+      "downward_faces_over_45_degrees": 70,
+      "body_length_mm": 62.08,
+      "clamp_screw_length_mm": 16,
+      "draw_screw_count": 0,
+      "draw_screw_length_mm": null,
+      "volume_mm3": 9464.339
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_m3",
+      "watertight": true,
+      "connected_parts": 2,
+      "all_pieces_on_bed": true,
+      "downward_faces_over_45_degrees": 70,
+      "body_length_mm": 62.08,
+      "clamp_screw_length_mm": 16,
+      "draw_screw_count": 0,
+      "draw_screw_length_mm": null,
+      "volume_mm3": 9464.339
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_m4",
+      "watertight": true,
+      "connected_parts": 2,
+      "all_pieces_on_bed": true,
+      "downward_faces_over_45_degrees": 70,
+      "body_length_mm": 127.44,
+      "clamp_screw_length_mm": 25,
+      "draw_screw_count": 0,
+      "draw_screw_length_mm": null,
+      "volume_mm3": 33277.447
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_independent_m3",
+      "watertight": true,
+      "connected_parts": 3,
+      "all_pieces_on_bed": true,
+      "downward_faces_over_45_degrees": 140,
+      "body_length_mm": 73.28,
+      "clamp_screw_length_mm": 16,
+      "draw_screw_count": 0,
+      "draw_screw_length_mm": null,
+      "volume_mm3": 11530.821
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_independent_m3",
+      "watertight": true,
+      "connected_parts": 3,
+      "all_pieces_on_bed": true,
+      "downward_faces_over_45_degrees": 140,
+      "body_length_mm": 73.28,
+      "clamp_screw_length_mm": 16,
+      "draw_screw_count": 0,
+      "draw_screw_length_mm": null,
+      "volume_mm3": 11530.821
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4",
+      "watertight": true,
+      "connected_parts": 3,
+      "all_pieces_on_bed": true,
+      "downward_faces_over_45_degrees": 140,
+      "body_length_mm": 140.84,
+      "clamp_screw_length_mm": 25,
+      "draw_screw_count": 0,
+      "draw_screw_length_mm": null,
+      "volume_mm3": 38656.517
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3",
+      "watertight": true,
+      "connected_parts": 4,
+      "all_pieces_on_bed": true,
+      "downward_faces_over_45_degrees": 368,
+      "body_length_mm": 79.28,
+      "clamp_screw_length_mm": 16,
+      "draw_screw_count": 2,
+      "draw_screw_length_mm": 50,
+      "volume_mm3": 16527.394
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_gt2_9_depth_draw_tensioner_m3",
+      "watertight": true,
+      "connected_parts": 4,
+      "all_pieces_on_bed": true,
+      "downward_faces_over_45_degrees": 368,
+      "body_length_mm": 79.28,
+      "clamp_screw_length_mm": 16,
+      "draw_screw_count": 2,
+      "draw_screw_length_mm": 50,
+      "volume_mm3": 16527.394
+    },
+    {
+      "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3",
+      "watertight": true,
+      "connected_parts": 4,
+      "all_pieces_on_bed": true,
+      "downward_faces_over_45_degrees": 368,
+      "body_length_mm": 142.44,
+      "clamp_screw_length_mm": 25,
+      "draw_screw_count": 2,
+      "draw_screw_length_mm": 55,
+      "volume_mm3": 43504.246
+    }
+  ],
+  "physical_testing": "Not performed; see DRAW_TENSIONER.md for fit and load test procedure",
+  "regression_tests": {
+    "tests": "150",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "166.022",
+    "timestamp": "2026-11-06T08:05:43.890590+00:00"
+  },
+  "regression_report": "test_results.xml",
+  "print_geometry": "Standard OOBB print-mode overhang features. Round horizontal bores and hex pockets include downward faces beyond 45 degrees; inspect slicer bridge/support handling."
+}
