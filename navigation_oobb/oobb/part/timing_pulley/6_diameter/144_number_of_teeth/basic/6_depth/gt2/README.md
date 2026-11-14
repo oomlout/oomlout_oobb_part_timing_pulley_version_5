@@ -114,6 +114,11 @@ assembled_dimensions:
     radius_name: m3
   - position:
     - -30.0
+    - -30.0
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - -30.0
     - -22.5
     radius: 1.8
     radius_name: m3
@@ -145,6 +150,11 @@ assembled_dimensions:
   - position:
     - -30.0
     - 22.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - -30.0
+    - 30.0
     radius: 1.8
     radius_name: m3
   - position:
@@ -489,6 +499,11 @@ assembled_dimensions:
     radius_name: m3
   - position:
     - 30.0
+    - -30.0
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 30.0
     - -22.5
     radius: 1.8
     radius_name: m3
@@ -520,6 +535,11 @@ assembled_dimensions:
   - position:
     - 30.0
     - 22.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 30.0
+    - 30.0
     radius: 1.8
     radius_name: m3
   - position:
@@ -562,18 +582,6 @@ assembled_dimensions:
     radius_name: m3
     reason: tooth_root
   - position:
-    - -30.0
-    - -30.0
-    radius: 3.25
-    radius_name: m6
-    reason: tooth_root
-  - position:
-    - -30.0
-    - 30.0
-    radius: 3.25
-    radius_name: m6
-    reason: tooth_root
-  - position:
     - -22.5
     - -37.5
     radius: 1.8
@@ -620,18 +628,6 @@ assembled_dimensions:
     - 37.5
     radius: 1.8
     radius_name: m3
-    reason: tooth_root
-  - position:
-    - 30.0
-    - -30.0
-    radius: 3.25
-    radius_name: m6
-    reason: tooth_root
-  - position:
-    - 30.0
-    - 30.0
-    radius: 3.25
-    radius_name: m6
     reason: tooth_root
   - position:
     - 37.5
@@ -721,6 +717,8 @@ name_no_class: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Basic 6 De
 name_no_size: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Basic 6 Depth
   Gt2
 name_no_type: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Basic 6 Depth
+  Gt2
+name_proper: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Basic 6 Depth
   Gt2
 number_of_teeth: 144
 oobb_details:
@@ -873,8 +871,6 @@ taxonomy_9_upper_length_2: GT
 taxonomy_9_upper_length_3: GT2
 taxonomy_9_upper_length_4: GT2
 taxonomy_9_upper_length_5: GT2
-name_proper: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Basic 6 Depth
-  Gt2
 ```
 
 </details>

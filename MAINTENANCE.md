@@ -35,3 +35,41 @@ Publication checks include indexed artifact hashes and an independent full clone
 Raw render caches, build logs, dependency environments and recovery archives are
 excluded. The final measured storage and publication results are recorded in the
 external batch report; retained recovery data is not claimed as freed disk space.
+
+## M3 pattern expansion — 14 November 2026
+
+Reviewed all 35 pulley variants after a printed 60-tooth pulley exposed unused
+grid positions. The generator now retries M3 at a 15 mm grid point when M6 fails
+the clearance checks. Existing holes, tooth profiles, hubs and joining fasteners
+are preserved. The retry includes the M3-specific Allen-key exclusion.
+
+- GT2 60-tooth basic: four additional axial M3 holes, eight pattern holes total.
+- GT2 60-tooth 606 idler: four additional axial M3 holes, four pattern holes total.
+- GT2 144-tooth basic, idler and recessed coupler: four additional M3 holes at
+  (+/-30, +/-30) mm. Existing M6 holes retain their size.
+- Both 6 mm and 9 mm belt widths are updated: ten catalogue variants total.
+  The other 25 pulley variants have no additional positions under these rules.
+
+Clearances use the largest hole radius across print, nominal and laser modes.
+The new holes leave 1.145 mm of material to the conservative root circle on
+60-tooth pulleys and 0.456 mm on 144-tooth pulleys. The latter is a thin wall,
+above the existing 0.3 mm minimum; these are geometry checks, not physical
+strength or print validation. The full counts and positions are recorded in
+[the analysis](examples/oobb_hole_pattern/analysis.json).
+
+Rebuilt the ten affected print/nominal SCAD and STL pairs, metal assembly
+references, metadata, twenty studio sheets and affected comparison examples.
+The pattern comparison now includes the 60-tooth pulley. Visually reviewed the
+60-tooth nominal sheet, the 144-tooth recessed print sheet and pattern comparison.
+
+Validation: `python -m pytest tests/test_timing_pulleys.py -q` passed all 103 tests,
+including rendered hole-diameter and surrounding-wall probes in both 60-tooth
+print halves. Inspected all 35 production print meshes and all 35 nominal meshes
+for watertightness, positive volume, connected parts and open pattern holes.
+`python catalogue.py verify` passed for 44 records, 88 sheets and 690 local links.
+The printable catalogue validation report was refreshed without re-exporting
+unchanged STLs. Source and installed OOBB pulley components match.
+
+To rebuild these sizes after installing the bundled component:
+`python catalogue.py build --filter 60_number_of_teeth` and
+`python catalogue.py build --filter 144_number_of_teeth`.

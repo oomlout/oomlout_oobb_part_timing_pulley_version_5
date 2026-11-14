@@ -250,6 +250,18 @@ difference() {
 						translate(v = [0, 0, -5.25]) {
 							cylinder(h = 10.5, r = 6.0);
 						}
+						translate(v = [-15.0, 0.0, -5.25]) {
+							cylinder(h = 10.5, r = 1.5);
+						}
+						translate(v = [0.0, -15.0, -5.25]) {
+							cylinder(h = 10.5, r = 1.5);
+						}
+						translate(v = [0.0, 15.0, -5.25]) {
+							cylinder(h = 10.5, r = 1.5);
+						}
+						translate(v = [15.0, 0.0, -5.25]) {
+							cylinder(h = 10.5, r = 1.5);
+						}
 						translate(v = [0, 0, -3.1]) {
 							cylinder(h = 6.2, r = 8.65);
 						}

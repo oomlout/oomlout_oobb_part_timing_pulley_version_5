@@ -9,9 +9,9 @@ Parametric timing pulleys, idlers and belt couplers with profile, tooth-count an
 
 This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
 
-![Example CAD preview](parts/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3/3dpr_presentation.png)
+![Example CAD preview](parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2/3dpr_presentation.png)
 
-[Example part](parts/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3/)
+[Example part](parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2/)
 
 ## Details
 

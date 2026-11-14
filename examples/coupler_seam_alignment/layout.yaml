@@ -30,6 +30,7 @@
     oobb_holes: true
     oobb_hole_minimum_web: 0.3
     layout: section
+    belt_profile: gt2
     diameter: 3
     oobb_name: timing_pulley
     show_coupler_reference: true
@@ -69,6 +70,7 @@
     oobb_holes: true
     oobb_hole_minimum_web: 0.3
     layout: section
+    belt_profile: gt2
     diameter: 3
     oobb_name: timing_pulley
     show_coupler_reference: true

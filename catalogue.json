@@ -1,5 +1,6 @@
 {
   "title": "OOBB timing pulleys and couplers",
+  "example_id": "oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2",
   "summary": "Parametric timing pulleys, idlers and belt couplers with profile, tooth-count and style variants.",
   "parts": "Choose the belt profile and pulley or coupler style. Print layouts and nominal assembled views are alternatives, not additional hardware.",
   "assembly": "Use the existing project guide for the applicable pulley or coupler assembly. Check the belt, shaft and fastener specifications in the selected part\u2019s metadata.",

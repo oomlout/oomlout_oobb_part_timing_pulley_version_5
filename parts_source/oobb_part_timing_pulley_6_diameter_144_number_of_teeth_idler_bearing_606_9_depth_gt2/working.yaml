@@ -71,6 +71,11 @@ assembled_dimensions:
     radius_name: m3
   - position:
     - -30.0
+    - -30.0
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - -30.0
     - -22.5
     radius: 1.8
     radius_name: m3
@@ -102,6 +107,11 @@ assembled_dimensions:
   - position:
     - -30.0
     - 22.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - -30.0
+    - 30.0
     radius: 1.8
     radius_name: m3
   - position:
@@ -426,6 +436,11 @@ assembled_dimensions:
     radius_name: m3
   - position:
     - 30.0
+    - -30.0
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 30.0
     - -22.5
     radius: 1.8
     radius_name: m3
@@ -457,6 +472,11 @@ assembled_dimensions:
   - position:
     - 30.0
     - 22.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 30.0
+    - 30.0
     radius: 1.8
     radius_name: m3
   - position:
@@ -499,18 +519,6 @@ assembled_dimensions:
     radius_name: m3
     reason: tooth_root
   - position:
-    - -30.0
-    - -30.0
-    radius: 3.25
-    radius_name: m6
-    reason: tooth_root
-  - position:
-    - -30.0
-    - 30.0
-    radius: 3.25
-    radius_name: m6
-    reason: tooth_root
-  - position:
     - -22.5
     - -37.5
     radius: 1.8
@@ -581,18 +589,6 @@ assembled_dimensions:
     - 37.5
     radius: 1.8
     radius_name: m3
-    reason: tooth_root
-  - position:
-    - 30.0
-    - -30.0
-    radius: 3.25
-    radius_name: m6
-    reason: tooth_root
-  - position:
-    - 30.0
-    - 30.0
-    radius: 3.25
-    radius_name: m6
     reason: tooth_root
   - position:
     - 37.5

@@ -2192,7 +2192,13 @@ difference() {
 						translate(v = [0, 0, -5.25]) {
 							cylinder(h = 10.5, r = 3.25);
 						}
+						translate(v = [-15.0, 0.0, -5.25]) {
+							cylinder(h = 10.5, r = 1.8);
+						}
 						translate(v = [-7.5, 0.0, -5.25]) {
+							cylinder(h = 10.5, r = 1.8);
+						}
+						translate(v = [0.0, -15.0, -5.25]) {
 							cylinder(h = 10.5, r = 1.8);
 						}
 						translate(v = [0.0, -7.5, -5.25]) {
@@ -2201,7 +2207,13 @@ difference() {
 						translate(v = [0.0, 7.5, -5.25]) {
 							cylinder(h = 10.5, r = 1.8);
 						}
+						translate(v = [0.0, 15.0, -5.25]) {
+							cylinder(h = 10.5, r = 1.8);
+						}
 						translate(v = [7.5, 0.0, -5.25]) {
+							cylinder(h = 10.5, r = 1.8);
+						}
+						translate(v = [15.0, 0.0, -5.25]) {
 							cylinder(h = 10.5, r = 1.8);
 						}
 					}
@@ -3631,6 +3643,9 @@ difference() {
 						translate(v = [-37.5, 15.0, -5.25]) {
 							cylinder(h = 10.5, r = 1.8);
 						}
+						translate(v = [-30.0, -30.0, -5.25]) {
+							cylinder(h = 10.5, r = 1.8);
+						}
 						translate(v = [-30.0, -22.5, -5.25]) {
 							cylinder(h = 10.5, r = 1.8);
 						}
@@ -3650,6 +3665,9 @@ difference() {
 							cylinder(h = 10.5, r = 3.25);
 						}
 						translate(v = [-30.0, 22.5, -5.25]) {
+							cylinder(h = 10.5, r = 1.8);
+						}
+						translate(v = [-30.0, 30.0, -5.25]) {
 							cylinder(h = 10.5, r = 1.8);
 						}
 						translate(v = [-22.5, -30.0, -5.25]) {
@@ -3856,6 +3874,9 @@ difference() {
 						translate(v = [22.5, 30.0, -5.25]) {
 							cylinder(h = 10.5, r = 1.8);
 						}
+						translate(v = [30.0, -30.0, -5.25]) {
+							cylinder(h = 10.5, r = 1.8);
+						}
 						translate(v = [30.0, -22.5, -5.25]) {
 							cylinder(h = 10.5, r = 1.8);
 						}
@@ -3875,6 +3896,9 @@ difference() {
 							cylinder(h = 10.5, r = 3.25);
 						}
 						translate(v = [30.0, 22.5, -5.25]) {
+							cylinder(h = 10.5, r = 1.8);
+						}
+						translate(v = [30.0, 30.0, -5.25]) {
 							cylinder(h = 10.5, r = 1.8);
 						}
 						translate(v = [37.5, -15.0, -5.25]) {

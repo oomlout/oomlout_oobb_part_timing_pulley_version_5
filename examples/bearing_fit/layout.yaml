@@ -17,6 +17,7 @@
     oobb_hole_minimum_web: 0.3
     joining_rotation: 45
     layout: print
+    belt_profile: gt2
     diameter: 3
     oobb_name: timing_pulley
   position:
@@ -42,6 +43,7 @@
     oobb_hole_minimum_web: 0.3
     joining_rotation: 45
     layout: print
+    belt_profile: gt2
     diameter: 3
     oobb_name: timing_pulley
   position:
@@ -67,6 +69,7 @@
     oobb_hole_minimum_web: 0.3
     joining_rotation: 45
     layout: print
+    belt_profile: gt2
     diameter: 3
     oobb_name: timing_pulley
   position:

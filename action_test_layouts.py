@@ -85,7 +85,7 @@ def main(render=False, stl=False):
     layouts.append(write_layout("all_tooth_counts", entries, render))
 
     entries = []
-    for teeth, x in [(40, 0), (72, 60), (144, 150)]:
+    for teeth, x in [(40, 0), (60, 45), (72, 100), (144, 190)]:
         settings = choose(options, "basic", teeth)
         settings["layout"] = "assembled"
         values = timing_pulley.dimensions(**settings)

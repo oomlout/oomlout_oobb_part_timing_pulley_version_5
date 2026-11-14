@@ -239,8 +239,9 @@ def test_oobb_holes_cover_available_centred_lattice_without_hardware_collisions(
             x, y = hole["position"]
             assert x / 7.5 == round(x / 7.5)
             assert y / 7.5 == round(y / 7.5)
-            expected_name = "m6" if x % 15 == 0 and y % 15 == 0 else "m3"
-            assert hole["radius_name"] == expected_name
+            on_major_grid = x % 15 == 0 and y % 15 == 0
+            expected_name = hole["radius_name"]
+            assert expected_name in (["m6", "m3"] if on_major_grid else ["m3"])
             assert (x, y) not in locations
             locations.add((x, y))
             radius = max(oobb.gv("hole_radius_" + expected_name, mode) for mode in ["3dpr", "true", "laser"])
@@ -254,6 +255,15 @@ def test_oobb_holes_cover_available_centred_lattice_without_hardware_collisions(
                 assert math.dist([x, y], joining) >= radius + values["joining_head_radius"] + web
             for mount in values["mounting_positions"]:
                 assert math.dist([x, y], mount) >= radius + values["mounting_head_radius"] + web
+            if on_major_grid and expected_name == "m3":
+                # A fallback is justified only if the larger M6 cannot fit.
+                m6 = max(oobb.gv("hole_radius_m6", mode) for mode in ["3dpr", "true", "laser"])
+                assert (
+                    math.hypot(x, y) + m6 + web > values["root_radius"]
+                    or math.hypot(x, y) - m6 - web < centre_radius
+                    or any(math.dist([x, y], p) < m6 + values["joining_head_radius"] + web for p in values["joining_positions"])
+                    or any(math.dist([x, y], p) < m6 + values["mounting_head_radius"] + web for p in values["mounting_positions"])
+                )
             if values["allen_key_access_diameter"] and expected_name != "m6":
                 clearance = radius + values["allen_key_access_diameter"] / 2 + web
                 assert not (x >= 0 and abs(y) < clearance)
@@ -269,11 +279,54 @@ def test_oobb_holes_cover_available_centred_lattice_without_hardware_collisions(
                     assert point in locations | excluded
 
 
-@pytest.mark.parametrize("teeth,m3,m6", [(16, 0, 0), (30, 0, 0), (36, 4, 0), (40, 4, 0), (48, 4, 0), (60, 4, 0), (72, 12, 4), (144, 72, 20)])
+@pytest.mark.parametrize("teeth,m3,m6", [(16, 0, 0), (30, 0, 0), (36, 4, 0), (40, 4, 0), (48, 4, 0), (60, 8, 0), (72, 12, 4), (144, 76, 20)])
 def test_basic_pattern_counts(teeth, m3, m6):
     values = timing_pulley.dimensions(**option(teeth=teeth))
     assert sum(hole["radius_name"] == "m3" for hole in values["oobb_hole_positions"]) == m3
     assert sum(hole["radius_name"] == "m6" for hole in values["oobb_hole_positions"]) == m6
+
+
+@pytest.mark.parametrize("style", ["basic", "idler_bearing_606"])
+@pytest.mark.parametrize("depth", [6, 9])
+def test_60_tooth_adds_four_axial_m3_holes_with_over_one_mm_root_wall(style, depth):
+    values = timing_pulley.dimensions(**option(style, 60, depth))
+    holes = {tuple(h["position"]): h for h in values["oobb_hole_positions"]}
+    for point in [(-15, 0), (15, 0), (0, -15), (0, 15)]:
+        assert holes[point]["radius_name"] == "m3"
+        assert values["root_radius"] - 15 - holes[point]["radius"] > 1
+
+
+def test_fallback_respects_custom_web_and_m3_key_access():
+    values = timing_pulley.dimensions(number_of_teeth=60, oobb_hole_minimum_web=1.2)
+    assert not any(h["position"] == [15, 0] for h in values["oobb_hole_positions"])
+    parameters = option("mechanical_coupling_recessed", 72)
+    parameters.update(number_of_teeth=60, depth=15)
+    values = timing_pulley.dimensions(**parameters)
+    holes = {tuple(h["position"]): h["radius_name"] for h in values["oobb_hole_positions"]}
+    assert holes[(-15, 0)] == holes[(0, -15)] == holes[(0, 15)] == "m3"
+    assert (15, 0) not in holes  # M3 cannot inherit M6's keyway exception.
+
+
+@pytest.mark.mesh
+@pytest.mark.parametrize("style", ["basic", "idler_bearing_606"])
+@pytest.mark.parametrize("depth", [6, 9])
+def test_new_60_tooth_holes_are_open_and_enclosed_in_both_printed_halves(render, style, depth):
+    from validate_catalogue import check_oobb_through_holes
+
+    parameters = option(style, 60, depth)
+    values = timing_pulley.dimensions(**parameters)
+    mesh = render(parameters)
+    assert len(mesh.split()) == 2
+    check_oobb_through_holes(mesh, values)
+    # Probe across the actual M3 diameter and the surrounding wall, not only
+    # the empty centre, at both faces and inside each half.
+    for shift, height in [(0, values["lower_half_depth"]), (values["print_spacing"], values["upper_half_depth"])]:
+        for z in [0.15, height / 2, height - 0.15]:
+            for x, y in [(-15, 0), (15, 0), (0, -15), (0, 15)]:
+                for angle in range(0, 360, 45):
+                    dx, dy = math.cos(math.radians(angle)), math.sin(math.radians(angle))
+                    assert not material_at(mesh, shift + x + 1.7 * dx, y + 1.7 * dy, z)
+                    assert material_at(mesh, shift + x + 2.0 * dx, y + 2.0 * dy, z)
 
 
 def test_grid_can_be_disabled_and_invalid_pattern_settings_are_rejected():
