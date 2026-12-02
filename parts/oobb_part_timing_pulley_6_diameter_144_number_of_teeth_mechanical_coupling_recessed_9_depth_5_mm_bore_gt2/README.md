@@ -7,9 +7,9 @@ AI-generated images and instructions. Errors possible.
 
 Parametric timing pulleys, idlers and belt couplers with profile, tooth-count and style variants.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![CAD preview](3dpr_presentation.png)
+[![CAD preview](3dpr_presentation.png)](./)
 
 ## Details
 
@@ -968,6 +968,18 @@ taxonomy_9_upper_length_5: GT2
 ## Parts
 
 Choose the belt profile and pulley or coupler style. Print layouts and nominal assembled views are alternatives, not additional hardware.
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Mechanical Coupling Recessed 9 Depth 5 Mm Bore Gt2 | 2 | Print in the supplied orientation. Load teal PLA in slot 2. |
+
+[Plate details (YAML)](plates.yaml)
 
 ## Assembly
 

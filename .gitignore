@@ -7,6 +7,7 @@ temporary/
 
 # Catalogue caches and retained recovery material (not publication assets)
 /build/
+*.[zZ][iI][pP]
 /.archives/
 /.venv/
 /.dependencies/

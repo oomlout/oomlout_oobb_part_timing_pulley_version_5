@@ -1,0 +1,66 @@
+project: Oobb Part Timing Belt Coupler Htd5M 15 Depth Draw Tensioner M3
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 3a81a396e5183273d2da1b367192b60d8e3c9169df17cb6ab954ba9721f31f59
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3
+    name: Oobb Part Timing Belt Coupler Htd5M 15 Depth Draw Tensioner M3
+    source_stls:
+    - parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/3dpr.stl
+    source_sha256:
+    - f824afc19a0caf9f1b31eefe2707695e09f49dd01ea7ec75d7f34ad01cf29a92
+    objects:
+    - name: Left tensioner body
+      filament: 2
+    - name: Right tensioner body
+      filament: 2
+    - name: Left clamp jaw
+      filament: 1
+    - name: Right clamp jaw
+      filament: 1
+    printed_pieces: 4
+    notes: Print in the supplied orientation. Load black PLA in slot 1 and teal in
+      slot 2.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 72c949c429b08144b1adf97e33abe6dcd3a7ff06b5370ffde3bfd7a5085a636c
+slice_validation:
+- file: working.3mf
+  sha256: 3a81a396e5183273d2da1b367192b60d8e3c9169df17cb6ab954ba9721f31f59
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 4
+    filament_changes: 78
+    filament_slots:
+    - 1
+    - 2
+    gcode_bytes: 3648663
+    warnings: ''

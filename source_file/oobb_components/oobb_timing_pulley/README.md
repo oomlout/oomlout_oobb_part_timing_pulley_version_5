@@ -7,9 +7,22 @@ The origin is the belt centre; `split_z` records the mating plane. Both split ma
 the print layout; the lower half is flipped about X. Whole-part `rot` and `pos`
 are applied after the layout.
 
-Styles: `basic`, `idler_bearing_606`, `mechanical_coupling_underneath`, and
-`mechanical_coupling_recessed`. Small GT2 basic pulleys below 40 teeth are one piece.
+The component supports `basic`, `idler_bearing_606`, `mechanical_coupling_underneath`,
+`mechanical_coupling_recessed`, `split_grub` and `extended_hub`.
+Small GT2 basic pulleys below 40 teeth are one piece.
 Invalid hardware combinations raise `ValueError` before drawing.
+
+For either printed shaft lock, set `shaft_bore=5` or `shaft_bore=6` for the nominal
+shaft diameter in millimetres. The model adds 0.25 mm of diametral clearance.
+The split-grub design seats a radial M3 nut at the seam and admits an M3 × 6
+grub screw and a straight hex key through the rim. The extended hub adds 12 mm
+above the upper flange. Its top slot accepts an M3 nut for a radial M3 × 10
+countersunk screw. The `section` layout exposes the radial screw axis on both styles.
+
+An extended hub becomes a single printed piece when its four joining screws
+would cross the hub or the tooth roots. The hub may project beyond the flange.
+In that case the print layout puts the hub face on the bed. GT2 16T with a 6 mm
+shaft uses a 0.8 mm minimum root wall. An explicit larger `minimum_web` is respected.
 
 Set `belt_profile="htd5m"` for 5 mm pitch HTD teeth; the default `"gt2"`
 retains the existing 2 mm pitch geometry. For example:
@@ -48,8 +61,9 @@ falling back to M3 at the same position when M6 cannot fit, and M3 at intervenin
 7.5 mm positions. Every fallback repeats all clearance checks, including the
 M3-specific Allen-key exclusion. The central bore is retained. A hole is added
 only when its full mode-aware envelope clears the tooth roots, centre pocket or
-metal flange, joining and coupling hardware. M3 holes also clear the single +X
-Allen-key window; M6 holes may cross it. The minimum
+metal flange, joining and coupling hardware. Split-grub pulleys reserve the
+entire +X driver passage against both M3 and M6 mounting holes. On recessed
+metal coupler pulleys only M3 holes are excluded by the window. The minimum
 web is `oobb_hole_minimum_web=0.3` mm. `joining_rotation=45` offsets basic and
 idler joining fasteners from the grid axes. Recessed couplers default to
 `joining_rotation=0`, placing the separate joining screws on the X/Y axes to

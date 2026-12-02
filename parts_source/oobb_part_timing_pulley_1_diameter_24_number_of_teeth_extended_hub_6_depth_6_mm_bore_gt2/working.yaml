@@ -1,0 +1,94 @@
+assembled_dimensions:
+  additional_tooth_depth: 0.0
+  additional_tooth_width: 0.2
+  allen_key_access_diameter: 0
+  allen_key_access_z: 0
+  assembled_depth: 20.5
+  bearing_axial_clearance: 0.2
+  bearing_radial_clearance: 0.15
+  belt_bottom: -3.25
+  belt_center: 0
+  belt_depth: 6.5
+  belt_profile: gt2
+  belt_top: 3.25
+  bottom: -4.25
+  centre_hole_diameter: 6.25
+  centre_keepout: 14.0
+  coupler: {}
+  coupler_axial_clearance: 0.2
+  coupler_mount_rotation: 0
+  coupler_radial_clearance: 0.2
+  depth: 6.0
+  flange_depth: 1.0
+  flange_radius: 8.385437268410977
+  head_seat_x: 12.35
+  hub_height: 12
+  hub_radius: 14.0
+  joining_head_radius: 3.6
+  joining_positions: []
+  joining_rotation: 45.0
+  layout: print
+  lower_half_depth: 4.25
+  minimum_web: 1.0
+  mounting_head_radius: 3.6
+  mounting_positions: []
+  mounting_radius_name: m3
+  number_of_teeth: 24
+  nut_depth: 3
+  nut_x: 6.25
+  oobb_hole_minimum_web: 0.3
+  oobb_hole_positions: []
+  oobb_holes: true
+  oobb_holes_excluded: []
+  outside_radius: 7.385437268410977
+  pitch: 2
+  pitch_diameter: 15.278874536821952
+  print_hub_down: true
+  print_spacing: 26.770874536821953
+  root_radius: 6.485437268410976
+  screw_z: 10.25
+  shaft_bore: 6.0
+  shaft_diameter: 6.25
+  shared_joining_fasteners: false
+  split: false
+  split_z: 0
+  style: extended_hub
+  top: 4.25
+  upper_half_depth: 16.25
+belt_profile: gt2
+depth: 6
+description: GT2 24 teeth, 6 mm belt, extended hub, 6 mm shaft
+diameter: 1
+id: oobb_part_timing_pulley_1_diameter_24_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2
+joining_rotation: 45
+layout: print
+number_of_teeth: 24
+oobb_details:
+  belt_profile: gt2
+  depth: 6
+  diameter: 1
+  joining_rotation: 45
+  layout: print
+  number_of_teeth: 24
+  oobb_holes: true
+  oobb_name: timing_pulley
+  shaft_bore: 6
+  style: extended_hub
+oobb_holes: true
+shaft_bore: 6
+style: extended_hub
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: timing_pulley
+taxonomy_4: 1_diameter
+taxonomy_5: 24_number_of_teeth
+taxonomy_6: extended_hub
+taxonomy_7: 6_depth
+taxonomy_8: 6_mm_bore
+taxonomy_9: gt2

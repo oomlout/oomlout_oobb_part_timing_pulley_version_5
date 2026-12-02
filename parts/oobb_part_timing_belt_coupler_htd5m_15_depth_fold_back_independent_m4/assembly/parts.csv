@@ -1,0 +1,5 @@
+part,quantity,id,md5,md5_6_alpha,short_url,identity_source
+Coupler body,1,oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4/body,,,,
+Clamp jaw,2,oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4/jaw,,,,
+M4 nut,2,hardware_nut_m4,f94c8e0981af165d5b2845062b877a5d,9q6j2,https://oom.lt/a/9q6j2,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m4
+M4 × 25 countersunk,2,hardware_screw_countersunk_hex_head_black_m4_diameter_25_mm_length,7985ec4702405660c0c46248085923c4,4qp64,https://oom.lt/a/4qp64,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m4_diameter_25_mm_length

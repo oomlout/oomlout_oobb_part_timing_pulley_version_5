@@ -1,0 +1,58 @@
+project: Oobb Part Timing Pulley 4 Diameter 96 Number Of Teeth Extended Hub 9 Depth
+  5 Mm Bore Gt2
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 02676826bc840aad422387b78907765899f70fad52e3ed2cf2b454941ca3af80
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 4 Diameter 96 Number Of Teeth Extended Hub 9 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 0ed7da0e9e77ba2a5a7ea8c282f026557ef191eef011ccd7386ca7c106f75fe0
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 72c949c429b08144b1adf97e33abe6dcd3a7ff06b5370ffde3bfd7a5085a636c
+slice_validation:
+- file: working.3mf
+  sha256: 02676826bc840aad422387b78907765899f70fad52e3ed2cf2b454941ca3af80
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5495873
+    warnings: ''

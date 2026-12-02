@@ -7,9 +7,9 @@ AI-generated images and instructions. Errors possible.
 
 Parametric timing pulleys, idlers and belt couplers with profile, tooth-count and style variants.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![CAD preview](../../../../../../../../../../parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/3dpr_presentation.png)
+[![CAD preview](../../../../../../../../../../parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/3dpr_presentation.png)](../../../../../../../../../../parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/)
 
 ## Details
 
@@ -609,6 +609,18 @@ name_proper: Oobb Part Timing Pulley 4 Diameter 36 Number Of Teeth Mechanical Co
 ## Parts
 
 Choose the belt profile and pulley or coupler style. Print layouts and nominal assembled views are alternatives, not additional hardware.
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](../../../../../../../../../../parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Oobb Part Timing Pulley 4 Diameter 36 Number Of Teeth Mechanical Coupling Recessed 15 Depth 5 Mm Bore Htd5M | 2 | Print in the supplied orientation. Load teal PLA in slot 2. |
+
+[Plate details (YAML)](../../../../../../../../../../parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/plates.yaml)
 
 ## Assembly
 

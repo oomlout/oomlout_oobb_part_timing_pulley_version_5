@@ -6,4 +6,5 @@
 [Parent category](../)
 
 - [basic](basic/)
+- [extended_hub](extended_hub/)
 <!-- oobb-presentation:end -->

@@ -5,6 +5,9 @@ supplies its metadata and geometry parameters. The existing project geometry
 functions remain in `working_scad.py`. The refresh preserves the active catalogue,
 including local geometry changes, and never scans archived or legacy folders.
 
+Deliver builds through the individual files in `parts/`. Skip ZIP generation
+when building or sharing the catalogue.
+
 ## Rebuild
 
 Install `requirements-catalogue.txt` in the project's configured Python environment.
@@ -32,15 +35,15 @@ with older navigation callers and generates only text.
 
 ## Documentation contract
 
-Root READMEs contain Summary, Details, Parts and Assembly, one example and a link
+Root READMEs contain Summary, Details, Parts, 3D Print and Assembly, one example and a link
 to the first branching discovery category. They do not enumerate every part or
 file. Every part page includes the full OOMP ID, complete YAML details, a preview
 where printable geometry exists, and links to folders. Purchased hardware is labelled
 explicitly and gets no invented mesh. Existing project instructions are retained in
 `PROJECT_GUIDE.md` when present. Text outside generation markers is preserved.
 
-Navigation categories contain README files; terminal records contain README.md and
-oomp_id.txt only. Final selection links go directly to the canonical part folder.
+Navigation categories contain README files; printable terminal records contain README.md,
+oomp_id.txt and a byte-identical copy of the canonical production STL. Final selection links go directly to the canonical part folder.
 The generator refuses to silently remove legacy copied assets: archive those first.
 
 ## Rendering and validation
@@ -68,3 +71,17 @@ independent full clone before expiring old local reflogs or collecting objects.
 Do not claim GitHub server storage is reclaimed simply because its branch changed.
 
 [Refresh record](MAINTENANCE.md)
+
+## Editable printer projects
+
+Install `components/print_profiles/requirements.txt`, then run `python working_3mf.py --slice` to build and slice all projects. The combined collection is in `output/main/`; each design also has a 3MF and `plates.yaml` in its own `parts/<id>/` folder. At most nine named plates share a 3MF.
+
+Each production STL is split into its actual closed physical pieces, labelled from the owning print-layout recipe. Established positions and orientations are retained when they fit the P1S bed; the checked fallback layout keeps the same orientation. Coupler bodies use teal PLA in slot 2 and their jaws use black PLA in slot 1. Pulley pieces use teal PLA in slot 2. The YAML indexes record source/archive hashes, local plate numbers and slicer checks.
+
+The P1S profile permits supports to start on the model and disables critical-region-only and small-overhang filtering. This is needed for the small extended-hub pulleys; inspect and remove supports carefully. Run `python validate_print_projects.py --workers 2` to independently slice all part and combined plates and save the audit under `build/`.
+
+A filtered run, `python working_3mf.py --filter <id-fragment> --slice`, refreshes only matching part projects and does not alter the combined collection. The normal `catalogue.py build` calls the print writer after CAD export and before documentation. STL geometry and fit assumptions remain those in the project-specific guide and component source.
+
+## Coupler assembly books
+
+`python working_coupler_books.py` builds the illustrated coupler books from the source placement and hardware specification; use `--filter <id-fragment>` for a single design. The normal catalogue build runs this stage before generating README links. The HTD5M draw-tensioner book remains in ignored `build/draft_books/`: its specified M3 × 55 socket screw has no verified OOMP record. Do not publish that draft until the missing hardware record or an explicitly accepted exception resolves it.

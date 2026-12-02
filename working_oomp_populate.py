@@ -12,6 +12,10 @@ from oomp_populate_helper import build_oomp_id, write_extras
 from oobb_components import timing_pulley, timing_belt_coupler
 
 
+GT2_TEETH = (16, 20, 24, 30, 36, 40, 48, 60, 72, 96, 144)
+HTD5M_TEETH = (10, 20, 24, 28, 36, 48, 56)
+
+
 def get_couplers():
     path = Path(__file__).parent / "source_file" / "dimension" / "flange" / "dimension.csv"
     couplers = []
@@ -51,12 +55,24 @@ def get_belt_coupler_options():
     return options
 
 
+def pulley_review_options():
+    """One example per review size and shaft lock. Width is the OOBB diameter class."""
+    options = []
+    for profile, width, teeth in [("gt2", 6, (96, 144)), ("htd5m", 15, (10, 20, 28, 36, 48, 56))]:
+        for count in teeth:
+            options.append(dict(belt_profile=profile, number_of_teeth=count, depth=width, style="basic"))
+    for bore in (5, 6):
+        options.append(dict(belt_profile="gt2", number_of_teeth=96, depth=6, style="split_grub", shaft_bore=bore))
+        options.append(dict(belt_profile="htd5m", number_of_teeth=36, depth=15, style="extended_hub", shaft_bore=bore))
+    return options
+
+
 def get_options(**kwargs):
     options = []
 
     # All tooth counts and nominal belt widths from v4 get_pulleys(). Smaller
     # basic pulleys remain single-piece because M3 joining screws do not fit.
-    for number_of_teeth in [16, 20, 24, 30, 36, 40, 48, 60, 72, 144]:
+    for number_of_teeth in GT2_TEETH:
         for depth in [6, 9]:
             option = {
                 "number_of_teeth": number_of_teeth,
@@ -73,8 +89,9 @@ def get_options(**kwargs):
                 "oobb_hole_minimum_web": 0.3,
                 "joining_rotation": 45,
                 "layout": "print",
-                "legacy_source": "C:/gh/oomlout_oobb_version_4/oobb_make_sets.py:get_pulleys",
             }
+            if number_of_teeth != 96:
+                option["legacy_source"] = "C:/gh/oomlout_oobb_version_4/oobb_make_sets.py:get_pulleys"
             if number_of_teeth == 16:
                 option["minimum_web"] = 0.6
             if number_of_teeth == 40:
@@ -82,7 +99,7 @@ def get_options(**kwargs):
             options.append(copy.deepcopy(option))
 
     # A 606 is 6 x 17 x 6 mm. Retaining lips and M3 hardware need >=60 teeth.
-    for number_of_teeth in [60, 72, 144]:
+    for number_of_teeth in [60, 72, 96, 144]:
         for depth in [6, 9]:
             option = {
                 "number_of_teeth": number_of_teeth,
@@ -109,7 +126,7 @@ def get_options(**kwargs):
     # The full CSV remains the measured source; it is not a request to generate
     # every bore or an external underside adapter.
     coupler = next(item for item in get_couplers() if item["bore"] == 5)
-    for number_of_teeth in [72, 144]:
+    for number_of_teeth in [72, 96, 144]:
         for depth in [6, 9]:
             option = {
                 "number_of_teeth": number_of_teeth,
@@ -135,108 +152,33 @@ def get_options(**kwargs):
             }
             options.append(copy.deepcopy(option))
 
-    # HTD5M examples. Copy a dictionary and change teeth/depth/style to add
-    # sizes; depth is the nominal belt width, and fit allowances stay explicit.
-    options.extend([
-        {
-            "belt_profile": "htd5m",
-            "number_of_teeth": 20,
-            "depth": 15,
-            "style": "basic",
-            "shaft_diameter": 6.5,
-            "belt_clearance": 0.5,
-            "flange_depth": 1,
-            "flange_extension": 1,
-            "minimum_web": 1,
-            "additional_tooth_width": 0.2,
-            "additional_tooth_depth": 0,
-            "oobb_holes": True,
-            "oobb_hole_minimum_web": 0.3,
-            "joining_rotation": 45,
-            "layout": "print",
-        },
-        {
-            "belt_profile": "htd5m",
-            "number_of_teeth": 24,
-            "depth": 15,
-            "style": "basic",
-            "shaft_diameter": 6.5,
-            "belt_clearance": 0.5,
-            "flange_depth": 1,
-            "flange_extension": 1,
-            "minimum_web": 1,
-            "additional_tooth_width": 0.2,
-            "additional_tooth_depth": 0,
-            "oobb_holes": True,
-            "oobb_hole_minimum_web": 0.3,
-            "joining_rotation": 45,
-            "layout": "print",
-        },
-        {
-            "belt_profile": "htd5m",
-            "number_of_teeth": 36,
-            "depth": 15,
-            "style": "basic",
-            "shaft_diameter": 6.5,
-            "belt_clearance": 0.5,
-            "flange_depth": 1,
-            "flange_extension": 1,
-            "minimum_web": 1,
-            "additional_tooth_width": 0.2,
-            "additional_tooth_depth": 0,
-            "oobb_holes": True,
-            "oobb_hole_minimum_web": 0.3,
-            "joining_rotation": 45,
-            "layout": "print",
-        },
-        {
-            "belt_profile": "htd5m",
-            "number_of_teeth": 36,
-            "depth": 15,
-            "style": "idler_bearing_606",
-            "bearing_size": "606",
-            "bearing_inner_diameter": 6,
-            "bearing_outer_diameter": 17,
-            "bearing_depth": 6,
-            "bearing_radial_clearance": 0.15,
-            "bearing_axial_clearance": 0.2,
-            "belt_clearance": 0.5,
-            "flange_depth": 1,
-            "flange_extension": 1,
-            "minimum_web": 1,
-            "additional_tooth_width": 0.2,
-            "additional_tooth_depth": 0,
-            "oobb_holes": True,
-            "oobb_hole_minimum_web": 0.3,
-            "joining_rotation": 45,
-            "layout": "print",
-        },
-        {
-            "belt_profile": "htd5m",
-            "number_of_teeth": 36,
-            "depth": 15,
-            "style": "mechanical_coupling_recessed",
-            "coupler": copy.deepcopy(coupler),
-            "coupler_bore": 5,
-            "coupler_oomp_id": "mechanical_coupler_flange_name_5_mm_bore",
-            "coupler_source": "C:/od/OneDrive/docs/oomp_mechanical_coupler/source_file/dimension/flange/dimension.csv",
-            "coupler_radial_clearance": 0.2,
-            "coupler_axial_clearance": 0.2,
-            "coupler_grub_screw_from_flange": 5,
-            "coupler_mount_rotation": 45,
-            "allen_key_access_diameter": 4,
-            "belt_clearance": 0.5,
-            "flange_depth": 1,
-            "flange_extension": 1,
-            "minimum_web": 1,
-            "additional_tooth_width": 0.2,
-            "additional_tooth_depth": 0,
-            "oobb_holes": True,
-            "oobb_hole_minimum_web": 0.3,
-            "joining_rotation": 0,
-            "layout": "print",
-        },
-    ])
+    # Use the same fastener and belt allowances as the existing GT2 families.
+    # The HTD5M tooth roots and 15 mm belt permit a different hardware range.
+    for style, counts in [
+        ("basic", HTD5M_TEETH),
+        ("idler_bearing_606", (28, 36, 48, 56)),
+        ("mechanical_coupling_recessed", (20, 24, 28, 36, 48, 56)),
+    ]:
+        template = next(o for o in options if o["style"] == style and o["number_of_teeth"] == 72)
+        for count in counts:
+            option = dict(template, belt_profile="htd5m", number_of_teeth=count, depth=15,
+                          additional_tooth_width=0.2, additional_tooth_depth=0)
+            option.pop("legacy_source", None)
+            options.append(option)
+
+    # The split grub needs room in the belt body. The extended hub sits above it.
+    # dimensions() checks the nut, driver and joining hardware on every build.
+    for profile, depths, grub_counts, hub_counts in [
+        ("gt2", (6, 9), (60, 72, 96, 144), GT2_TEETH),
+        ("htd5m", (15,), (28, 36, 48, 56), HTD5M_TEETH),
+    ]:
+        for style, counts in [("split_grub", grub_counts), ("extended_hub", hub_counts)]:
+            for count in counts:
+                for depth in depths:
+                    for bore in (5, 6):
+                        options.append(dict(belt_profile=profile, number_of_teeth=count, depth=depth,
+                                            style=style, shaft_bore=bore, layout="print",
+                                            oobb_holes=True, joining_rotation=45))
 
     # Taxonomy is a projection of the explicit option, never the geometry input.
     for option in options:
@@ -250,8 +192,8 @@ def get_options(**kwargs):
         option["taxonomy_5"] = f"{option['number_of_teeth']}_number_of_teeth"
         option["taxonomy_6"] = option["style"]
         option["taxonomy_7"] = f"{option['depth']}_depth"
-        if "coupler_bore" in option:
-            bore_name = f"{option['coupler_bore']:g}".replace(".", "_")
+        if "coupler_bore" in option or "shaft_bore" in option:
+            bore_name = f"{option.get('coupler_bore', option.get('shaft_bore')):g}".replace(".", "_")
             option["taxonomy_8"] = f"{bore_name}_mm_bore"
         option["taxonomy_9"] = option["belt_profile"]
         option["id"] = build_oomp_id(option)
@@ -265,6 +207,9 @@ def get_options(**kwargs):
         option["assembled_dimensions"] = values
         profile_name = option.get("belt_profile", "gt2").upper()
         option["description"] = f"{profile_name} {option['number_of_teeth']} teeth, {option['depth']} mm belt, {option['style'].replace('_', ' ')}"
+
+        if "shaft_bore" in option:
+            option["description"] += f", {option['shaft_bore']} mm shaft"
 
     return options + get_belt_coupler_options()
 

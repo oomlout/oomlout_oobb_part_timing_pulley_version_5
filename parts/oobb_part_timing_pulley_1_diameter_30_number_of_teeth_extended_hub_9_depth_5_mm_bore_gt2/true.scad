@@ -1,0 +1,66 @@
+$fn = 50;
+
+use <pulley_gt2.scad>;
+
+difference() {
+	union() {
+		translate(v = [0, 0, 0]) {
+			rotate(a = [0, 0, 0]) {
+				difference() {
+					union() {
+						translate(v = [0, 0, -4.75]) {
+							pulley_gt2(depth = 9.5, number_of_teeth = 30, tooth_depth_clearance = 0.0, tooth_width_clearance = 0.2);
+						}
+						translate(v = [0, 0, -5.75]) {
+							cylinder(h = 1.0, r = 10.295296585513722);
+						}
+						translate(v = [0, 0, 4.75]) {
+							cylinder(h = 1.0, r = 10.295296585513722);
+						}
+						translate(v = [0, 0, 5.75]) {
+							cylinder(h = 12, r = 13.5);
+						}
+					}
+					union() {
+						translate(v = [5.75, 0, 11.75]) {
+							rotate(a = [0, -90, 0]) {
+								difference() {
+									union() {
+										translate(v = [0, 0, -1.5]) {
+											linear_extrude(height = 3) {
+												polygon(points = [[3.1734999999999998, 0.0], [1.5867500000000003, 2.7483316189099156], [-1.5867499999999992, 2.748331618909916], [-3.1734999999999998, 3.886416617094125e-16], [-1.5867500000000012, -2.748331618909915], [1.5867499999999977, -2.748331618909917]]);
+											}
+										}
+									}
+									union();
+								}
+							}
+						}
+						translate(v = [4.21, -3.0381799479017264, 11.75]) {
+							cube(size = [3.08, 6.076359895803453, 12]);
+						}
+						translate(v = [0, 0, 11.75]) {
+							rotate(a = [0, 90, 0]) {
+								cylinder(h = 11.85, r = 1.8);
+							}
+						}
+						translate(v = [10.05, 0, 11.75]) {
+							rotate(a = [0, 90, 0]) {
+								cylinder(h = 1.8, r1 = 1.8, r2 = 3.6);
+							}
+						}
+						translate(v = [11.85, 0, 11.75]) {
+							rotate(a = [0, 90, 0]) {
+								cylinder(h = 2.6500000000000004, r = 3.6);
+							}
+						}
+						translate(v = [0, 0, -6.75]) {
+							cylinder(h = 25.5, r = 2.625);
+						}
+					}
+				}
+			}
+		}
+	}
+	union();
+}

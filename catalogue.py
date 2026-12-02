@@ -22,8 +22,8 @@ ROOT = Path(__file__).resolve().parent
 START = '<!-- oobb-presentation:start -->'
 END = '<!-- oobb-presentation:end -->'
 NOTICE = 'AI-generated images and instructions. Errors possible.'
-ORIGIN = ('This is an entirely AI-generated coding project. The generated outputs are included and usually work, '
-          'but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.')
+ORIGIN = ('This is an entirely AI-generated coding project. The source code is largely unreadable by humans, '
+          'but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.')
 
 def config(root=ROOT):
     return json.loads((root / 'catalogue.json').read_text(encoding='utf-8'))
@@ -69,6 +69,17 @@ def generated(path, body):
         return old[:old.index(START)] + block.rstrip('\n') + old[old.index(END)+len(END):]
     return block + ('\n' + old if old else '')
 
+def assembly_manifest(source):
+    folder = source / 'assembly'
+    required = ['assembly_manifest.json', 'assembly_instructions.pdf', 'assembly_instructions.html']
+    if not all((folder / name).is_file() for name in required):
+        return None
+    return json.loads((folder / 'assembly_manifest.json').read_text(encoding='utf-8'))
+
+def hosted_viewer(part_id):
+    return ('https://oomlout.github.io/oomlout_oobb_part_timing_pulley_version_5/parts/'
+            + quote(part_id, safe='') + '/assembly/assembly_instructions.html')
+
 def page(part, source, destination, cfg):
     root = source.parent.parent
     detail = part.get('oobb_details') or {}
@@ -78,7 +89,7 @@ def page(part, source, destination, cfg):
              ('Purchased hardware referenced by this project.' if purchased else cfg['summary']), '', ORIGIN, '']
     preview = source / '3dpr_presentation.png'
     if preview.exists():
-        lines += [f'![CAD preview]({relative(preview, destination)})', '']
+        lines += [f'[![CAD preview]({relative(preview, destination)})]({relative(source, destination)}/)', '']
     lines += ['## Details', '', f"**Full OOMP ID:** `{part['id']}`", '',
               f'[Part folder]({relative(source, destination)}/) · [OOBB navigation]({relative(root / "navigation_oobb", destination)}/)', '',
               '| Field | Value |', '| --- | --- |']
@@ -90,10 +101,29 @@ def page(part, source, destination, cfg):
     metadata = yaml.safe_dump(part, sort_keys=False, allow_unicode=True).rstrip()
     fence = '`' * max(3, max((len(m[0])+1 for m in re.finditer(r'`+', metadata)), default=3))
     lines += ['', '<details>', '<summary>Full part details: all working.yaml fields</summary>', '', fence+'yaml', metadata, fence, '', '</details>', '',
-              '## Parts', '', ('Purchased hardware; no printable mesh is generated for this record.' if purchased else cfg['parts']), '',
-              '## Assembly', '', ('Use the hardware specification above when sourcing this item.' if purchased else cfg['assembly']), '']
+              '## Parts', '', ('Purchased hardware; no printable mesh is generated for this record.' if purchased else cfg['parts']), '']
+    if not purchased and (source/'plates.yaml').is_file():
+        sys.path.insert(0,str(root/'components/print_profiles'))
+        from print_project_readmes import render_part_print_summary
+        lines += [render_part_print_summary(source,destination.parent,root), '']
+    lines += ['## Assembly', '', ('Use the hardware specification above when sourcing this item.' if purchased else cfg['assembly']), '']
     if (root/'PROJECT_GUIDE.md').exists():
         lines += [f'[Project guide and existing assembly notes]({relative(root / "PROJECT_GUIDE.md", destination)})', '']
+    manifest = assembly_manifest(source)
+    if manifest:
+        lines += [f'[Open illustrated instructions]({hosted_viewer(part["id"])}) · '
+                  f'[Download PDF]({relative(source / "assembly/assembly_instructions.pdf", destination)})', '',
+                  '| Part | Quantity | Reference |', '| --- | ---: | --- |']
+        for item in manifest['parts'].values():
+            link = item.get('short_url') or item.get('identity_source')
+            reference = f'[OOMP]({link})' if link else 'Printed'
+            lines.append(f'| {safe_text(item["name"])} | {item["quantity"]} | {reference} |')
+        lines.append('')
+        for number, step in enumerate(manifest['steps'], 1):
+            thumb = source / 'assembly/thumbnails' / f'step_{number:02}.png'
+            card = source / 'assembly/cards' / f'step_{number:02}.png'
+            lines += [f'### {number}. {safe_text(step["title"])}', '',
+                      step['action'], '', f'[![Step {number}]({relative(thumb, destination)})]({relative(card, destination)})', '']
     return '\n'.join(lines)
 
 def navigation(root=ROOT):
@@ -103,9 +133,9 @@ def navigation(root=ROOT):
     if nav.exists():
         for p in nav.rglob('*'):
             if p.is_symlink() or (hasattr(p,'is_junction') and p.is_junction()):raise ValueError(f'Linked navigation: {p}')
-            if p.is_file() and p.name not in ('README.md','oomp_id.txt'):
-                raise ValueError('Archive legacy navigation before adopting the text-only generator: '+str(p))
-    leaves={}; dirs={Path('.')}; pages={}
+            if p.is_file() and p.name not in ('README.md','oomp_id.txt','3dpr.stl'):
+                raise ValueError('Review unexpected navigation asset: '+str(p))
+    leaves={}; dirs={Path('.')}; pages={}; mesh_copies={}
     active=records(root)
     taxonomy_paths={part['id']:Path(*[segment(part[f'taxonomy_{i}']) for i in range(1,16) if part.get(f'taxonomy_{i}') not in (None,'','default')]) for _,part in active}
     prefix_ids={identity for identity,path in taxonomy_paths.items() if any(path != other and path in other.parents for other in taxonomy_paths.values())}
@@ -120,6 +150,8 @@ def navigation(root=ROOT):
         target=nav/leaf/'README.md'
         pages[target]=generated(target,page(part,source,target,cfg))
         pages[nav/leaf/'oomp_id.txt']=part['id']+'\n'
+        if part.get('oobb_details'):
+            mesh_copies[nav/leaf/'3dpr.stl']=source/'3dpr.stl'
         canonical=source/'README.md';pages[canonical]=generated(canonical,page(part,source,canonical,cfg))
     if any(a != b and a in b.parents for a in leaves for b in leaves):
         raise ValueError('A part taxonomy cannot also be a category')
@@ -141,13 +173,20 @@ def navigation(root=ROOT):
     hero=[]
     for source, part in sorted(leaves.values(),key=lambda item:item[1]['id'] != cfg.get('example_id')):
         if (source/'3dpr_presentation.png').exists():
-            hero=[f'![Example CAD preview]({relative(source/"3dpr_presentation.png",dest)})', '',f'[Example part]({relative(source,dest)}/)', ''];break
-    lines=['# '+cfg['title'],'',NOTICE,'','## Summary','',cfg['summary'],'',ORIGIN,'',*hero,'## Details','',
+            hero=[f'[![Example CAD preview]({relative(source/"3dpr_presentation.png",dest)})]({relative(source,dest)}/)', '',f'[Example part]({relative(source,dest)}/)', ''];break
+    lines=['# '+cfg['title'],'',NOTICE,'','## Summary','',cfg['summary'],'', 'Built with the [OOBB version 5 system and library](https://github.com/oomlout/oomlout_oobb_version_5).','',ORIGIN,'',*hero,'## Details','',
            f'This catalogue contains **{len(leaves)} records**. [Browse OOBB navigation]({relative(discovery,dest)}/).','',
            'Each part has one canonical folder, its full OOMP ID and complete metadata. Navigation links open folders; use GitHub’s file pane to browse the available files.','',
            '[Build and maintenance guide](CATALOGUE_BUILD.md)','',
-           '## Parts','',cfg['parts'],'','## Assembly','',cfg['assembly'],'']
+           '## Parts','',cfg['parts'],'','## 3D Print','','The combined editable printer projects are in [`output/main/`](output/main/), with the [readable plate index](output/main/README.md). Each design also has its own 3MF and plate description in its part folder.','','## Assembly','',cfg['assembly'],'']
     if (root/'PROJECT_GUIDE.md').exists():lines+=['[Project guide and existing assembly notes](PROJECT_GUIDE.md)','']
+    guides = [(source, part) for source, part in active if assembly_manifest(source)]
+    if guides:
+        lines += ['| Assembly | Instructions | PDF |', '| --- | --- | --- |']
+        for source, part in guides:
+            title = safe_text(part.get('name_proper') or part['id'].replace('_', ' ').title())
+            lines.append(f'| [{title}]({relative(source, dest)}/) | [View]({hosted_viewer(part["id"])}) | [Download]({relative(source / "assembly/assembly_instructions.pdf", dest)}) |')
+        lines.append('')
     pages[dest]=generated(dest,'\n'.join(lines))
     # Compute and validate every page before replacing anything.
     for p,content in pages.items():
@@ -160,9 +199,13 @@ def navigation(root=ROOT):
             except PermissionError:
                 if attempt==19:raise
                 time.sleep(0.1)
+    for destination,source in mesh_copies.items():
+        if not destination.is_file() or sha(destination)!=sha(source):
+            temporary=destination.with_suffix('.pending');shutil.copyfile(source,temporary);os.replace(temporary,destination)
     if nav.exists():
         for p in nav.rglob('*'):
-            if p.is_file() and p not in pages:
+            if p.is_file() and p not in pages and p not in mesh_copies:
+                if p.suffix=='.stl':raise ValueError(f'Review STL at an inactive navigation leaf: {p}')
                 old=p.read_text(encoding='utf-8')
                 if p.name=='README.md' and (START not in old or old.split(START)[0].strip() or old.split(END)[-1].strip()):
                     raise ValueError(f'Preserve manual notes before retiring navigation: {p}')
@@ -245,6 +288,11 @@ def build(part_filter='', workers=2, native=False, legacy_actions=False, populat
         working_action.main(filter=part_filter)
     import render_parts
     render_parts.main(part_filter=part_filter,workers=min(workers,2))
+    import working_3mf
+    working_3mf.main(filter=part_filter)
+    import working_coupler_books
+    if any(part_filter in part['id'] and 'timing_belt_coupler' in part['id'] for _, part in records(root)):
+        working_coupler_books.main(filter_text=part_filter)
     navigation(root)
     return verify(root)
 
@@ -252,8 +300,11 @@ def verify(root=ROOT):
     root=Path(root).resolve();parts=records(root);expected={p['id'] for _,p in parts}
     txt=list((root/'navigation_oobb').rglob('oomp_id.txt'))
     if len(txt)!=len(expected) or {p.read_text().strip() for p in txt}!=expected:raise ValueError('Navigation coverage mismatch')
-    for p in (root/'navigation_oobb').rglob('*'):
-        if p.is_file() and p.name not in ('README.md','oomp_id.txt'):raise ValueError('Navigation contains assets')
+    folders={part['id']:path for path,part in parts if part.get('oobb_details')}
+    for leaf in txt:
+        identity=leaf.read_text().strip()
+        if identity in folders and sha(leaf.parent/'3dpr.stl')!=sha(folders[identity]/'3dpr.stl'):
+            raise ValueError('Navigation STL differs for '+identity)
     manifest=json.loads((root/'presentation/catalogue.json').read_text())
     rendered={r['id'] for r in manifest['renders'] if r['variant']=='3dpr'}
     printable={p['id'] for _,p in parts if p.get('oobb_details')}

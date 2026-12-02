@@ -1,0 +1,226 @@
+{
+  "style": {
+    "page_mm": [
+      297,
+      210
+    ],
+    "columns": 2,
+    "rows": 2,
+    "margin_mm": 6,
+    "gutter_mm": 4,
+    "border_radius_mm": 3,
+    "border_width_pt": 3.0,
+    "component_border_width_pt": 1.1,
+    "thumbnail_height_mm": 8.5,
+    "quantity_shift_mm": 1.0,
+    "paper": "FFFFFF",
+    "ink": "000000",
+    "accent": "000000",
+    "border": "000000",
+    "image_size": [
+      1500,
+      1100
+    ],
+    "samples": 24,
+    "eye": [
+      1.2,
+      -1.6,
+      1.35
+    ],
+    "underside_eye": [
+      1.2,
+      -1.6,
+      -1.5
+    ],
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "quantity_pt": 5.8,
+    "explosion_scale": 1.35,
+    "draw_arrows": false,
+    "revision": "4"
+  },
+  "parts": {
+    "body": {
+      "key": "body",
+      "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4/body",
+      "name": "Coupler body",
+      "quantity": 1
+    },
+    "jaw": {
+      "key": "jaw",
+      "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4/jaw",
+      "name": "Clamp jaw",
+      "quantity": 2
+    },
+    "nut": {
+      "key": "nut",
+      "id": "hardware_nut_m4",
+      "name": "M4 nut",
+      "quantity": 2,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m4",
+      "md5": "f94c8e0981af165d5b2845062b877a5d",
+      "md5_6_alpha": "9q6j2",
+      "short_url": "https://oom.lt/a/9q6j2"
+    },
+    "clamp_screw": {
+      "key": "clamp_screw",
+      "id": "hardware_screw_countersunk_hex_head_black_m4_diameter_25_mm_length",
+      "name": "M4 \u00d7 25 countersunk",
+      "quantity": 2,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m4_diameter_25_mm_length",
+      "md5": "7985ec4702405660c0c46248085923c4",
+      "md5_6_alpha": "4qp64",
+      "short_url": "https://oom.lt/a/4qp64"
+    }
+  },
+  "source_hashes": {
+    "parts/oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4/working.yaml": "763aff5831dc40a6d2cf53dc7fa82afbcbb1cc780d53f985b0234d88f3c39e10",
+    "parts/oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4/3dpr.stl": "d950558dd556c6ceca71c042c62f216e2fe52829213d9ca016548d6ad5194afa",
+    "parts/oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4/true.stl": "d46d8546e766a7c26d0f92467ba314b5fbd0c49e9cd9f46a9b189bea0ce12c44",
+    "working_coupler_books.py": "c150ecd8fc9511bd6b74b9268bdd9f0f5a2537fe0f74b1c6c86acc799489d56a",
+    "working_3mf.py": "fed3757a3454de4fa47007b09e21f01c1886a51107105bbdfdf25a063358fdef",
+    "action_belt_coupler_layouts.py": "20f2fd6483614115e74126c2351cbd40b862558e77f65876c229d7d67d5d9fbd",
+    "PROJECT_GUIDE.md": "eaf34a22c6db2b11f71ec8dbcf3248309cd6de2b54b27f9561275ffea99e7dbe",
+    "source_file/oobb_components/oobb_timing_belt_coupler/working.py": "4d5da51566a0cbe9a762a30bf058fbc916bd420567b3d7458608f4df49a343d9",
+    "source_file/coupler_assembly_oomp_checks.json": "7290a1e73ddc7062c64f75d5e1ae600b97afc7ef89e6b56d1e783f4e904c8ad0",
+    "source_file/assembly/oomlout-logo.svg": "f4e85602791944376889a7337718986695f4ee0fd99dfd3bf0ae73445ebdc3ef",
+    "components/pulley_book/render.py": "f5dea187a73b3d7b5ab3afd3c1eedfe40c7145ddf4c829b1dc314bed69c48523",
+    "components/pulley_book/style.json": "056dee42001ad11bb8fa96c0adec72d9a5b7f1d207ad524573d1b40717110605",
+    "components/pulley_book/assembly_booklet.py": "44e05690b99c04a8cca542060d84bfc419088973a23ab3c5ea7d91831808100d",
+    "components/pulley_book/assembly_book_sheets.py": "eefff1594e0edc2b7c56f1a0b2e445b11a595930677a6196ec365c5d145a7231",
+    "components/pulley_book/assembly_book_pages.py": "27b88518d3952c0c49505f22e83b645fd7ea8444160a0385e039877f92ab9369",
+    "components/pulley_book/assembly_viewer.py": "e999b0d392d4193eca6b8583f8c9d956454e2926eed5a5ba59c55a41c21b9a86",
+    "components/pulley_book/assembly_viewer.html": "b25738f672db2c7bb3c71d7bff5e6332871fbefb8fc8e6fa8a1128284c6906e2",
+    "components/pulley_book/layout.py": "fba1f1904874007b2435447f7d434dc416585682cf74d45b771d0fb624ec6f09"
+  },
+  "printed_keys": [
+    "body",
+    "jaw"
+  ],
+  "configuration_title": "Independent jaw coupler",
+  "steps": [
+    {
+      "key": "step_01",
+      "title": "Prepare the body",
+      "action": "Place the coupler body with its belt channels facing up.",
+      "loose_parts": {
+        "body": 1
+      }
+    },
+    {
+      "key": "step_02",
+      "title": "Fit the belt and jaw",
+      "action": "Route the belt ends around the guides, teeth inward, and position the clamp jaw or jaws.",
+      "loose_parts": {
+        "jaw": 2
+      }
+    },
+    {
+      "key": "step_03",
+      "title": "Fit the fasteners",
+      "action": "Seat the nuts and fit the countersunk clamp screws. Tighten evenly and check belt engagement.",
+      "loose_parts": {
+        "nut": 2,
+        "clamp_screw": 2
+      }
+    }
+  ],
+  "physical_item_count": 7,
+  "source_sha256": "d950558dd556c6ceca71c042c62f216e2fe52829213d9ca016548d6ad5194afa",
+  "book": {
+    "cover_title": "Independent jaw coupler",
+    "cover_subtitle": "HTD5M / 15 mm belt",
+    "logo_svg": "source_file/assembly/oomlout-logo.svg",
+    "logo_symbol_subpaths": 3,
+    "project_url": "https://github.com/oomlout/oomlout_oobb_part_timing_pulley_version_5",
+    "project_name": "oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4",
+    "details_title": "Print and assembly",
+    "details": [
+      "Print the teal body and black jaw pieces in their supplied orientations.",
+      "For HTD5M belt, nominal width 15 mm.",
+      "The belts are omitted from these simplified illustrations; see the linked threading diagrams in the part README.",
+      "Check belt fit, fastener clearances and grip before applying load.",
+      "Physical strength and long-term tension are untested.",
+      "AI-generated CAD images and instructions. Errors possible."
+    ],
+    "summary_title": "Printed pieces",
+    "hardware_title": "Fasteners",
+    "summary_step": true,
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "body",
+        "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4/body",
+        "name": "Coupler body",
+        "quantity": 1
+      },
+      {
+        "key": "jaw",
+        "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4/jaw",
+        "name": "Clamp jaw",
+        "quantity": 2
+      }
+    ],
+    "hardware": [
+      {
+        "key": "nut",
+        "id": "hardware_nut_m4",
+        "name": "M4 nut",
+        "quantity": 2,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m4",
+        "md5": "f94c8e0981af165d5b2845062b877a5d",
+        "md5_6_alpha": "9q6j2",
+        "short_url": "https://oom.lt/a/9q6j2"
+      },
+      {
+        "key": "clamp_screw",
+        "id": "hardware_screw_countersunk_hex_head_black_m4_diameter_25_mm_length",
+        "name": "M4 \u00d7 25 countersunk",
+        "quantity": 2,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m4_diameter_25_mm_length",
+        "md5": "7985ec4702405660c0c46248085923c4",
+        "md5_6_alpha": "4qp64",
+        "short_url": "https://oom.lt/a/4qp64"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 4
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 3
+}

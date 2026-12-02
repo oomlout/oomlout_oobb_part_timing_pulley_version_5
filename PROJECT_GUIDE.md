@@ -1,6 +1,6 @@
 # OOBB timing pulleys
 
-GT2 and HTD5M timing pulleys and open-belt couplers for OOBB. Browse the generated [navigation_oobb files](navigation_oobb/) or [all 44 options](catalogue.md): 35 pulleys and nine belt couplers. Each option includes printable STL and editable SCAD files. For example: [72-tooth basic pulley](navigation_oobb/oobb_name_timing_pulley/belt_profile_gt2/number_of_teeth_72/style_basic/depth_6/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_6_depth_gt2/).
+The [catalogue](catalogue.md) contains 135 pulleys and nine open-belt couplers. Each pulley folder includes a printable STL, an assembled STL and editable OpenSCAD files. [Browse by OOBB diameter](navigation_oobb/oobb/part/timing_pulley/).
 
 ![Basic, idler and coupler examples](examples/style_comparison/working.png)
 
@@ -15,22 +15,25 @@ call .venv\Scripts\activate.bat
 python make_all.py
 ```
 
-HTD5M examples use 15 mm belts: 20-, 24-, and 36-tooth basic pulleys, a
-36-tooth 606 bearing idler, and a 36-tooth recessed 5 mm bore flange coupler.
-They share the GT2 flanges, OOBB mounting grid, and clamshell hardware.
+## Pulley sizes and hardware
 
-![HTD5M pulleys for 15 mm belts](examples/htd5m_15_mm/working.png)
+GT2 uses 6 or 9 mm belts. HTD5M uses 15 mm belts. The approved GT2 4-wide and 6-wide sizes are 96T and 144T. The HTD5M 1–6 series is 10T, 20T, 28T, 36T, 48T and 56T. The earlier 24T HTD5M option is also available.
 
-To add sizes, copy a multiline dictionary in
-[`working_oomp_populate.py`](working_oomp_populate.py), set `belt_profile` to
-`"htd5m"`, and change `number_of_teeth` and `depth` (nominal belt width).
-Copy the corresponding style's dictionary to retain its bearing or coupler
-settings. The profile selects the tooth geometry and pitch; `diameter` is
-calculated for the catalogue. Belt profile is explicit in taxonomy level 9:
-GT2 IDs end in `_gt2` and HTD5M IDs end in `_htd5m`. Nominal belt width stays
-in taxonomy level 7 as `6_depth`, `9_depth`, or `15_depth`. Navigation groups
-parts by belt profile before tooth count. `working_populate.py` remains a
-compatible entry point.
+| Style | GT2 tooth counts | HTD5M tooth counts |
+| --- | --- | --- |
+| Basic, central M6 clearance | 16, 20, 24, 30, 36, 40, 48, 60, 72, 96, 144 | 10, 20, 24, 28, 36, 48, 56 |
+| 606 bearing idler | 60, 72, 96, 144 | 28, 36, 48, 56 |
+| Recessed 5 mm metal flange coupler | 72, 96, 144 | 20, 24, 28, 36, 48, 56 |
+| M3 × 6 split grub screw, 5 or 6 mm shaft | 60, 72, 96, 144 | 28, 36, 48, 56 |
+| M3 × 10 countersunk screw in a 12 mm extended hub, 5 or 6 mm shaft | 16, 20, 24, 30, 36, 40, 48, 60, 72, 96, 144 | 10, 20, 24, 28, 36, 48, 56 |
+
+The smaller extended-hub pulleys print as one piece. GT2 96T and 144T, and HTD5M 36T, 48T and 56T, retain their screw-together halves. The integral hub is Ø27 mm for a 5 mm shaft and Ø28 mm for a 6 mm shaft. Allow that space beside the pulley. When the hub projects beyond the flange, the print file places its wide face on the bed. The 16T GT2 with a 6 mm shaft has a design minimum of 0.8 mm between the bore and tooth roots.
+
+Even-diameter basic pulleys keep the central Ø6.50 mm hole and the same centred 15 mm mounting grid as odd diameters. On the shaft-lock versions the central bore is Ø5.25 or Ø6.25 mm. Load the split nut before closing the pulley, or drop the nut into the extended hub from above. [Hardware, driver access and section views](examples/pulley_size_review/README.md).
+
+![Pulley diameters and shaft-lock sections](examples/pulley_size_review/contact_sheet.png)
+
+To add a size, update the tooth counts for its profile and style in [the catalogue definition](working_oomp_populate.py). The component checks the room for the shaft feature, joining screws and mounting grid. The catalogue diameter derives from pitch diameter. The depth field gives nominal belt width.
 
 After changing component code, install it into the active OOBB v5 checkout.
 To build just the HTD5M files and export their printable and assembled STLs:

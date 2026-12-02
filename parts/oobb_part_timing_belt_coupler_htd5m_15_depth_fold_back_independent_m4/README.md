@@ -7,9 +7,9 @@ AI-generated images and instructions. Errors possible.
 
 Parametric timing pulleys, idlers and belt couplers with profile, tooth-count and style variants.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![CAD preview](3dpr_presentation.png)
+[![CAD preview](3dpr_presentation.png)](./)
 
 ## Details
 
@@ -266,9 +266,48 @@ name_proper: Oobb Part Timing Belt Coupler Htd5M 15 Depth Fold Back Independent 
 
 Choose the belt profile and pulley or coupler style. Print layouts and nominal assembled views are alternatives, not additional hardware.
 
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Oobb Part Timing Belt Coupler Htd5M 15 Depth Fold Back Independent M4 | 3 | Print in the supplied orientation. Load black PLA in slot 1 and teal in slot 2. |
+
+[Plate details (YAML)](plates.yaml)
+
 ## Assembly
 
 Use the existing project guide for the applicable pulley or coupler assembly. Check the belt, shaft and fastener specifications in the selected part’s metadata.
 
 [Project guide and existing assembly notes](../../PROJECT_GUIDE.md)
+
+[Open illustrated instructions](https://oomlout.github.io/oomlout_oobb_part_timing_pulley_version_5/parts/oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4/assembly/assembly_instructions.html) · [Download PDF](assembly/assembly_instructions.pdf)
+
+| Part | Quantity | Reference |
+| --- | ---: | --- |
+| Coupler body | 1 | Printed |
+| Clamp jaw | 2 | Printed |
+| M4 nut | 2 | [OOMP](https://oom.lt/a/9q6j2) |
+| M4 × 25 countersunk | 2 | [OOMP](https://oom.lt/a/4qp64) |
+
+### 1. Prepare the body
+
+Place the coupler body with its belt channels facing up.
+
+[![Step 1](assembly/thumbnails/step_01.png)](assembly/cards/step_01.png)
+
+### 2. Fit the belt and jaw
+
+Route the belt ends around the guides, teeth inward, and position the clamp jaw or jaws.
+
+[![Step 2](assembly/thumbnails/step_02.png)](assembly/cards/step_02.png)
+
+### 3. Fit the fasteners
+
+Seat the nuts and fit the countersunk clamp screws. Tighten evenly and check belt engagement.
+
+[![Step 3](assembly/thumbnails/step_03.png)](assembly/cards/step_03.png)
 <!-- oobb-presentation:end -->

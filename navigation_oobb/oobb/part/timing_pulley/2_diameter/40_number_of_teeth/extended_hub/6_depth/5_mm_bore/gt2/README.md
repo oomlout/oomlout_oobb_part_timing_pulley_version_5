@@ -1,0 +1,386 @@
+<!-- oobb-presentation:start -->
+# Oobb Part Timing Pulley 2 Diameter 40 Number Of Teeth Extended Hub 6 Depth 5 Mm Bore Gt2
+
+AI-generated images and instructions. Errors possible.
+
+## Summary
+
+Parametric timing pulleys, idlers and belt couplers with profile, tooth-count and style variants.
+
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
+
+[![CAD preview](../../../../../../../../../../parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2/3dpr_presentation.png)](../../../../../../../../../../parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2/)
+
+## Details
+
+**Full OOMP ID:** `oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2`
+
+[Part folder](../../../../../../../../../../parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2/) · [OOBB navigation](../../../../../../../../../)
+
+| Field | Value |
+| --- | --- |
+| Belt Profile | gt2 |
+| Depth | 6 |
+| Diameter | 2 |
+| Joining Rotation | 45 |
+| Layout | print |
+| Number Of Teeth | 40 |
+| Oobb Holes | True |
+| Oobb Name | timing_pulley |
+| Shaft Bore | 5 |
+| Style | extended_hub |
+| Taxonomy | oobb / part / timing_pulley / 2_diameter / 40_number_of_teeth / extended_hub / 6_depth / 5_mm_bore / gt2 |
+
+<details>
+<summary>Full part details: all working.yaml fields</summary>
+
+```yaml
+assembled_dimensions:
+  additional_tooth_depth: 0.0
+  additional_tooth_width: 0.2
+  allen_key_access_diameter: 0
+  allen_key_access_z: 0
+  assembled_depth: 20.5
+  bearing_axial_clearance: 0.2
+  bearing_radial_clearance: 0.15
+  belt_bottom: -3.25
+  belt_center: 0
+  belt_depth: 6.5
+  belt_profile: gt2
+  belt_top: 3.25
+  bottom: -4.25
+  centre_hole_diameter: 5.25
+  centre_keepout: 13.5
+  coupler: {}
+  coupler_axial_clearance: 0.2
+  coupler_mount_rotation: 0
+  coupler_radial_clearance: 0.2
+  depth: 6.0
+  flange_depth: 1.0
+  flange_radius: 13.478395447351629
+  head_seat_x: 11.85
+  hub_height: 12
+  hub_radius: 13.5
+  joining_head_radius: 3.6
+  joining_positions: []
+  joining_rotation: 45.0
+  layout: print
+  lower_half_depth: 4.25
+  minimum_web: 1.0
+  mounting_head_radius: 3.6
+  mounting_positions: []
+  mounting_radius_name: m3
+  number_of_teeth: 40
+  nut_depth: 3
+  nut_x: 5.75
+  oobb_hole_minimum_web: 0.3
+  oobb_hole_positions: []
+  oobb_holes: true
+  oobb_holes_excluded:
+  - position:
+    - -7.5
+    - -7.5
+    radius: 1.8
+    radius_name: m3
+    reason: tooth_root
+  - position:
+    - -7.5
+    - 0.0
+    radius: 1.8
+    radius_name: m3
+    reason: centre_feature
+  - position:
+    - -7.5
+    - 7.5
+    radius: 1.8
+    radius_name: m3
+    reason: tooth_root
+  - position:
+    - 0.0
+    - -7.5
+    radius: 1.8
+    radius_name: m3
+    reason: centre_feature
+  - position:
+    - 0.0
+    - 7.5
+    radius: 1.8
+    radius_name: m3
+    reason: centre_feature
+  - position:
+    - 7.5
+    - -7.5
+    radius: 1.8
+    radius_name: m3
+    reason: tooth_root
+  - position:
+    - 7.5
+    - 0.0
+    radius: 1.8
+    radius_name: m3
+    reason: centre_feature
+  - position:
+    - 7.5
+    - 7.5
+    radius: 1.8
+    radius_name: m3
+    reason: tooth_root
+  outside_radius: 12.478395447351629
+  pitch: 2
+  pitch_diameter: 25.464790894703256
+  print_hub_down: true
+  print_spacing: 36.95679089470326
+  root_radius: 11.578395447351628
+  screw_z: 10.25
+  shaft_bore: 5.0
+  shaft_diameter: 5.25
+  shared_joining_fasteners: false
+  split: false
+  split_z: 0
+  style: extended_hub
+  top: 4.25
+  upper_half_depth: 16.25
+belt_profile: gt2
+bip_39_2_word_array:
+- jelly
+- spoon
+bip_39_2_word_no_space: jellyspoon
+bip_39_2_word_space: jelly spoon
+bip_39_2_word_underscore: jelly_spoon
+bip_39_3_word_array:
+- jelly
+- spoon
+- zebra
+bip_39_3_word_no_space: jellyspoonzebra
+bip_39_3_word_space: jelly spoon zebra
+bip_39_3_word_underscore: jelly_spoon_zebra
+bip_39_full_array:
+- jelly
+- spoon
+- zebra
+- stuff
+- apology
+- wheat
+- witness
+- soul
+- affair
+- search
+- tomato
+- box
+bip_39_full_no_space: jellyspoonzebrastuffapologywheatwitnesssoulaffairsearchtomatobox
+bip_39_full_space: jelly spoon zebra stuff apology wheat witness soul affair search
+  tomato box
+bip_39_full_underscore: jelly_spoon_zebra_stuff_apology_wheat_witness_soul_affair_search_tomato_box
+depth: 6
+description: GT2 40 teeth, 6 mm belt, extended hub, 5 mm shaft
+diameter: 2
+directory: parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+id: oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+id_no_class: oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+id_no_size: oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+id_no_type: oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+joining_rotation: 45
+layout: print
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+md5: 77da53fe6bc0a7f3ff2e7d045843900d
+md5_10: 77da53fe6b
+md5_10_upper: 77DA53FE6B
+md5_5: 77da5
+md5_5_upper: 77DA5
+md5_6: 77da53
+md5_6_alpha: 4ocpf
+md5_6_alpha_upper: 4OCPF
+md5_6_upper: 77DA53
+name: Oobb Part Timing Pulley 2 Diameter 40 Number Of Teeth Extended Hub 6 Depth 5
+  Mm Bore Gt2
+name_no_class: Oobb Part Timing Pulley 2 Diameter 40 Number Of Teeth Extended Hub
+  6 Depth 5 Mm Bore Gt2
+name_no_size: Oobb Part Timing Pulley 2 Diameter 40 Number Of Teeth Extended Hub 6
+  Depth 5 Mm Bore Gt2
+name_no_type: Oobb Part Timing Pulley 2 Diameter 40 Number Of Teeth Extended Hub 6
+  Depth 5 Mm Bore Gt2
+number_of_teeth: 40
+oobb_details:
+  belt_profile: gt2
+  depth: 6
+  diameter: 2
+  joining_rotation: 45
+  layout: print
+  number_of_teeth: 40
+  oobb_holes: true
+  oobb_name: timing_pulley
+  shaft_bore: 5
+  style: extended_hub
+oobb_holes: true
+oomp_key: oomp_oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+shaft_bore: 5
+style: extended_hub
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: timing_pulley
+taxonomy_3_capital: Timing Pulley
+taxonomy_3_first_letter: t
+taxonomy_3_first_letter_upper: T
+taxonomy_3_length_1: t
+taxonomy_3_length_2: ti
+taxonomy_3_length_3: tim
+taxonomy_3_length_4: timi
+taxonomy_3_length_5: timin
+taxonomy_3_upper: TIMING_PULLEY
+taxonomy_3_upper_length_1: T
+taxonomy_3_upper_length_2: TI
+taxonomy_3_upper_length_3: TIM
+taxonomy_3_upper_length_4: TIMI
+taxonomy_3_upper_length_5: TIMIN
+taxonomy_4: 2_diameter
+taxonomy_4_capital: 2 Diameter
+taxonomy_4_first_letter: '2'
+taxonomy_4_first_letter_upper: '2'
+taxonomy_4_length_1: '2'
+taxonomy_4_length_2: '2_'
+taxonomy_4_length_3: 2_d
+taxonomy_4_length_4: 2_di
+taxonomy_4_length_5: 2_dia
+taxonomy_4_upper: 2_DIAMETER
+taxonomy_4_upper_length_1: '2'
+taxonomy_4_upper_length_2: '2_'
+taxonomy_4_upper_length_3: 2_D
+taxonomy_4_upper_length_4: 2_DI
+taxonomy_4_upper_length_5: 2_DIA
+taxonomy_5: 40_number_of_teeth
+taxonomy_5_capital: 40 Number Of Teeth
+taxonomy_5_first_letter: '4'
+taxonomy_5_first_letter_upper: '4'
+taxonomy_5_length_1: '4'
+taxonomy_5_length_2: '40'
+taxonomy_5_length_3: '40_'
+taxonomy_5_length_4: 40_n
+taxonomy_5_length_5: 40_nu
+taxonomy_5_upper: 40_NUMBER_OF_TEETH
+taxonomy_5_upper_length_1: '4'
+taxonomy_5_upper_length_2: '40'
+taxonomy_5_upper_length_3: '40_'
+taxonomy_5_upper_length_4: 40_N
+taxonomy_5_upper_length_5: 40_NU
+taxonomy_6: extended_hub
+taxonomy_6_capital: Extended Hub
+taxonomy_6_first_letter: e
+taxonomy_6_first_letter_upper: E
+taxonomy_6_length_1: e
+taxonomy_6_length_2: ex
+taxonomy_6_length_3: ext
+taxonomy_6_length_4: exte
+taxonomy_6_length_5: exten
+taxonomy_6_upper: EXTENDED_HUB
+taxonomy_6_upper_length_1: E
+taxonomy_6_upper_length_2: EX
+taxonomy_6_upper_length_3: EXT
+taxonomy_6_upper_length_4: EXTE
+taxonomy_6_upper_length_5: EXTEN
+taxonomy_7: 6_depth
+taxonomy_7_capital: 6 Depth
+taxonomy_7_first_letter: '6'
+taxonomy_7_first_letter_upper: '6'
+taxonomy_7_length_1: '6'
+taxonomy_7_length_2: '6_'
+taxonomy_7_length_3: 6_d
+taxonomy_7_length_4: 6_de
+taxonomy_7_length_5: 6_dep
+taxonomy_7_upper: 6_DEPTH
+taxonomy_7_upper_length_1: '6'
+taxonomy_7_upper_length_2: '6_'
+taxonomy_7_upper_length_3: 6_D
+taxonomy_7_upper_length_4: 6_DE
+taxonomy_7_upper_length_5: 6_DEP
+taxonomy_8: 5_mm_bore
+taxonomy_8_capital: 5 mm Bore
+taxonomy_8_first_letter: '5'
+taxonomy_8_first_letter_upper: '5'
+taxonomy_8_length_1: '5'
+taxonomy_8_length_2: '5_'
+taxonomy_8_length_3: 5_m
+taxonomy_8_length_4: 5_mm
+taxonomy_8_length_5: 5_mm_
+taxonomy_8_upper: 5_MM_BORE
+taxonomy_8_upper_length_1: '5'
+taxonomy_8_upper_length_2: '5_'
+taxonomy_8_upper_length_3: 5_M
+taxonomy_8_upper_length_4: 5_MM
+taxonomy_8_upper_length_5: 5_MM_
+taxonomy_9: gt2
+taxonomy_9_capital: Gt2
+taxonomy_9_first_letter: g
+taxonomy_9_first_letter_upper: G
+taxonomy_9_length_1: g
+taxonomy_9_length_2: gt
+taxonomy_9_length_3: gt2
+taxonomy_9_length_4: gt2
+taxonomy_9_length_5: gt2
+taxonomy_9_upper: GT2
+taxonomy_9_upper_length_1: G
+taxonomy_9_upper_length_2: GT
+taxonomy_9_upper_length_3: GT2
+taxonomy_9_upper_length_4: GT2
+taxonomy_9_upper_length_5: GT2
+```
+
+</details>
+
+## Parts
+
+Choose the belt profile and pulley or coupler style. Print layouts and nominal assembled views are alternatives, not additional hardware.
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](../../../../../../../../../../parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2/working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Oobb Part Timing Pulley 2 Diameter 40 Number Of Teeth Extended Hub 6 Depth 5 Mm Bore Gt2 | 1 | Print in the supplied orientation. Load teal PLA in slot 2. |
+
+[Plate details (YAML)](../../../../../../../../../../parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2/plates.yaml)
+
+## Assembly
+
+Use the existing project guide for the applicable pulley or coupler assembly. Check the belt, shaft and fastener specifications in the selected part’s metadata.
+
+[Project guide and existing assembly notes](../../../../../../../../../../PROJECT_GUIDE.md)
+<!-- oobb-presentation:end -->

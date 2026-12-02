@@ -1,0 +1,476 @@
+assembled_dimensions:
+    additional_tooth_depth: 0.0
+    additional_tooth_width: 0.2
+    allen_key_access_diameter: 3.6
+    allen_key_access_z: 0
+    assembled_depth: 17.5
+    bearing_axial_clearance: 0.2
+    bearing_radial_clearance: 0.15
+    belt_bottom: -7.75
+    belt_center: 0
+    belt_depth: 15.5
+    belt_profile: htd5m
+    belt_top: 7.75
+    bottom: -8.75
+    centre_hole_diameter: 5.25
+    centre_keepout: 8.034173510697912
+    coupler: {}
+    coupler_axial_clearance: 0.2
+    coupler_mount_rotation: 0
+    coupler_radial_clearance: 0.2
+    depth: 15.0
+    flange_depth: 1.0
+    flange_radius: 29.07638975654116
+    joining_head_radius: 3.6
+    joining_positions:
+    -   - 8.933709764101943
+        - 8.933709764101943
+    -   - -8.933709764101941
+        - 8.933709764101943
+    -   - -8.933709764101945
+        - -8.933709764101941
+    -   - 8.933709764101941
+        - -8.933709764101945
+    joining_rotation: 45.0
+    layout: print
+    lower_half_depth: 8.75
+    minimum_web: 1.0
+    mounting_head_radius: 3.6
+    mounting_positions: []
+    mounting_radius_name: m3
+    number_of_teeth: 36
+    nut_depth: 3
+    nut_x: 5.75
+    oobb_hole_minimum_web: 0.3
+    oobb_hole_positions:
+    -   position:
+        - -22.5
+        - 0.0
+        radius: 1.8
+        radius_name: m3
+    -   position:
+        - -15.0
+        - -15.0
+        radius: 3.25
+        radius_name: m6
+    -   position:
+        - -15.0
+        - -7.5
+        radius: 1.8
+        radius_name: m3
+    -   position:
+        - -15.0
+        - 0.0
+        radius: 3.25
+        radius_name: m6
+    -   position:
+        - -15.0
+        - 7.5
+        radius: 1.8
+        radius_name: m3
+    -   position:
+        - -15.0
+        - 15.0
+        radius: 3.25
+        radius_name: m6
+    -   position:
+        - -7.5
+        - -15.0
+        radius: 1.8
+        radius_name: m3
+    -   position:
+        - -7.5
+        - 15.0
+        radius: 1.8
+        radius_name: m3
+    -   position:
+        - 0.0
+        - -22.5
+        radius: 1.8
+        radius_name: m3
+    -   position:
+        - 0.0
+        - -15.0
+        radius: 3.25
+        radius_name: m6
+    -   position:
+        - 0.0
+        - 15.0
+        radius: 3.25
+        radius_name: m6
+    -   position:
+        - 0.0
+        - 22.5
+        radius: 1.8
+        radius_name: m3
+    -   position:
+        - 7.5
+        - -15.0
+        radius: 1.8
+        radius_name: m3
+    -   position:
+        - 7.5
+        - 15.0
+        radius: 1.8
+        radius_name: m3
+    -   position:
+        - 15.0
+        - -15.0
+        radius: 3.25
+        radius_name: m6
+    -   position:
+        - 15.0
+        - -7.5
+        radius: 1.8
+        radius_name: m3
+    -   position:
+        - 15.0
+        - 7.5
+        radius: 1.8
+        radius_name: m3
+    -   position:
+        - 15.0
+        - 15.0
+        radius: 3.25
+        radius_name: m6
+    oobb_holes: true
+    oobb_holes_excluded:
+    -   position:
+        - -22.5
+        - -7.5
+        radius: 1.8
+        radius_name: m3
+        reason: tooth_root
+    -   position:
+        - -22.5
+        - 7.5
+        radius: 1.8
+        radius_name: m3
+        reason: tooth_root
+    -   position:
+        - -7.5
+        - -22.5
+        radius: 1.8
+        radius_name: m3
+        reason: tooth_root
+    -   position:
+        - -7.5
+        - -7.5
+        radius: 1.8
+        radius_name: m3
+        reason: joining_fastener
+    -   position:
+        - -7.5
+        - 0.0
+        radius: 1.8
+        radius_name: m3
+        reason: centre_feature
+    -   position:
+        - -7.5
+        - 7.5
+        radius: 1.8
+        radius_name: m3
+        reason: joining_fastener
+    -   position:
+        - -7.5
+        - 22.5
+        radius: 1.8
+        radius_name: m3
+        reason: tooth_root
+    -   position:
+        - 0.0
+        - -7.5
+        radius: 1.8
+        radius_name: m3
+        reason: centre_feature
+    -   position:
+        - 0.0
+        - 7.5
+        radius: 1.8
+        radius_name: m3
+        reason: centre_feature
+    -   position:
+        - 7.5
+        - -22.5
+        radius: 1.8
+        radius_name: m3
+        reason: tooth_root
+    -   position:
+        - 7.5
+        - -7.5
+        radius: 1.8
+        radius_name: m3
+        reason: joining_fastener
+    -   position:
+        - 7.5
+        - 0.0
+        radius: 1.8
+        radius_name: m3
+        reason: centre_feature
+    -   position:
+        - 7.5
+        - 7.5
+        radius: 1.8
+        radius_name: m3
+        reason: joining_fastener
+    -   position:
+        - 7.5
+        - 22.5
+        radius: 1.8
+        radius_name: m3
+        reason: tooth_root
+    -   position:
+        - 15.0
+        - 0.0
+        radius: 3.25
+        radius_name: m6
+        reason: allen_key_window
+    -   position:
+        - 22.5
+        - -7.5
+        radius: 1.8
+        radius_name: m3
+        reason: tooth_root
+    -   position:
+        - 22.5
+        - 0.0
+        radius: 1.8
+        radius_name: m3
+        reason: allen_key_window
+    -   position:
+        - 22.5
+        - 7.5
+        radius: 1.8
+        radius_name: m3
+        reason: tooth_root
+    outside_radius: 28.07638975654116
+    pitch: 5
+    pitch_diameter: 57.29577951308232
+    print_spacing: 68.15277951308232
+    root_radius: 25.806741759703662
+    shaft_bore: 5.0
+    shaft_diameter: 5.25
+    shared_joining_fasteners: false
+    split: true
+    split_z: 0
+    style: split_grub
+    top: 8.75
+    upper_half_depth: 8.75
+belt_profile: htd5m
+bip_39_2_word_array:
+- girl
+- dizzy
+bip_39_2_word_no_space: girldizzy
+bip_39_2_word_space: girl dizzy
+bip_39_2_word_underscore: girl_dizzy
+bip_39_3_word_array:
+- girl
+- dizzy
+- exclude
+bip_39_3_word_no_space: girldizzyexclude
+bip_39_3_word_space: girl dizzy exclude
+bip_39_3_word_underscore: girl_dizzy_exclude
+bip_39_full_array:
+- girl
+- dizzy
+- exclude
+- clerk
+- slam
+- mad
+- advice
+- deny
+- safe
+- finger
+- jacket
+- major
+bip_39_full_no_space: girldizzyexcludeclerkslammadadvicedenysafefingerjacketmajor
+bip_39_full_space: girl dizzy exclude clerk slam mad advice deny safe finger jacket
+    major
+bip_39_full_underscore: girl_dizzy_exclude_clerk_slam_mad_advice_deny_safe_finger_jacket_major
+depth: 15
+description: HTD5M 36 teeth, 15 mm belt, split grub, 5 mm shaft
+diameter: 4
+directory: parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m
+id: oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m
+id_no_class: oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m
+id_no_size: oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m
+id_no_type: oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m
+joining_rotation: 45
+layout: print
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m
+md5: 6248053b953cb10b4101d5be0adddc43
+md5_10: 6248053b95
+md5_10_upper: 6248053B95
+md5_5: '62480'
+md5_5_upper: '62480'
+md5_6: '624805'
+md5_6_alpha: 3u1vp
+md5_6_alpha_upper: 3U1VP
+md5_6_upper: '624805'
+name: Oobb Part Timing Pulley 4 Diameter 36 Number Of Teeth Split Grub 15 Depth 5
+    Mm Bore Htd5M
+name_no_class: Oobb Part Timing Pulley 4 Diameter 36 Number Of Teeth Split Grub 15
+    Depth 5 Mm Bore Htd5M
+name_no_size: Oobb Part Timing Pulley 4 Diameter 36 Number Of Teeth Split Grub 15
+    Depth 5 Mm Bore Htd5M
+name_no_type: Oobb Part Timing Pulley 4 Diameter 36 Number Of Teeth Split Grub 15
+    Depth 5 Mm Bore Htd5M
+number_of_teeth: 36
+oobb_details:
+    belt_profile: htd5m
+    depth: 15
+    diameter: 4
+    joining_rotation: 45
+    layout: print
+    number_of_teeth: 36
+    oobb_holes: true
+    oobb_name: timing_pulley
+    shaft_bore: 5
+    style: split_grub
+oobb_holes: true
+oomp_key: oomp_oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m
+shaft_bore: 5
+style: split_grub
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: timing_pulley
+taxonomy_3_capital: Timing Pulley
+taxonomy_3_first_letter: t
+taxonomy_3_first_letter_upper: T
+taxonomy_3_length_1: t
+taxonomy_3_length_2: ti
+taxonomy_3_length_3: tim
+taxonomy_3_length_4: timi
+taxonomy_3_length_5: timin
+taxonomy_3_upper: TIMING_PULLEY
+taxonomy_3_upper_length_1: T
+taxonomy_3_upper_length_2: TI
+taxonomy_3_upper_length_3: TIM
+taxonomy_3_upper_length_4: TIMI
+taxonomy_3_upper_length_5: TIMIN
+taxonomy_4: 4_diameter
+taxonomy_4_capital: 4 Diameter
+taxonomy_4_first_letter: '4'
+taxonomy_4_first_letter_upper: '4'
+taxonomy_4_length_1: '4'
+taxonomy_4_length_2: '4_'
+taxonomy_4_length_3: 4_d
+taxonomy_4_length_4: 4_di
+taxonomy_4_length_5: 4_dia
+taxonomy_4_upper: 4_DIAMETER
+taxonomy_4_upper_length_1: '4'
+taxonomy_4_upper_length_2: '4_'
+taxonomy_4_upper_length_3: 4_D
+taxonomy_4_upper_length_4: 4_DI
+taxonomy_4_upper_length_5: 4_DIA
+taxonomy_5: 36_number_of_teeth
+taxonomy_5_capital: 36 Number Of Teeth
+taxonomy_5_first_letter: '3'
+taxonomy_5_first_letter_upper: '3'
+taxonomy_5_length_1: '3'
+taxonomy_5_length_2: '36'
+taxonomy_5_length_3: '36_'
+taxonomy_5_length_4: 36_n
+taxonomy_5_length_5: 36_nu
+taxonomy_5_upper: 36_NUMBER_OF_TEETH
+taxonomy_5_upper_length_1: '3'
+taxonomy_5_upper_length_2: '36'
+taxonomy_5_upper_length_3: '36_'
+taxonomy_5_upper_length_4: 36_N
+taxonomy_5_upper_length_5: 36_NU
+taxonomy_6: split_grub
+taxonomy_6_capital: Split Grub
+taxonomy_6_first_letter: s
+taxonomy_6_first_letter_upper: S
+taxonomy_6_length_1: s
+taxonomy_6_length_2: sp
+taxonomy_6_length_3: spl
+taxonomy_6_length_4: spli
+taxonomy_6_length_5: split
+taxonomy_6_upper: SPLIT_GRUB
+taxonomy_6_upper_length_1: S
+taxonomy_6_upper_length_2: SP
+taxonomy_6_upper_length_3: SPL
+taxonomy_6_upper_length_4: SPLI
+taxonomy_6_upper_length_5: SPLIT
+taxonomy_7: 15_depth
+taxonomy_7_capital: 15 Depth
+taxonomy_7_first_letter: '1'
+taxonomy_7_first_letter_upper: '1'
+taxonomy_7_length_1: '1'
+taxonomy_7_length_2: '15'
+taxonomy_7_length_3: '15_'
+taxonomy_7_length_4: 15_d
+taxonomy_7_length_5: 15_de
+taxonomy_7_upper: 15_DEPTH
+taxonomy_7_upper_length_1: '1'
+taxonomy_7_upper_length_2: '15'
+taxonomy_7_upper_length_3: '15_'
+taxonomy_7_upper_length_4: 15_D
+taxonomy_7_upper_length_5: 15_DE
+taxonomy_8: 5_mm_bore
+taxonomy_8_capital: 5 mm Bore
+taxonomy_8_first_letter: '5'
+taxonomy_8_first_letter_upper: '5'
+taxonomy_8_length_1: '5'
+taxonomy_8_length_2: '5_'
+taxonomy_8_length_3: 5_m
+taxonomy_8_length_4: 5_mm
+taxonomy_8_length_5: 5_mm_
+taxonomy_8_upper: 5_MM_BORE
+taxonomy_8_upper_length_1: '5'
+taxonomy_8_upper_length_2: '5_'
+taxonomy_8_upper_length_3: 5_M
+taxonomy_8_upper_length_4: 5_MM
+taxonomy_8_upper_length_5: 5_MM_
+taxonomy_9: htd5m
+taxonomy_9_capital: Htd5M
+taxonomy_9_first_letter: h
+taxonomy_9_first_letter_upper: H
+taxonomy_9_length_1: h
+taxonomy_9_length_2: ht
+taxonomy_9_length_3: htd
+taxonomy_9_length_4: htd5
+taxonomy_9_length_5: htd5m
+taxonomy_9_upper: HTD5M
+taxonomy_9_upper_length_1: H
+taxonomy_9_upper_length_2: HT
+taxonomy_9_upper_length_3: HTD
+taxonomy_9_upper_length_4: HTD5
+taxonomy_9_upper_length_5: HTD5M

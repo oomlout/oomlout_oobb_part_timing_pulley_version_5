@@ -1,0 +1,327 @@
+assembled_dimensions:
+  additional_tooth_depth: 0.0
+  additional_tooth_width: 0.2
+  allen_key_access_diameter: 3.6
+  allen_key_access_z: 0
+  assembled_depth: 11.5
+  bearing_axial_clearance: 0.2
+  bearing_radial_clearance: 0.15
+  belt_bottom: -4.75
+  belt_center: 0
+  belt_depth: 9.5
+  belt_profile: gt2
+  belt_top: 4.75
+  bottom: -5.75
+  centre_hole_diameter: 5.25
+  centre_keepout: 8.034173510697912
+  coupler: {}
+  coupler_axial_clearance: 0.2
+  coupler_mount_rotation: 0
+  coupler_radial_clearance: 0.2
+  depth: 9.0
+  flange_depth: 1.0
+  flange_radius: 31.303749073643903
+  joining_head_radius: 3.6
+  joining_positions:
+  - - 8.933709764101943
+    - 8.933709764101943
+  - - -8.933709764101941
+    - 8.933709764101943
+  - - -8.933709764101945
+    - -8.933709764101941
+  - - 8.933709764101941
+    - -8.933709764101945
+  joining_rotation: 45.0
+  layout: print
+  lower_half_depth: 5.75
+  minimum_web: 1.0
+  mounting_head_radius: 3.6
+  mounting_positions: []
+  mounting_radius_name: m3
+  number_of_teeth: 96
+  nut_depth: 3
+  nut_x: 5.75
+  oobb_hole_minimum_web: 0.3
+  oobb_hole_positions:
+  - position:
+    - -22.5
+    - -15.0
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - -22.5
+    - -7.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - -22.5
+    - 0.0
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - -22.5
+    - 7.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - -22.5
+    - 15.0
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - -15.0
+    - -22.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - -15.0
+    - -15.0
+    radius: 3.25
+    radius_name: m6
+  - position:
+    - -15.0
+    - -7.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - -15.0
+    - 0.0
+    radius: 3.25
+    radius_name: m6
+  - position:
+    - -15.0
+    - 7.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - -15.0
+    - 15.0
+    radius: 3.25
+    radius_name: m6
+  - position:
+    - -15.0
+    - 22.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - -7.5
+    - -22.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - -7.5
+    - -15.0
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - -7.5
+    - 15.0
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - -7.5
+    - 22.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 0.0
+    - -22.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 0.0
+    - -15.0
+    radius: 3.25
+    radius_name: m6
+  - position:
+    - 0.0
+    - 15.0
+    radius: 3.25
+    radius_name: m6
+  - position:
+    - 0.0
+    - 22.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 7.5
+    - -22.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 7.5
+    - -15.0
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 7.5
+    - 15.0
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 7.5
+    - 22.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 15.0
+    - -22.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 15.0
+    - -15.0
+    radius: 3.25
+    radius_name: m6
+  - position:
+    - 15.0
+    - -7.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 15.0
+    - 7.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 15.0
+    - 15.0
+    radius: 3.25
+    radius_name: m6
+  - position:
+    - 15.0
+    - 22.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 22.5
+    - -15.0
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 22.5
+    - -7.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 22.5
+    - 7.5
+    radius: 1.8
+    radius_name: m3
+  - position:
+    - 22.5
+    - 15.0
+    radius: 1.8
+    radius_name: m3
+  oobb_holes: true
+  oobb_holes_excluded:
+  - position:
+    - -7.5
+    - -7.5
+    radius: 1.8
+    radius_name: m3
+    reason: joining_fastener
+  - position:
+    - -7.5
+    - 0.0
+    radius: 1.8
+    radius_name: m3
+    reason: centre_feature
+  - position:
+    - -7.5
+    - 7.5
+    radius: 1.8
+    radius_name: m3
+    reason: joining_fastener
+  - position:
+    - 0.0
+    - -7.5
+    radius: 1.8
+    radius_name: m3
+    reason: centre_feature
+  - position:
+    - 0.0
+    - 7.5
+    radius: 1.8
+    radius_name: m3
+    reason: centre_feature
+  - position:
+    - 7.5
+    - -7.5
+    radius: 1.8
+    radius_name: m3
+    reason: joining_fastener
+  - position:
+    - 7.5
+    - 0.0
+    radius: 1.8
+    radius_name: m3
+    reason: centre_feature
+  - position:
+    - 7.5
+    - 7.5
+    radius: 1.8
+    radius_name: m3
+    reason: joining_fastener
+  - position:
+    - 15.0
+    - 0.0
+    radius: 3.25
+    radius_name: m6
+    reason: allen_key_window
+  - position:
+    - 22.5
+    - 0.0
+    radius: 1.8
+    radius_name: m3
+    reason: allen_key_window
+  outside_radius: 30.303749073643903
+  pitch: 2
+  pitch_diameter: 61.11549814728781
+  print_spacing: 72.6074981472878
+  root_radius: 29.403749073643905
+  shaft_bore: 5.0
+  shaft_diameter: 5.25
+  shared_joining_fasteners: false
+  split: true
+  split_z: 0
+  style: split_grub
+  top: 5.75
+  upper_half_depth: 5.75
+belt_profile: gt2
+depth: 9
+description: GT2 96 teeth, 9 mm belt, split grub, 5 mm shaft
+diameter: 4
+id: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_split_grub_9_depth_5_mm_bore_gt2
+joining_rotation: 45
+layout: print
+number_of_teeth: 96
+oobb_details:
+  belt_profile: gt2
+  depth: 9
+  diameter: 4
+  joining_rotation: 45
+  layout: print
+  number_of_teeth: 96
+  oobb_holes: true
+  oobb_name: timing_pulley
+  shaft_bore: 5
+  style: split_grub
+oobb_holes: true
+shaft_bore: 5
+style: split_grub
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: timing_pulley
+taxonomy_4: 4_diameter
+taxonomy_5: 96_number_of_teeth
+taxonomy_6: split_grub
+taxonomy_7: 9_depth
+taxonomy_8: 5_mm_bore
+taxonomy_9: gt2

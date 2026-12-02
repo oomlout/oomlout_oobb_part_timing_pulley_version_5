@@ -1,0 +1,3411 @@
+project: OOBB timing pulleys and belt couplers
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 144
+files:
+- file: working.3mf
+  sha256: fdf406703737a940cf699099369e291b8506f17af9984d17342ebfd73bb147fc
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3
+    name: Oobb Part Timing Belt Coupler Gt2 6 Depth Draw Tensioner M3
+    source_stls:
+    - parts/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3/3dpr.stl
+    source_sha256:
+    - 38243cc2e4d1fedbde8f2705081b07fc17b73bd4da3171d0f68df6d599baaa15
+    objects:
+    - name: Left tensioner body
+      filament: 2
+    - name: Right tensioner body
+      filament: 2
+    - name: Left clamp jaw
+      filament: 1
+    - name: Right clamp jaw
+      filament: 1
+    printed_pieces: 4
+    notes: Print in the supplied orientation. Load black PLA in slot 1 and teal in
+      slot 2.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_independent_m3
+    name: Oobb Part Timing Belt Coupler Gt2 6 Depth Fold Back Independent M3
+    source_stls:
+    - parts/oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_independent_m3/3dpr.stl
+    source_sha256:
+    - 974e808638f295771aad2847c9e26974147165e02ddf57c49add315143014cde
+    objects:
+    - name: Coupler body
+      filament: 2
+    - name: Left clamp jaw
+      filament: 1
+    - name: Right clamp jaw
+      filament: 1
+    printed_pieces: 3
+    notes: Print in the supplied orientation. Load black PLA in slot 1 and teal in
+      slot 2.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3
+    name: Oobb Part Timing Belt Coupler Gt2 6 Depth Fold Back M3
+    source_stls:
+    - parts/oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3/3dpr.stl
+    source_sha256:
+    - 078076cce4f7f7e6d69c1742c26394965d62adfe6351b6a2a33e6060586df4d7
+    objects:
+    - name: Coupler body
+      filament: 2
+    - name: Clamp jaw
+      filament: 1
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load black PLA in slot 1 and teal in
+      slot 2.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_timing_belt_coupler_gt2_9_depth_draw_tensioner_m3
+    name: Oobb Part Timing Belt Coupler Gt2 9 Depth Draw Tensioner M3
+    source_stls:
+    - parts/oobb_part_timing_belt_coupler_gt2_9_depth_draw_tensioner_m3/3dpr.stl
+    source_sha256:
+    - 38243cc2e4d1fedbde8f2705081b07fc17b73bd4da3171d0f68df6d599baaa15
+    objects:
+    - name: Left tensioner body
+      filament: 2
+    - name: Right tensioner body
+      filament: 2
+    - name: Left clamp jaw
+      filament: 1
+    - name: Right clamp jaw
+      filament: 1
+    printed_pieces: 4
+    notes: Print in the supplied orientation. Load black PLA in slot 1 and teal in
+      slot 2.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_independent_m3
+    name: Oobb Part Timing Belt Coupler Gt2 9 Depth Fold Back Independent M3
+    source_stls:
+    - parts/oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_independent_m3/3dpr.stl
+    source_sha256:
+    - 974e808638f295771aad2847c9e26974147165e02ddf57c49add315143014cde
+    objects:
+    - name: Coupler body
+      filament: 2
+    - name: Left clamp jaw
+      filament: 1
+    - name: Right clamp jaw
+      filament: 1
+    printed_pieces: 3
+    notes: Print in the supplied orientation. Load black PLA in slot 1 and teal in
+      slot 2.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_m3
+    name: Oobb Part Timing Belt Coupler Gt2 9 Depth Fold Back M3
+    source_stls:
+    - parts/oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_m3/3dpr.stl
+    source_sha256:
+    - 078076cce4f7f7e6d69c1742c26394965d62adfe6351b6a2a33e6060586df4d7
+    objects:
+    - name: Coupler body
+      filament: 2
+    - name: Clamp jaw
+      filament: 1
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load black PLA in slot 1 and teal in
+      slot 2.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3
+    name: Oobb Part Timing Belt Coupler Htd5M 15 Depth Draw Tensioner M3
+    source_stls:
+    - parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/3dpr.stl
+    source_sha256:
+    - f824afc19a0caf9f1b31eefe2707695e09f49dd01ea7ec75d7f34ad01cf29a92
+    objects:
+    - name: Left tensioner body
+      filament: 2
+    - name: Right tensioner body
+      filament: 2
+    - name: Left clamp jaw
+      filament: 1
+    - name: Right clamp jaw
+      filament: 1
+    printed_pieces: 4
+    notes: Print in the supplied orientation. Load black PLA in slot 1 and teal in
+      slot 2.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4
+    name: Oobb Part Timing Belt Coupler Htd5M 15 Depth Fold Back Independent M4
+    source_stls:
+    - parts/oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4/3dpr.stl
+    source_sha256:
+    - d950558dd556c6ceca71c042c62f216e2fe52829213d9ca016548d6ad5194afa
+    objects:
+    - name: Coupler body
+      filament: 2
+    - name: Left clamp jaw
+      filament: 1
+    - name: Right clamp jaw
+      filament: 1
+    printed_pieces: 3
+    notes: Print in the supplied orientation. Load black PLA in slot 1 and teal in
+      slot 2.
+  - plate: 9
+    catalogue_plate: 9
+    part_id: oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_m4
+    name: Oobb Part Timing Belt Coupler Htd5M 15 Depth Fold Back M4
+    source_stls:
+    - parts/oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_m4/3dpr.stl
+    source_sha256:
+    - ee37183ad126de7e3ee26eba893cd7e1d274d35e56bac40ed8e38ee5e6cef70a
+    objects:
+    - name: Coupler body
+      filament: 2
+    - name: Clamp jaw
+      filament: 1
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load black PLA in slot 1 and teal in
+      slot 2.
+- file: working_2.3mf
+  sha256: d4ee7c2d0c99bf3eb8f455b94b7c03e7aa048299f06ed0a3276b0fb41bb012c8
+  plates:
+  - plate: 1
+    catalogue_plate: 10
+    part_id: oobb_part_timing_pulley_1_diameter_10_number_of_teeth_basic_15_depth_htd5m
+    name: Oobb Part Timing Pulley 1 Diameter 10 Number Of Teeth Basic 15 Depth Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_10_number_of_teeth_basic_15_depth_htd5m/3dpr.stl
+    source_sha256:
+    - 4548732e58c559127cc39fe14c87b93bf844bcc26188dd2080d5b8706dfb87d5
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 2
+    catalogue_plate: 11
+    part_id: oobb_part_timing_pulley_1_diameter_10_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 1 Diameter 10 Number Of Teeth Extended Hub 15 Depth
+      5 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_10_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 41dacb281b7ae639e447979ade5931b7998ac8fe3d3c796b2230fed40a0d94e4
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 3
+    catalogue_plate: 12
+    part_id: oobb_part_timing_pulley_1_diameter_10_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 1 Diameter 10 Number Of Teeth Extended Hub 15 Depth
+      6 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_10_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 731fe100cc528e9a4cb1c0ed627a3864c344d8a069993bdd7bd843af11b3db93
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 4
+    catalogue_plate: 13
+    part_id: oobb_part_timing_pulley_1_diameter_16_number_of_teeth_basic_6_depth_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 16 Number Of Teeth Basic 6 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_16_number_of_teeth_basic_6_depth_gt2/3dpr.stl
+    source_sha256:
+    - 0b99a01f96fddfb4fe9a37f3d99134d8d43b5b8899181d18123e5903e3d6fb0f
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 5
+    catalogue_plate: 14
+    part_id: oobb_part_timing_pulley_1_diameter_16_number_of_teeth_basic_9_depth_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 16 Number Of Teeth Basic 9 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_16_number_of_teeth_basic_9_depth_gt2/3dpr.stl
+    source_sha256:
+    - 2f7928993587d95488af505fe60c2c282529402600f7fac9815698806cbe7420
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 6
+    catalogue_plate: 15
+    part_id: oobb_part_timing_pulley_1_diameter_16_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 16 Number Of Teeth Extended Hub 6 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_16_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - eb52350f53499eed89a8d85215db1fd0c44482ba170a97af26c7c65065744088
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 7
+    catalogue_plate: 16
+    part_id: oobb_part_timing_pulley_1_diameter_16_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 16 Number Of Teeth Extended Hub 6 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_16_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - faf10675b3f96125cab1146b891cd8c7091f388e460e4e5f073666a5c738789c
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 8
+    catalogue_plate: 17
+    part_id: oobb_part_timing_pulley_1_diameter_16_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 16 Number Of Teeth Extended Hub 9 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_16_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 689b77a9191af9821e83ccd71b4f76f240f2b6703abfcbe8e1d20e945b35b622
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 9
+    catalogue_plate: 18
+    part_id: oobb_part_timing_pulley_1_diameter_16_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 16 Number Of Teeth Extended Hub 9 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_16_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 0dbe52f402fd613961b2af40fefdbcd3ce9df42387fb51921be45f853b5b6ef1
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+- file: working_3.3mf
+  sha256: d3c947b52f61737514e5bf92293f9b19475f3280fb334e01d73d7acf1ae1da95
+  plates:
+  - plate: 1
+    catalogue_plate: 19
+    part_id: oobb_part_timing_pulley_1_diameter_20_number_of_teeth_basic_6_depth_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 20 Number Of Teeth Basic 6 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_20_number_of_teeth_basic_6_depth_gt2/3dpr.stl
+    source_sha256:
+    - 02f4945fc8fc0a6354282062f2a9a85c779bd12ff307f99cfa534a4428da7930
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 2
+    catalogue_plate: 20
+    part_id: oobb_part_timing_pulley_1_diameter_20_number_of_teeth_basic_9_depth_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 20 Number Of Teeth Basic 9 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_20_number_of_teeth_basic_9_depth_gt2/3dpr.stl
+    source_sha256:
+    - a83eab076f80e324d25cc95dea1cfca36de2af0304c6f534de141fac8821d4fc
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 3
+    catalogue_plate: 21
+    part_id: oobb_part_timing_pulley_1_diameter_20_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 20 Number Of Teeth Extended Hub 6 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_20_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - e30440be9c866713ebf8398807d5d28dccae3955e25a885cbe67a732a1c45660
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 4
+    catalogue_plate: 22
+    part_id: oobb_part_timing_pulley_1_diameter_20_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 20 Number Of Teeth Extended Hub 6 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_20_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 66dbfa7b59706982d1ad74e17f501e0a0dcd48b408c43ee0212e6d87ae1d7c4b
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 5
+    catalogue_plate: 23
+    part_id: oobb_part_timing_pulley_1_diameter_20_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 20 Number Of Teeth Extended Hub 9 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_20_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - bf40d9a239765010572f792728dfd71e4e5ec22da869e672d4456c2d13fd402a
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 6
+    catalogue_plate: 24
+    part_id: oobb_part_timing_pulley_1_diameter_20_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 20 Number Of Teeth Extended Hub 9 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_20_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 39399103b8109f5b0a8722f2cf5c016b2f66e3ce40fbad95353dbd4f08e267f5
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 7
+    catalogue_plate: 25
+    part_id: oobb_part_timing_pulley_1_diameter_24_number_of_teeth_basic_6_depth_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 24 Number Of Teeth Basic 6 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_24_number_of_teeth_basic_6_depth_gt2/3dpr.stl
+    source_sha256:
+    - 02f7c4bc1577cf0c03ea7616173bf1a9948b1370e0b2268e1bc7561c7e30f90f
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 8
+    catalogue_plate: 26
+    part_id: oobb_part_timing_pulley_1_diameter_24_number_of_teeth_basic_9_depth_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 24 Number Of Teeth Basic 9 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_24_number_of_teeth_basic_9_depth_gt2/3dpr.stl
+    source_sha256:
+    - 075300bce843cffaccc91f91da2026e1e4192424bdcd50f705828709d9cd4867
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 9
+    catalogue_plate: 27
+    part_id: oobb_part_timing_pulley_1_diameter_24_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 24 Number Of Teeth Extended Hub 6 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_24_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 3cd550696cd3941dc1edcdebe9f595f76b7ed6cb34cdcabbf4e20194213b0fe8
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+- file: working_4.3mf
+  sha256: 95bebf87be7ef183d299be94f071ed35cea9f517ff1aad8369935f5231a38329
+  plates:
+  - plate: 1
+    catalogue_plate: 28
+    part_id: oobb_part_timing_pulley_1_diameter_24_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 24 Number Of Teeth Extended Hub 6 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_24_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 31049e285399e7977658b5839b888ca0cf4e414dc6a5c662ddda762f59ac8382
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 2
+    catalogue_plate: 29
+    part_id: oobb_part_timing_pulley_1_diameter_24_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 24 Number Of Teeth Extended Hub 9 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_24_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 6208332f440c867f8b1a5deef6a6ad262fc1ec8464f975c990fd254804649ebe
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 3
+    catalogue_plate: 30
+    part_id: oobb_part_timing_pulley_1_diameter_24_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 24 Number Of Teeth Extended Hub 9 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_24_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - d4c39d90a95e1f65295cddfc1be67865194b9c9bb110df06a037eda71f112374
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 4
+    catalogue_plate: 31
+    part_id: oobb_part_timing_pulley_1_diameter_30_number_of_teeth_basic_6_depth_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 30 Number Of Teeth Basic 6 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_30_number_of_teeth_basic_6_depth_gt2/3dpr.stl
+    source_sha256:
+    - f824db672f5039fa9c152b688c6f3c11544efead45d51cddf3038655fb5da327
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 5
+    catalogue_plate: 32
+    part_id: oobb_part_timing_pulley_1_diameter_30_number_of_teeth_basic_9_depth_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 30 Number Of Teeth Basic 9 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_30_number_of_teeth_basic_9_depth_gt2/3dpr.stl
+    source_sha256:
+    - c6b9a4bf3f206ea09970e847b23f21a2c15b6a3faf37ebcf92cce335d87a3202
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 6
+    catalogue_plate: 33
+    part_id: oobb_part_timing_pulley_1_diameter_30_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 30 Number Of Teeth Extended Hub 6 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_30_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 024d7fecd6d575fa480ee3241edee5a63025a74f0091ebc20ce5dfa40555f481
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 7
+    catalogue_plate: 34
+    part_id: oobb_part_timing_pulley_1_diameter_30_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 30 Number Of Teeth Extended Hub 6 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_30_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 3ee2822acefa5474f9af262b4907e23c7cc4d38416ea486d0150441ec31ffff5
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 8
+    catalogue_plate: 35
+    part_id: oobb_part_timing_pulley_1_diameter_30_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 30 Number Of Teeth Extended Hub 9 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_30_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 819da9379f1fc77fd694c162741b48ceed01820819ae3b44eb68726f65dfc7cb
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 9
+    catalogue_plate: 36
+    part_id: oobb_part_timing_pulley_1_diameter_30_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 30 Number Of Teeth Extended Hub 9 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_30_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 596f1debbe849745fcba1cedbbdb5ec9a53a04b830a1e58ab2501baf64bafd91
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+- file: working_5.3mf
+  sha256: 7f23f4a9c49fda6f26ca17930e0cedbfb6473da42eb2611383e3275ea7e380d8
+  plates:
+  - plate: 1
+    catalogue_plate: 37
+    part_id: oobb_part_timing_pulley_1_diameter_36_number_of_teeth_basic_6_depth_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 36 Number Of Teeth Basic 6 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_36_number_of_teeth_basic_6_depth_gt2/3dpr.stl
+    source_sha256:
+    - ddc1b4c3e5d8ce21713d049541911b14ce4dc92d17177246bb3ec6856b6ed7ed
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 2
+    catalogue_plate: 38
+    part_id: oobb_part_timing_pulley_1_diameter_36_number_of_teeth_basic_9_depth_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 36 Number Of Teeth Basic 9 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_36_number_of_teeth_basic_9_depth_gt2/3dpr.stl
+    source_sha256:
+    - 925f097fbf04a9658a6988a2dd9a04d57de462f0a5f589956223b8f0d2a69e98
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 3
+    catalogue_plate: 39
+    part_id: oobb_part_timing_pulley_1_diameter_36_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 36 Number Of Teeth Extended Hub 6 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_36_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 72f6b22b0f7c3ba937f4132df61a4220b33841a981094cbf63099b30b769655f
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 4
+    catalogue_plate: 40
+    part_id: oobb_part_timing_pulley_1_diameter_36_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 36 Number Of Teeth Extended Hub 6 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_36_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 666c70d8289fde17ee313c959b8f5d6a14627d41d63924b785c88d51c1cb842b
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 5
+    catalogue_plate: 41
+    part_id: oobb_part_timing_pulley_1_diameter_36_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 36 Number Of Teeth Extended Hub 9 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_36_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - cf633fcf9445c5c27c6683bd370aa3590ad3c878b9e13a0d213a190adc0866ae
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 6
+    catalogue_plate: 42
+    part_id: oobb_part_timing_pulley_1_diameter_36_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 1 Diameter 36 Number Of Teeth Extended Hub 9 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_1_diameter_36_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - b731b07ae625dc7fc459f751339e51937b377fdbefdd8c2d8958b3f57cfb4da4
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 7
+    catalogue_plate: 43
+    part_id: oobb_part_timing_pulley_2_diameter_20_number_of_teeth_basic_15_depth_htd5m
+    name: Oobb Part Timing Pulley 2 Diameter 20 Number Of Teeth Basic 15 Depth Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_20_number_of_teeth_basic_15_depth_htd5m/3dpr.stl
+    source_sha256:
+    - 6b2da35497b6790112db25495ee419d1456673b76c7a0446b3e06c479489a404
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 8
+    catalogue_plate: 44
+    part_id: oobb_part_timing_pulley_2_diameter_20_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 2 Diameter 20 Number Of Teeth Extended Hub 15 Depth
+      5 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_20_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 6988e4ab127a797bbe2e2be55d461c989853a0815325d4f0e8b2fb99023eb8c0
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 9
+    catalogue_plate: 45
+    part_id: oobb_part_timing_pulley_2_diameter_20_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 2 Diameter 20 Number Of Teeth Extended Hub 15 Depth
+      6 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_20_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - ac92ed94c997f9c9be09fdb0736ee650d2b945d8dd0145c18bde542ab1dc8c75
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+- file: working_6.3mf
+  sha256: 996f72891c4887907abad1b650a1f1511fe052db1d2987a84110de66c4742c55
+  plates:
+  - plate: 1
+    catalogue_plate: 46
+    part_id: oobb_part_timing_pulley_2_diameter_20_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 2 Diameter 20 Number Of Teeth Mechanical Coupling
+      Recessed 15 Depth 5 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_20_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 3957b7ecd08f6dcc834cac2e6e2cc9de245fe9e5487208ae0617d25dafc50a34
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 2
+    catalogue_plate: 47
+    part_id: oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m
+    name: Oobb Part Timing Pulley 2 Diameter 24 Number Of Teeth Basic 15 Depth Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m/3dpr.stl
+    source_sha256:
+    - 8b4d1bf7d61d44723a54046c7a5b2eefe788de473e550bbca46b94adf090fa14
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 3
+    catalogue_plate: 48
+    part_id: oobb_part_timing_pulley_2_diameter_24_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 2 Diameter 24 Number Of Teeth Extended Hub 15 Depth
+      5 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_24_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 26940713630cdca5109706ef0d74fafc7e67417cc8458bda4e3889de0839c199
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 4
+    catalogue_plate: 49
+    part_id: oobb_part_timing_pulley_2_diameter_24_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 2 Diameter 24 Number Of Teeth Extended Hub 15 Depth
+      6 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_24_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 6ad3211360be4531bf2e00e1cfa0b4c06bea2b7d4436b53c23aef228366ede01
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 5
+    catalogue_plate: 50
+    part_id: oobb_part_timing_pulley_2_diameter_24_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 2 Diameter 24 Number Of Teeth Mechanical Coupling
+      Recessed 15 Depth 5 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_24_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 31abf0530e5b5a2d7a38860f168ab0fe64b1e577542e94ad01240ccbca70c6c9
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 6
+    catalogue_plate: 51
+    part_id: oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_6_depth_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 40 Number Of Teeth Basic 6 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_6_depth_gt2/3dpr.stl
+    source_sha256:
+    - 03a3781bb6b2da080ea81b5822795e2eb1965f4cd5a29607cf71488abe97a606
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 7
+    catalogue_plate: 52
+    part_id: oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_9_depth_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 40 Number Of Teeth Basic 9 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_9_depth_gt2/3dpr.stl
+    source_sha256:
+    - f21903580f1e7e6610ef1dccda8bdca3ef528f5ff5f81d63dbc671947b7a579c
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 8
+    catalogue_plate: 53
+    part_id: oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 40 Number Of Teeth Extended Hub 6 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 6d4f57fc5f050124f2c4669519fc14f3b798a9896ecdad222aa8c27c9fa95deb
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 9
+    catalogue_plate: 54
+    part_id: oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 40 Number Of Teeth Extended Hub 6 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 64cb093143348a6aa2d4f597712b231dd39bd386b2bedd3499e64a86d018cede
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+- file: working_7.3mf
+  sha256: a015d1b320f50ac51805fb1ee75a14d4e777f40d8b1a9a44933d9a4579f4cd1a
+  plates:
+  - plate: 1
+    catalogue_plate: 55
+    part_id: oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 40 Number Of Teeth Extended Hub 9 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 097393f4af9f5fd6e9c09d838e1abc150aebb72b145c208a688ff7ed85b8198b
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 2
+    catalogue_plate: 56
+    part_id: oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 40 Number Of Teeth Extended Hub 9 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 7f74000e87a35cedab12a53124fd0d30eed96261b2316199ce86f159b82f1e62
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 3
+    catalogue_plate: 57
+    part_id: oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_6_depth_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 48 Number Of Teeth Basic 6 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_6_depth_gt2/3dpr.stl
+    source_sha256:
+    - e7f9e84ed2f9d4f6b94ae13ba8c3fa6e6f7d11fc3293e925ec8f5e4ac8c5cbaa
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 4
+    catalogue_plate: 58
+    part_id: oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_9_depth_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 48 Number Of Teeth Basic 9 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_9_depth_gt2/3dpr.stl
+    source_sha256:
+    - 30fbead9d37eb0e065d94f0e163bf2ceb3f7aa8159e014f0643f58d51c7f9b8e
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 5
+    catalogue_plate: 59
+    part_id: oobb_part_timing_pulley_2_diameter_48_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 48 Number Of Teeth Extended Hub 6 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_48_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - a8c08eaec933d2be3d87bd03900a27d49c2eec9c9ab879b15808aa3912d5f653
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 6
+    catalogue_plate: 60
+    part_id: oobb_part_timing_pulley_2_diameter_48_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 48 Number Of Teeth Extended Hub 6 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_48_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 300a127b0097f01f3e096425e3ae0b9002de3403b2b4d9b8eec650db54624a70
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 7
+    catalogue_plate: 61
+    part_id: oobb_part_timing_pulley_2_diameter_48_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 48 Number Of Teeth Extended Hub 9 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_48_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 5845ce2125a3e2ec0b83f112282e78f7b08cdbc97f7e13f2fc4158367abd0bc8
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 8
+    catalogue_plate: 62
+    part_id: oobb_part_timing_pulley_2_diameter_48_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 48 Number Of Teeth Extended Hub 9 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_48_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 12254137b0830d915708e27fdba3fb04f8090f4df30a115c126358d03150dab0
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 9
+    catalogue_plate: 63
+    part_id: oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_6_depth_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 60 Number Of Teeth Basic 6 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_6_depth_gt2/3dpr.stl
+    source_sha256:
+    - 4ec058368b6ba2d0d5f796c557e2bf7380870b7a4ef2bdc52d44d93eb7de51e3
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+- file: working_8.3mf
+  sha256: 09998ca2d021b2be1bc13b76daad8fc43741a8054c418c336b64819a447012a1
+  plates:
+  - plate: 1
+    catalogue_plate: 64
+    part_id: oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_9_depth_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 60 Number Of Teeth Basic 9 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_9_depth_gt2/3dpr.stl
+    source_sha256:
+    - 05161e50fa2f9f3e3d9cdd900bbd37b6eb5d04390e8dd4d967e4dd58c4cbefea
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 2
+    catalogue_plate: 65
+    part_id: oobb_part_timing_pulley_2_diameter_60_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 60 Number Of Teeth Extended Hub 6 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 9a24ed019d386ae27287b290f30851ca4c145722b9c3338ba3867def1bdb6fee
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 3
+    catalogue_plate: 66
+    part_id: oobb_part_timing_pulley_2_diameter_60_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 60 Number Of Teeth Extended Hub 6 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 7cd19aedc10e31a206d2d40a3c090f3cd187be6d70cbe2347797a3424110f11d
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 4
+    catalogue_plate: 67
+    part_id: oobb_part_timing_pulley_2_diameter_60_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 60 Number Of Teeth Extended Hub 9 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - b4cbf1d98af50510321e5ac562b5a266520a6b96c3859a0faf6492df69ac07ba
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 5
+    catalogue_plate: 68
+    part_id: oobb_part_timing_pulley_2_diameter_60_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 60 Number Of Teeth Extended Hub 9 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 303e73fdb7d4bd99d06137d66df31707197ef4345e45bb7884afadf746536715
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 6
+    catalogue_plate: 69
+    part_id: oobb_part_timing_pulley_2_diameter_60_number_of_teeth_idler_bearing_606_6_depth_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 60 Number Of Teeth Idler Bearing 606
+      6 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_idler_bearing_606_6_depth_gt2/3dpr.stl
+    source_sha256:
+    - d58f8efc0ec04ae64d3fc47161afd23bd4a568e175c99e554ab82c0e28571286
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 7
+    catalogue_plate: 70
+    part_id: oobb_part_timing_pulley_2_diameter_60_number_of_teeth_idler_bearing_606_9_depth_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 60 Number Of Teeth Idler Bearing 606
+      9 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_idler_bearing_606_9_depth_gt2/3dpr.stl
+    source_sha256:
+    - 1ec6f203deec1592aaf69a46c41d7c761f03f53529ed7b251dcabf961adecb65
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 8
+    catalogue_plate: 71
+    part_id: oobb_part_timing_pulley_2_diameter_60_number_of_teeth_split_grub_6_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 60 Number Of Teeth Split Grub 6 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_split_grub_6_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 7be8f748046a06ce249605d3d25f0f57774cea9249c428d98833d0fcf342bc15
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 9
+    catalogue_plate: 72
+    part_id: oobb_part_timing_pulley_2_diameter_60_number_of_teeth_split_grub_6_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 60 Number Of Teeth Split Grub 6 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_split_grub_6_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 3746d742964a8aa0b1adad03cd733ed0cde2bbd370e069c23817e04a11898b30
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+- file: working_9.3mf
+  sha256: f365a926ee738316690247c4dc3a67ae46172cf225b939f8db60ce099c0f9bf3
+  plates:
+  - plate: 1
+    catalogue_plate: 73
+    part_id: oobb_part_timing_pulley_2_diameter_60_number_of_teeth_split_grub_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 60 Number Of Teeth Split Grub 9 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_split_grub_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 98bee1ac4d72604d7f82ca9b66fcb20a1d4f0087a017f13b3c81d9c6aecab68c
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 2
+    catalogue_plate: 74
+    part_id: oobb_part_timing_pulley_2_diameter_60_number_of_teeth_split_grub_9_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 2 Diameter 60 Number Of Teeth Split Grub 9 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_split_grub_9_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - fe4df747f2cc3f275a0d4105088309beff9ee2dcfaf68b7971a16d036ba48cff
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 3
+    catalogue_plate: 75
+    part_id: oobb_part_timing_pulley_3_diameter_28_number_of_teeth_basic_15_depth_htd5m
+    name: Oobb Part Timing Pulley 3 Diameter 28 Number Of Teeth Basic 15 Depth Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_28_number_of_teeth_basic_15_depth_htd5m/3dpr.stl
+    source_sha256:
+    - 4bd37c546661290ca6b25c070c9ad77bf21937f40e555241b32c0c9665d9f942
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 4
+    catalogue_plate: 76
+    part_id: oobb_part_timing_pulley_3_diameter_28_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 3 Diameter 28 Number Of Teeth Extended Hub 15 Depth
+      5 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_28_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 1d79d1e41d0b2b8fddde74a4c33ccf95c6c1cb5d7b7fea748e72bd1c49d43159
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 5
+    catalogue_plate: 77
+    part_id: oobb_part_timing_pulley_3_diameter_28_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 3 Diameter 28 Number Of Teeth Extended Hub 15 Depth
+      6 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_28_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 7d61ebfa08961944f1520d87661b2dbfb62310c66a3dad601ea34ba678e5ecb1
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 6
+    catalogue_plate: 78
+    part_id: oobb_part_timing_pulley_3_diameter_28_number_of_teeth_idler_bearing_606_15_depth_htd5m
+    name: Oobb Part Timing Pulley 3 Diameter 28 Number Of Teeth Idler Bearing 606
+      15 Depth Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_28_number_of_teeth_idler_bearing_606_15_depth_htd5m/3dpr.stl
+    source_sha256:
+    - fa64a009d6e422b6129dd2841f6f0bacc2345d4dcd55bec3af34f90f82693ac6
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 7
+    catalogue_plate: 79
+    part_id: oobb_part_timing_pulley_3_diameter_28_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 3 Diameter 28 Number Of Teeth Mechanical Coupling
+      Recessed 15 Depth 5 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_28_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 9b0f34b86b0a70b90914d29134ac42e02f27b95fa90aae614eebcb1f84538296
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 8
+    catalogue_plate: 80
+    part_id: oobb_part_timing_pulley_3_diameter_28_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 3 Diameter 28 Number Of Teeth Split Grub 15 Depth
+      5 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_28_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - c7ce6a00e26361b8c7795822cd7519f4c61880aef10cae224fe83c5cab07827e
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 9
+    catalogue_plate: 81
+    part_id: oobb_part_timing_pulley_3_diameter_28_number_of_teeth_split_grub_15_depth_6_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 3 Diameter 28 Number Of Teeth Split Grub 15 Depth
+      6 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_28_number_of_teeth_split_grub_15_depth_6_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - c6b8250970f709978928a2238da279545e78617cfe99e0c7ea0d3a8c006a3c45
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+- file: working_10.3mf
+  sha256: 8500715ce72e619d320348a81630859447cbe41cca0b723a0ff412ef114bd49f
+  plates:
+  - plate: 1
+    catalogue_plate: 82
+    part_id: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_6_depth_gt2
+    name: Oobb Part Timing Pulley 3 Diameter 72 Number Of Teeth Basic 6 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_6_depth_gt2/3dpr.stl
+    source_sha256:
+    - 728df021c7d26ab748a1123f94c8f8762f0b6be439ac2794a57f6ffaab1c191e
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 2
+    catalogue_plate: 83
+    part_id: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2
+    name: Oobb Part Timing Pulley 3 Diameter 72 Number Of Teeth Basic 9 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2/3dpr.stl
+    source_sha256:
+    - 5cba88d6f82a569cc78b71ecf3ca27a1dfc830145103061af489895e7509c2a4
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 3
+    catalogue_plate: 84
+    part_id: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 3 Diameter 72 Number Of Teeth Extended Hub 6 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - ef1d3eaac5eda2ba623463bf82c914cf97d4f0bd92b310ad77456d815d52763a
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 4
+    catalogue_plate: 85
+    part_id: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 3 Diameter 72 Number Of Teeth Extended Hub 6 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 208c9dc81273d88cb2974a9d5799b1dc531e99e5cf47e177f47bd2ea5bc732b0
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 5
+    catalogue_plate: 86
+    part_id: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 3 Diameter 72 Number Of Teeth Extended Hub 9 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 97638eb5f6d46797fc00996fb3bbb78e14ddff4ddc00a7622249f09e63778872
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 6
+    catalogue_plate: 87
+    part_id: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 3 Diameter 72 Number Of Teeth Extended Hub 9 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - b8602163b9780543f146c2fb2e77c27095cd9a3c979ef66c02e3a3758a208825
+    objects:
+    - name: Pulley
+      filament: 2
+    printed_pieces: 1
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 7
+    catalogue_plate: 88
+    part_id: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_6_depth_gt2
+    name: Oobb Part Timing Pulley 3 Diameter 72 Number Of Teeth Idler Bearing 606
+      6 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_6_depth_gt2/3dpr.stl
+    source_sha256:
+    - fffc42d45729ee995d5bb9f1c25be656b56bfebe200e7c4843f0c9e10904d5cc
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 8
+    catalogue_plate: 89
+    part_id: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_9_depth_gt2
+    name: Oobb Part Timing Pulley 3 Diameter 72 Number Of Teeth Idler Bearing 606
+      9 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_9_depth_gt2/3dpr.stl
+    source_sha256:
+    - b95f86229b5a9835a1dad4bd1611fb8a88996d2271c0756d3ff51ceceefe4cf2
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 9
+    catalogue_plate: 90
+    part_id: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_6_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 3 Diameter 72 Number Of Teeth Mechanical Coupling
+      Recessed 6 Depth 5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_6_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 6342464fd4dada6d7e5628cbf6c84303b7102291295e3b26d58165b52d57def1
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+- file: working_11.3mf
+  sha256: 04fe7b4d277fbd6074746865cdd49116d3f322401630677bada2313131d3afe6
+  plates:
+  - plate: 1
+    catalogue_plate: 91
+    part_id: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 3 Diameter 72 Number Of Teeth Mechanical Coupling
+      Recessed 9 Depth 5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - beb3b87c415d64c128896d13c3a037351ce0acbd2b891024bd9ecb206151f542
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 2
+    catalogue_plate: 92
+    part_id: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_split_grub_6_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 3 Diameter 72 Number Of Teeth Split Grub 6 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_split_grub_6_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - e3f464318f74f3838e1eb959ec83e4d4f55770e7d02cf688829887284de0e270
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 3
+    catalogue_plate: 93
+    part_id: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_split_grub_6_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 3 Diameter 72 Number Of Teeth Split Grub 6 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_split_grub_6_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - bfa3572e82d78c5056045d5a61eaf7a5564ede7895fd591b354e3015e71657f7
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 4
+    catalogue_plate: 94
+    part_id: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_split_grub_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 3 Diameter 72 Number Of Teeth Split Grub 9 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_split_grub_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - f9858ee4dae18e648a13207b3f486dda83e1bbd82e52d1171e055b7dda32d82e
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 5
+    catalogue_plate: 95
+    part_id: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_split_grub_9_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 3 Diameter 72 Number Of Teeth Split Grub 9 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_split_grub_9_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 75e6a0e47804c8ef77bfa8dbe6538db00387fa41edc9c94b7b3c6405ac98ad55
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 6
+    catalogue_plate: 96
+    part_id: oobb_part_timing_pulley_4_diameter_36_number_of_teeth_basic_15_depth_htd5m
+    name: Oobb Part Timing Pulley 4 Diameter 36 Number Of Teeth Basic 15 Depth Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_basic_15_depth_htd5m/3dpr.stl
+    source_sha256:
+    - eda5c6f79b065d11c532be023aee1ec53ffe828543a16ccbb8f1e6fe66c0862c
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 7
+    catalogue_plate: 97
+    part_id: oobb_part_timing_pulley_4_diameter_36_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 4 Diameter 36 Number Of Teeth Extended Hub 15 Depth
+      5 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 0f09227f3d7a6543f16ba05d647e8c9db2cc2e737322f3ebf94b4c5cad2db27d
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 8
+    catalogue_plate: 98
+    part_id: oobb_part_timing_pulley_4_diameter_36_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 4 Diameter 36 Number Of Teeth Extended Hub 15 Depth
+      6 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 05738920d06feb5461dec7475748a4799a948f72666e76f0077df4997b839b1c
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 9
+    catalogue_plate: 99
+    part_id: oobb_part_timing_pulley_4_diameter_36_number_of_teeth_idler_bearing_606_15_depth_htd5m
+    name: Oobb Part Timing Pulley 4 Diameter 36 Number Of Teeth Idler Bearing 606
+      15 Depth Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_idler_bearing_606_15_depth_htd5m/3dpr.stl
+    source_sha256:
+    - 00986e5a447e788fb5e45a7b46a5033fa40c8ac9b89cf73ff81c538a67c86fcc
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+- file: working_12.3mf
+  sha256: 23b6193e66de88b64d5438631e366ff9094e4215eda7a9d5589755e82a09fd1f
+  plates:
+  - plate: 1
+    catalogue_plate: 100
+    part_id: oobb_part_timing_pulley_4_diameter_36_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 4 Diameter 36 Number Of Teeth Mechanical Coupling
+      Recessed 15 Depth 5 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 450788e2584b9d52c268d1d150104fad9b828cc3bc252bb2602b178abcbaca58
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 2
+    catalogue_plate: 101
+    part_id: oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 4 Diameter 36 Number Of Teeth Split Grub 15 Depth
+      5 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 1f30d90972b7872068649527c9b94d258527198f2e8440e1a910f1f5bfaa7423
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 3
+    catalogue_plate: 102
+    part_id: oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_6_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 4 Diameter 36 Number Of Teeth Split Grub 15 Depth
+      6 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_6_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 6b4facafe97ab5b988f3b3f7965d8bc9c84260b940c2f7caa0abd6c7e1e6e828
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 4
+    catalogue_plate: 103
+    part_id: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_basic_6_depth_gt2
+    name: Oobb Part Timing Pulley 4 Diameter 96 Number Of Teeth Basic 6 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_basic_6_depth_gt2/3dpr.stl
+    source_sha256:
+    - e006fbedead5516ef483de6444555791ffe29634b5de8756bbde6eb3386a3eae
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 5
+    catalogue_plate: 104
+    part_id: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_basic_9_depth_gt2
+    name: Oobb Part Timing Pulley 4 Diameter 96 Number Of Teeth Basic 9 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_basic_9_depth_gt2/3dpr.stl
+    source_sha256:
+    - d5fd1f37f38bd0866d03e3f53a1d7d4ea12581c194848eca3018c21117a2c38b
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 6
+    catalogue_plate: 105
+    part_id: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 4 Diameter 96 Number Of Teeth Extended Hub 6 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - c263b8c4fe13502c0e2a299fdefce42e1e8f3ba91c1ccc9c99a40c20fa767bb1
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 7
+    catalogue_plate: 106
+    part_id: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 4 Diameter 96 Number Of Teeth Extended Hub 6 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - f4a193f03d60e4bc4859279ce2dcd714a4de77b00aed9060e0e5f2fce4311483
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 8
+    catalogue_plate: 107
+    part_id: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 4 Diameter 96 Number Of Teeth Extended Hub 9 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 0ed7da0e9e77ba2a5a7ea8c282f026557ef191eef011ccd7386ca7c106f75fe0
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 9
+    catalogue_plate: 108
+    part_id: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 4 Diameter 96 Number Of Teeth Extended Hub 9 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 55266be9eaca8efe328f5a11055426032b325951a8e44dbab0ea4ee94d25274d
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+- file: working_13.3mf
+  sha256: 32df8bde40029ed9c2294b30204c6a83aa172cf820e61ede758d5642cfbd4ce2
+  plates:
+  - plate: 1
+    catalogue_plate: 109
+    part_id: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_idler_bearing_606_6_depth_gt2
+    name: Oobb Part Timing Pulley 4 Diameter 96 Number Of Teeth Idler Bearing 606
+      6 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_idler_bearing_606_6_depth_gt2/3dpr.stl
+    source_sha256:
+    - 31668377348943a31ebfc0d872a3cc7743a420c226685481b73b99730477f929
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 2
+    catalogue_plate: 110
+    part_id: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_idler_bearing_606_9_depth_gt2
+    name: Oobb Part Timing Pulley 4 Diameter 96 Number Of Teeth Idler Bearing 606
+      9 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_idler_bearing_606_9_depth_gt2/3dpr.stl
+    source_sha256:
+    - 837a22d946a26dc9f4382b467454f64845a86d60405bbfb5bee61548a33a0709
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 3
+    catalogue_plate: 111
+    part_id: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_mechanical_coupling_recessed_6_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 4 Diameter 96 Number Of Teeth Mechanical Coupling
+      Recessed 6 Depth 5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_mechanical_coupling_recessed_6_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 6b180e95797475d777c66a02547e82f9eca881029054cc2b581a3416e8a3d083
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 4
+    catalogue_plate: 112
+    part_id: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 4 Diameter 96 Number Of Teeth Mechanical Coupling
+      Recessed 9 Depth 5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - c29bce6b1b32d477597ac8fde20562b277e5a41b3e9e0aae83df7ee45317612d
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 5
+    catalogue_plate: 113
+    part_id: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_split_grub_6_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 4 Diameter 96 Number Of Teeth Split Grub 6 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_split_grub_6_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 2bf37657f177669a21c7273e3e04b09475351af2722fd5b50bce517173140aa2
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 6
+    catalogue_plate: 114
+    part_id: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_split_grub_6_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 4 Diameter 96 Number Of Teeth Split Grub 6 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_split_grub_6_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - a94970b41d76f7e3c13abcbe97c9823ff9cb7e16585b8eaf1ec4675bd02221cb
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 7
+    catalogue_plate: 115
+    part_id: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_split_grub_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 4 Diameter 96 Number Of Teeth Split Grub 9 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_split_grub_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - aaf4345e597a20b4c40d506b50f21bac36bd26e5dfd3b0bb0f183b90d1b2b157
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 8
+    catalogue_plate: 116
+    part_id: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_split_grub_9_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 4 Diameter 96 Number Of Teeth Split Grub 9 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_split_grub_9_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 6408d727f190de4e4d77cbc0cab4d1ec82ebea435c2dc437cb6001de92769537
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 9
+    catalogue_plate: 117
+    part_id: oobb_part_timing_pulley_5_diameter_48_number_of_teeth_basic_15_depth_htd5m
+    name: Oobb Part Timing Pulley 5 Diameter 48 Number Of Teeth Basic 15 Depth Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_5_diameter_48_number_of_teeth_basic_15_depth_htd5m/3dpr.stl
+    source_sha256:
+    - 261520f0b2c480bf7e5d07be7d2c31d6980dbf74110f22169f268d46a9d44aee
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+- file: working_14.3mf
+  sha256: d358ca672e9d6b9313886c16e1b64256c54003f34bcc36069cdf4d30cd1f9824
+  plates:
+  - plate: 1
+    catalogue_plate: 118
+    part_id: oobb_part_timing_pulley_5_diameter_48_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 5 Diameter 48 Number Of Teeth Extended Hub 15 Depth
+      5 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_5_diameter_48_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 2b4377553e275c1dce2222f2783403b1e984f6eaf7c7c39b8875232e26ce5813
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 2
+    catalogue_plate: 119
+    part_id: oobb_part_timing_pulley_5_diameter_48_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 5 Diameter 48 Number Of Teeth Extended Hub 15 Depth
+      6 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_5_diameter_48_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - f1eadf2fe8a050272cee4943d75c881c83c660e3a2f02693d10e8ae1b1d43a2f
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 3
+    catalogue_plate: 120
+    part_id: oobb_part_timing_pulley_5_diameter_48_number_of_teeth_idler_bearing_606_15_depth_htd5m
+    name: Oobb Part Timing Pulley 5 Diameter 48 Number Of Teeth Idler Bearing 606
+      15 Depth Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_5_diameter_48_number_of_teeth_idler_bearing_606_15_depth_htd5m/3dpr.stl
+    source_sha256:
+    - 0381b8a5ab6dcdec3f36df85f4f4164387fab3813ef8886cdfda788e347e830e
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 4
+    catalogue_plate: 121
+    part_id: oobb_part_timing_pulley_5_diameter_48_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 5 Diameter 48 Number Of Teeth Mechanical Coupling
+      Recessed 15 Depth 5 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_5_diameter_48_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 0c8b68706f1aaac20f8697ce20abafb3a4ea3d895900c9a53116fdd0a47524c4
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 5
+    catalogue_plate: 122
+    part_id: oobb_part_timing_pulley_5_diameter_48_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 5 Diameter 48 Number Of Teeth Split Grub 15 Depth
+      5 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_5_diameter_48_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - b3c22576503282216e5e36ccdac284ffddd02da01f0b851439aac92eb6312e63
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 6
+    catalogue_plate: 123
+    part_id: oobb_part_timing_pulley_5_diameter_48_number_of_teeth_split_grub_15_depth_6_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 5 Diameter 48 Number Of Teeth Split Grub 15 Depth
+      6 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_5_diameter_48_number_of_teeth_split_grub_15_depth_6_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - ee8041931a5f626c560331f7a190bcd5b4d6d26ad11e4fa20d127d1fbb829229
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 7
+    catalogue_plate: 124
+    part_id: oobb_part_timing_pulley_6_diameter_144_number_of_teeth_basic_6_depth_gt2
+    name: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Basic 6 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_basic_6_depth_gt2/3dpr.stl
+    source_sha256:
+    - 224139ee498a3371c4814ab5deee0207719d57d54a6265f3642a7be7f7688bd2
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 8
+    catalogue_plate: 125
+    part_id: oobb_part_timing_pulley_6_diameter_144_number_of_teeth_basic_9_depth_gt2
+    name: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Basic 9 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_basic_9_depth_gt2/3dpr.stl
+    source_sha256:
+    - befb39d41668374efcdd8cd325484a16bf97fff2f1f834baf9acaa36671e6c2b
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 9
+    catalogue_plate: 126
+    part_id: oobb_part_timing_pulley_6_diameter_144_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Extended Hub 6 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - a1c0da654f59391a7afa16cb3f191b0b92dc0182fd2bf343ce08af4486e80fad
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+- file: working_15.3mf
+  sha256: 0dd21893436d8364d633d67079b746b4bae78c1853798243d1ec764a0ac5636b
+  plates:
+  - plate: 1
+    catalogue_plate: 127
+    part_id: oobb_part_timing_pulley_6_diameter_144_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Extended Hub 6 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_extended_hub_6_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 7bf4eccef63d4f88698869c743fe3e7e905e5f6ef7b8a28c7ed62691767b3fe6
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 2
+    catalogue_plate: 128
+    part_id: oobb_part_timing_pulley_6_diameter_144_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Extended Hub 9 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 5dd5e9c7c6674abbb6d6ef1b100141a636bae2978e301892f945204448008812
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 3
+    catalogue_plate: 129
+    part_id: oobb_part_timing_pulley_6_diameter_144_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Extended Hub 9 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_extended_hub_9_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - dc52cca9b319a2044158f896c7e7f56b252b376504cb1529a71fbb178f9bef74
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 4
+    catalogue_plate: 130
+    part_id: oobb_part_timing_pulley_6_diameter_144_number_of_teeth_idler_bearing_606_6_depth_gt2
+    name: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Idler Bearing 606
+      6 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_idler_bearing_606_6_depth_gt2/3dpr.stl
+    source_sha256:
+    - 7e506885c9557b62b3dfa1cabed9457a41dfeb56a8427a403241019a1967e68d
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 5
+    catalogue_plate: 131
+    part_id: oobb_part_timing_pulley_6_diameter_144_number_of_teeth_idler_bearing_606_9_depth_gt2
+    name: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Idler Bearing 606
+      9 Depth Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_idler_bearing_606_9_depth_gt2/3dpr.stl
+    source_sha256:
+    - 5ebefda7b36a08a9dde11e3ee062c508838adfa8ffcba4620c7c984690f34f18
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 6
+    catalogue_plate: 132
+    part_id: oobb_part_timing_pulley_6_diameter_144_number_of_teeth_mechanical_coupling_recessed_6_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Mechanical Coupling
+      Recessed 6 Depth 5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_mechanical_coupling_recessed_6_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 97c44d69a9f47ce741471c86c60d14c19158f9af716fb8cdc81be740f9a58bd3
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 7
+    catalogue_plate: 133
+    part_id: oobb_part_timing_pulley_6_diameter_144_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Mechanical Coupling
+      Recessed 9 Depth 5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 717b68426bb525abb087bbb37768d8fcb3e06f2b5fc946449ad55d39081bb937
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 8
+    catalogue_plate: 134
+    part_id: oobb_part_timing_pulley_6_diameter_144_number_of_teeth_split_grub_6_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Split Grub 6 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_split_grub_6_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - a7aa1932fa70b0ea0ab654b9c5ef8a8d63ecdf487bfb7f54d7dc0fbf686b861b
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 9
+    catalogue_plate: 135
+    part_id: oobb_part_timing_pulley_6_diameter_144_number_of_teeth_split_grub_6_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Split Grub 6 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_split_grub_6_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - e682638f72892239fb062765907091d8364be2c157eeb9c1a17429ff63981ab7
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+- file: working_16.3mf
+  sha256: e88e19073c403038e610eb4da2f9b1bae4df4d4ff49a5a94017307f4ce5f9fb9
+  plates:
+  - plate: 1
+    catalogue_plate: 136
+    part_id: oobb_part_timing_pulley_6_diameter_144_number_of_teeth_split_grub_9_depth_5_mm_bore_gt2
+    name: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Split Grub 9 Depth
+      5 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_split_grub_9_depth_5_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 4768d81d3f17ef61a41d46cf14c3ac5f308869270a15f6c491aba69673c9cdea
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 2
+    catalogue_plate: 137
+    part_id: oobb_part_timing_pulley_6_diameter_144_number_of_teeth_split_grub_9_depth_6_mm_bore_gt2
+    name: Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Split Grub 9 Depth
+      6 Mm Bore Gt2
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_split_grub_9_depth_6_mm_bore_gt2/3dpr.stl
+    source_sha256:
+    - 300699c429679d2992fd845fcf86429eb0747e912a530b076fa8617f634a7771
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 3
+    catalogue_plate: 138
+    part_id: oobb_part_timing_pulley_6_diameter_56_number_of_teeth_basic_15_depth_htd5m
+    name: Oobb Part Timing Pulley 6 Diameter 56 Number Of Teeth Basic 15 Depth Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_56_number_of_teeth_basic_15_depth_htd5m/3dpr.stl
+    source_sha256:
+    - fb26f7b64ec4059faf620b7c303ecf7aeb66b8fe15ea93bf7a0c20bbf77b062c
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 4
+    catalogue_plate: 139
+    part_id: oobb_part_timing_pulley_6_diameter_56_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 6 Diameter 56 Number Of Teeth Extended Hub 15 Depth
+      5 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_56_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - a2de5aa670491cfa2e3d7a671b671c66ee21f86cab9f4df927cfba124ddf8433
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 5
+    catalogue_plate: 140
+    part_id: oobb_part_timing_pulley_6_diameter_56_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 6 Diameter 56 Number Of Teeth Extended Hub 15 Depth
+      6 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_56_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 5c99b4b21c5d6045ab54936c09f67fd870857088d677d803bcc73fc0bfe60a45
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 6
+    catalogue_plate: 141
+    part_id: oobb_part_timing_pulley_6_diameter_56_number_of_teeth_idler_bearing_606_15_depth_htd5m
+    name: Oobb Part Timing Pulley 6 Diameter 56 Number Of Teeth Idler Bearing 606
+      15 Depth Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_56_number_of_teeth_idler_bearing_606_15_depth_htd5m/3dpr.stl
+    source_sha256:
+    - 832e5ff3d7d73523ec6ddc11da6324696542ee6c03700593a0779339eb94d512
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 7
+    catalogue_plate: 142
+    part_id: oobb_part_timing_pulley_6_diameter_56_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 6 Diameter 56 Number Of Teeth Mechanical Coupling
+      Recessed 15 Depth 5 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_56_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - 6169558e25e563cbd5a064434d71529dcd0089a2ed0972a25602065d28458565
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 8
+    catalogue_plate: 143
+    part_id: oobb_part_timing_pulley_6_diameter_56_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 6 Diameter 56 Number Of Teeth Split Grub 15 Depth
+      5 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_56_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - d1758df49f921e1bf618e93fdb79ecb90d56a6c7299685ba24359fa98689df10
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+  - plate: 9
+    catalogue_plate: 144
+    part_id: oobb_part_timing_pulley_6_diameter_56_number_of_teeth_split_grub_15_depth_6_mm_bore_htd5m
+    name: Oobb Part Timing Pulley 6 Diameter 56 Number Of Teeth Split Grub 15 Depth
+      6 Mm Bore Htd5M
+    source_stls:
+    - parts/oobb_part_timing_pulley_6_diameter_56_number_of_teeth_split_grub_15_depth_6_mm_bore_htd5m/3dpr.stl
+    source_sha256:
+    - eb75e69dd52de4fdb1bfcf086ffe65cd65191d27a5d535a7b610185d077d37e7
+    objects:
+    - name: Lower pulley half
+      filament: 2
+    - name: Upper pulley half
+      filament: 2
+    printed_pieces: 2
+    notes: Print in the supplied orientation. Load teal PLA in slot 2.
+makerworld:
+  design_type: Original
+  model_name: OOBB timing pulleys and belt couplers
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  material: PLA
+  print_profiles:
+  - file: working.3mf
+    name: OOBB timing pulleys and belt couplers · 1–9
+    description: Catalogue plates 1–9. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_2.3mf
+    name: OOBB timing pulleys and belt couplers · 10–18
+    description: Catalogue plates 10–18. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_3.3mf
+    name: OOBB timing pulleys and belt couplers · 19–27
+    description: Catalogue plates 19–27. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_4.3mf
+    name: OOBB timing pulleys and belt couplers · 28–36
+    description: Catalogue plates 28–36. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_5.3mf
+    name: OOBB timing pulleys and belt couplers · 37–45
+    description: Catalogue plates 37–45. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_6.3mf
+    name: OOBB timing pulleys and belt couplers · 46–54
+    description: Catalogue plates 46–54. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_7.3mf
+    name: OOBB timing pulleys and belt couplers · 55–63
+    description: Catalogue plates 55–63. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_8.3mf
+    name: OOBB timing pulleys and belt couplers · 64–72
+    description: Catalogue plates 64–72. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_9.3mf
+    name: OOBB timing pulleys and belt couplers · 73–81
+    description: Catalogue plates 73–81. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_10.3mf
+    name: OOBB timing pulleys and belt couplers · 82–90
+    description: Catalogue plates 82–90. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_11.3mf
+    name: OOBB timing pulleys and belt couplers · 91–99
+    description: Catalogue plates 91–99. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_12.3mf
+    name: OOBB timing pulleys and belt couplers · 100–108
+    description: Catalogue plates 100–108. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_13.3mf
+    name: OOBB timing pulleys and belt couplers · 109–117
+    description: Catalogue plates 109–117. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_14.3mf
+    name: OOBB timing pulleys and belt couplers · 118–126
+    description: Catalogue plates 118–126. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_15.3mf
+    name: OOBB timing pulleys and belt couplers · 127–135
+    description: Catalogue plates 127–135. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_16.3mf
+    name: OOBB timing pulleys and belt couplers · 136–144
+    description: Catalogue plates 136–144. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+template: source_file/print_profiles/default.3mf
+template_sha256: 72c949c429b08144b1adf97e33abe6dcd3a7ff06b5370ffde3bfd7a5085a636c
+slice_validation:
+- file: working.3mf
+  sha256: fdf406703737a940cf699099369e291b8506f17af9984d17342ebfd73bb147fc
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 4
+    filament_changes: 60
+    filament_slots:
+    - 1
+    - 2
+    gcode_bytes: 2400710
+    warnings: ''
+  - plate: 2
+    objects: 3
+    filament_changes: 60
+    filament_slots:
+    - 1
+    - 2
+    gcode_bytes: 1802389
+    warnings: ''
+  - plate: 3
+    objects: 2
+    filament_changes: 60
+    filament_slots:
+    - 1
+    - 2
+    gcode_bytes: 1477917
+    warnings: ''
+  - plate: 4
+    objects: 4
+    filament_changes: 60
+    filament_slots:
+    - 1
+    - 2
+    gcode_bytes: 2398582
+    warnings: ''
+  - plate: 5
+    objects: 3
+    filament_changes: 60
+    filament_slots:
+    - 1
+    - 2
+    gcode_bytes: 1803948
+    warnings: ''
+  - plate: 6
+    objects: 2
+    filament_changes: 60
+    filament_slots:
+    - 1
+    - 2
+    gcode_bytes: 1479058
+    warnings: ''
+  - plate: 7
+    objects: 4
+    filament_changes: 78
+    filament_slots:
+    - 1
+    - 2
+    gcode_bytes: 3646144
+    warnings: ''
+  - plate: 8
+    objects: 3
+    filament_changes: 78
+    filament_slots:
+    - 1
+    - 2
+    gcode_bytes: 2961473
+    warnings: ''
+  - plate: 9
+    objects: 2
+    filament_changes: 78
+    filament_slots:
+    - 1
+    - 2
+    gcode_bytes: 2530324
+    warnings: ''
+- file: working_2.3mf
+  sha256: d4ee7c2d0c99bf3eb8f455b94b7c03e7aa048299f06ed0a3276b0fb41bb012c8
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1573852
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2163686
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2977475
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 430631
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 535770
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1350006
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 981698
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1861550
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1482050
+    warnings: ''
+- file: working_3.3mf
+  sha256: d3c947b52f61737514e5bf92293f9b19475f3280fb334e01d73d7acf1ae1da95
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 645178
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 817636
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1073233
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1061114
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1431880
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1441886
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 580721
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 723971
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1479993
+    warnings: ''
+- file: working_4.3mf
+  sha256: 95bebf87be7ef183d299be94f071ed35cea9f517ff1aad8369935f5231a38329
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1417423
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1449124
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1411474
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 660443
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 840231
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1470396
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1436101
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1744143
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1704251
+    warnings: ''
+- file: working_5.3mf
+  sha256: 7f23f4a9c49fda6f26ca17930e0cedbfb6473da42eb2611383e3275ea7e380d8
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1066978
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1391675
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1688757
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1700594
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1778940
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1822057
+    warnings: ''
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 3025034
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2423381
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2407859
+    warnings: ''
+- file: working_6.3mf
+  sha256: 996f72891c4887907abad1b650a1f1511fe052db1d2987a84110de66c4742c55
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2885866
+    warnings: ''
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 3922320
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 3229350
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 3235434
+    warnings: ''
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 3393234
+    warnings: ''
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1571064
+    warnings: ''
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2041117
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1659103
+    warnings: ''
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1675998
+    warnings: ''
+- file: working_7.3mf
+  sha256: a015d1b320f50ac51805fb1ee75a14d4e777f40d8b1a9a44933d9a4579f4cd1a
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1796971
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1799722
+    warnings: ''
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1506910
+    warnings: ''
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1947923
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1484089
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1483483
+    warnings: ''
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1739135
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1732330
+    warnings: ''
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2030362
+    warnings: ''
+- file: working_8.3mf
+  sha256: 09998ca2d021b2be1bc13b76daad8fc43741a8054c418c336b64819a447012a1
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2751981
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1679030
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1671176
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1955148
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1969386
+    warnings: ''
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2040871
+    warnings: ''
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2696912
+    warnings: ''
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1706982
+    warnings: ''
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 1710189
+    warnings: ''
+- file: working_9.3mf
+  sha256: f365a926ee738316690247c4dc3a67ae46172cf225b939f8db60ce099c0f9bf3
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2285335
+    warnings: ''
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2303644
+    warnings: ''
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 6238978
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5029879
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5003339
+    warnings: ''
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 6215285
+    warnings: ''
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5757998
+    warnings: ''
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5747936
+    warnings: ''
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5751822
+    warnings: ''
+- file: working_10.3mf
+  sha256: 8500715ce72e619d320348a81630859447cbe41cca0b723a0ff412ef114bd49f
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2470410
+    warnings: ''
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 3262073
+    warnings: ''
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2223755
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2220306
+    warnings: ''
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2672806
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2668794
+    warnings: ''
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2544546
+    warnings: ''
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 3312533
+    warnings: ''
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2119942
+    warnings: ''
+- file: working_11.3mf
+  sha256: 04fe7b4d277fbd6074746865cdd49116d3f322401630677bada2313131d3afe6
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2826525
+    warnings: ''
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2238921
+    warnings: ''
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2280624
+    warnings: ''
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2925198
+    warnings: ''
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2988001
+    warnings: ''
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 8549777
+    warnings: ''
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 7115796
+    warnings: ''
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 7110246
+    warnings: ''
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 8560882
+    warnings: ''
+- file: working_12.3mf
+  sha256: 23b6193e66de88b64d5438631e366ff9094e4215eda7a9d5589755e82a09fd1f
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 7933993
+    warnings: ''
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 7904892
+    warnings: ''
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 7997551
+    warnings: ''
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 4369152
+    warnings: ''
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5925425
+    warnings: ''
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 4179792
+    warnings: ''
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 4173286
+    warnings: ''
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5495930
+    warnings: ''
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5498563
+    warnings: ''
+- file: working_13.3mf
+  sha256: 32df8bde40029ed9c2294b30204c6a83aa172cf820e61ede758d5642cfbd4ce2
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 4465224
+    warnings: ''
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5955593
+    warnings: ''
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 3989970
+    warnings: ''
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5409246
+    warnings: ''
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 4105549
+    warnings: ''
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 4158504
+    warnings: ''
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5554542
+    warnings: ''
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 5618526
+    warnings: ''
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 12409433
+    warnings: ''
+- file: working_14.3mf
+  sha256: d358ca672e9d6b9313886c16e1b64256c54003f34bcc36069cdf4d30cd1f9824
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 11498811
+    warnings: ''
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 11538797
+    warnings: ''
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 12353338
+    warnings: ''
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 11807741
+    warnings: ''
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 11665776
+    warnings: ''
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 11780173
+    warnings: ''
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 7729963
+    warnings: ''
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 10476433
+    warnings: ''
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 7547796
+    warnings: ''
+- file: working_15.3mf
+  sha256: 0dd21893436d8364d633d67079b746b4bae78c1853798243d1ec764a0ac5636b
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 7565926
+    warnings: ''
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 10080412
+    warnings: ''
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 10098967
+    warnings: ''
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 7812418
+    warnings: ''
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 10496886
+    warnings: ''
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 7347772
+    warnings: ''
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 9897873
+    warnings: ''
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 7436922
+    warnings: ''
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 7494721
+    warnings: ''
+- file: working_16.3mf
+  sha256: e88e19073c403038e610eb4da2f9b1bae4df4d4ff49a5a94017307f4ce5f9fb9
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 10002479
+    warnings: ''
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 10105322
+    warnings: ''
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 17406587
+    warnings: ''
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 16528648
+    warnings: ''
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 16514302
+    warnings: ''
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 17356919
+    warnings: ''
+  - plate: 7
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 16712103
+    warnings: ''
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 16602043
+    warnings: ''
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 16685351
+    warnings: ''

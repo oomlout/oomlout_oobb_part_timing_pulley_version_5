@@ -23,7 +23,7 @@ OPTIONS = [o for o in ALL_OPTIONS if o["style"] != "draw_tensioner"]
 def test_profiles_widths_and_future_profile():
     assert {(o["belt_profile"], o["depth"]) for o in OPTIONS} == {("gt2", 6), ("gt2", 9), ("htd5m", 15)}
     all_options = get_options()
-    assert len(all_options) == len({o["id"] for o in all_options}) == 44
+    assert len(all_options) == len({o["id"] for o in all_options}) == 144
     assert buckle.dimensions(belt_profile="htd5", depth=25)["channel_width"] == 25.6
     custom = buckle.dimensions(belt_profile="future3m", depth=12,
                               belt_dimensions={"pitch": 3, "belt_thickness": 2.4, "tooth_height": 1.1, "bend_radius": 3})

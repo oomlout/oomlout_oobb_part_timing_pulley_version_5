@@ -24,6 +24,47 @@ HTD5M_OPTIONS = [item for item in OPTIONS if item.get("belt_profile") == "htd5m"
 OPENSCAD = shutil.which("openscad.com") or shutil.which("openscad")
 
 
+def test_production_size_coverage_and_hardware_keepouts():
+    review = working_populate.get_options()
+    assert len(review) == len({o["id"] for o in review})
+    sizes = {(o["belt_profile"], o["diameter"]) for o in review if o["style"] == "basic"}
+    assert {("gt2", 4), ("gt2", 6)} | {("htd5m", d) for d in range(1, 7)} <= sizes
+    locks = [o for o in review if "shaft_bore" in o]
+    assert {(o["style"], o["shaft_bore"]) for o in locks} == {
+        (s, b) for s in ("split_grub", "extended_hub") for b in (5, 6)}
+    basic_sizes = [(o["belt_profile"], o["number_of_teeth"], o["depth"]) for o in OPTIONS if o["style"] == "basic"]
+    actual = {(o["belt_profile"], o["number_of_teeth"], o["depth"], o["style"], o["shaft_bore"]) for o in locks}
+    assert {(p, t, d, b) for p, t, d, s, b in actual if s == "extended_hub"} == {
+        (p, t, d, b) for p, t, d in basic_sizes for b in (5, 6)}
+    for profile, teeth, depth in basic_sizes:
+        for style in ("split_grub", "extended_hub"):
+            for bore in (5, 6):
+                try:
+                    timing_pulley.dimensions(belt_profile=profile, number_of_teeth=teeth, depth=depth,
+                                             style=style, shaft_bore=bore)
+                except ValueError:
+                    fits = False
+                else:
+                    fits = True
+                assert ((profile, teeth, depth, style, bore) in actual) == fits
+    for o in locks:
+        v = o["assembled_dimensions"]
+        assert v["shaft_diameter"] == o["shaft_bore"] + 0.25
+        assert v["nut_x"] - v["nut_depth"] / 2 > v["shaft_diameter"] / 2 + v["minimum_web"]
+        if o["style"] == "split_grub":
+            assert v["split"] and v["allen_key_access_z"] == v["split_z"]
+            for h in v["oobb_hole_positions"]:
+                x, y = h["position"]
+                assert x < 0 or abs(y) >= h["radius"] + v["allen_key_access_diameter"] / 2 + v["oobb_hole_minimum_web"]
+        else:
+            assert v["assembled_depth"] == v["belt_depth"] + 2 * v["flange_depth"] + v["hub_height"]
+        assert v["root_radius"] - v["shaft_diameter"] / 2 >= v["minimum_web"]
+    with pytest.raises(ValueError, match="insufficient material"):
+        timing_pulley.dimensions(style="extended_hub", shaft_bore=6, number_of_teeth=16, minimum_web=1)
+    with pytest.raises(ValueError):
+        timing_pulley.dimensions(style="split_grub", shaft_bore=5, belt_profile="htd5m", number_of_teeth=10)
+
+
 def option(style="basic", teeth=60, depth=6, bore=5):
     for candidate in OPTIONS:
         if candidate["style"] == style and candidate["number_of_teeth"] == teeth and candidate["depth"] == depth:
@@ -68,13 +109,41 @@ def render(tmp_path):
     return build
 
 
+@pytest.mark.mesh
+@pytest.mark.parametrize("profile,teeth,depth,bore,hub_down", [
+    ("gt2", 16, 6, 6, True), ("gt2", 60, 9, 5, False), ("htd5m", 10, 15, 5, True),
+])
+def test_one_piece_hub_print_orientation_and_root_wall(render, profile, teeth, depth, bore, hub_down):
+    from validate_catalogue import check_lock
+
+    opts = dict(style="extended_hub", belt_profile=profile, number_of_teeth=teeth, depth=depth, shaft_bore=bore)
+    values = timing_pulley.dimensions(**opts)
+    mesh = render(opts)
+    assert not values["split"] and not values["joining_positions"]
+    assert values.get("print_hub_down", False) == hub_down
+    assert len(mesh.split()) == 1
+    assert mesh.bounds[:, 2] == pytest.approx([0, values["assembled_depth"]], abs=1e-5)
+    bed = mesh.vertices[np.isclose(mesh.vertices[:, 2], 0)]
+    assert np.linalg.norm(bed[:, :2], axis=1).max() == pytest.approx(
+        max(values["flange_radius"], values["hub_radius"]), abs=1e-4)
+    if hub_down:
+        mesh.apply_transform(trimesh.transformations.rotation_matrix(math.pi, [1, 0, 0]))
+        mesh.apply_translation([0, 0, values["top"] + values["hub_height"]])
+    else:
+        mesh.apply_translation([0, 0, values["bottom"]])
+    check_lock([mesh], values)
+    angles = np.arange(360) * math.pi / 180
+    r = values["shaft_diameter"] / 2 + values["minimum_web"] - 0.01
+    assert mesh.contains(np.column_stack((r*np.cos(angles), r*np.sin(angles), np.zeros(360)))).all()
+
+
 def test_catalogue_size_coverage_and_verbose_taxonomy():
-    assert len(OPTIONS) == 35
-    assert len(GT2_OPTIONS) == 30
-    assert len(HTD5M_OPTIONS) == 5
-    assert len({item["id"] for item in OPTIONS}) == 35
+    assert len(OPTIONS) == 135
+    assert len(GT2_OPTIONS) == 96
+    assert len(HTD5M_OPTIONS) == 39
+    assert len({item["id"] for item in OPTIONS}) == 135
     basic = [item for item in GT2_OPTIONS if item["style"] == "basic"]
-    assert {item["number_of_teeth"] for item in basic} == {16, 20, 24, 30, 36, 40, 48, 60, 72, 144}
+    assert {item["number_of_teeth"] for item in basic} == {16, 20, 24, 30, 36, 40, 48, 60, 72, 96, 144}
     assert {item["depth"] for item in basic} == {6, 9}
     for item in OPTIONS:
         assert [item["taxonomy_1"], item["taxonomy_2"], item["taxonomy_3"]] == ["oobb", "part", "timing_pulley"]
@@ -99,10 +168,10 @@ def test_catalogue_size_coverage_and_verbose_taxonomy():
 
 def test_only_recessed_5_mm_bore_metal_couplers_are_populated():
     couplers = [item for item in GT2_OPTIONS if "coupler" in item]
-    assert len(couplers) == 4
+    assert len(couplers) == 6
     assert {item["coupler_bore"] for item in couplers} == {5}
     assert {item["style"] for item in couplers} == {"mechanical_coupling_recessed"}
-    assert {(item["number_of_teeth"], item["depth"]) for item in couplers} == {(72, 6), (72, 9), (144, 6), (144, 9)}
+    assert {(item["number_of_teeth"], item["depth"]) for item in couplers} == {(t, d) for t in (72, 96, 144) for d in (6, 9)}
     for item in couplers:
         values = item["assembled_dimensions"]
         assert values["centre_hole_diameter"] == pytest.approx(10.4)
@@ -136,7 +205,7 @@ def test_every_catalogue_depth_is_belt_width_with_consistent_outer_thickness():
         values = item["assembled_dimensions"]
         assert values["belt_depth"] == item["depth"] + 0.5
         assert values["belt_top"] - values["belt_bottom"] == item["depth"] + 0.5
-        assert values["assembled_depth"] == item["depth"] + 2.5
+        assert values["assembled_depth"] == item["depth"] + 2.5 + values.get("hub_height", 0)
         assert values["flange_depth"] == 1
 
 
@@ -341,8 +410,8 @@ def test_grid_can_be_disabled_and_invalid_pattern_settings_are_rejected():
 def test_pipeline_round_trip(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
     paths = working.main(filter="60_number_of_teeth_basic_6_depth", modes=["3dpr", "true"])
-    assert len(list(Path("parts_source").glob("*/working.yaml"))) == 44
-    assert len(list(Path("parts").glob("*/working.yaml"))) == 44
+    assert len(list(Path("parts_source").glob("*/working.yaml"))) == 144
+    assert len(list(Path("parts").glob("*/working.yaml"))) == 144
     assert len(paths) == 2
     for filename in paths:
         path = Path(filename)
@@ -695,10 +764,14 @@ def test_catalogue_validator_rejects_a_mesh_with_missing_grid_holes(render):
 
 
 def test_htd5m_profiles_and_future_sizes():
-    assert {(item["style"], item["number_of_teeth"]) for item in HTD5M_OPTIONS} == {
-        ("basic", 20), ("basic", 24), ("basic", 36),
-        ("idler_bearing_606", 36), ("mechanical_coupling_recessed", 36),
-    }
+    for style, teeth in {
+        "basic": {10, 20, 24, 28, 36, 48, 56},
+        "idler_bearing_606": {28, 36, 48, 56},
+        "mechanical_coupling_recessed": {20, 24, 28, 36, 48, 56},
+        "split_grub": {28, 36, 48, 56},
+        "extended_hub": {10, 20, 24, 28, 36, 48, 56},
+    }.items():
+        assert {o["number_of_teeth"] for o in HTD5M_OPTIONS if o["style"] == style} == teeth
     for item in HTD5M_OPTIONS:
         assert item["depth"] == 15
         assert item["id"].endswith("_htd5m")
@@ -707,7 +780,7 @@ def test_htd5m_profiles_and_future_sizes():
         assert values["pitch_diameter"] == pytest.approx(item["number_of_teeth"] * 5 / math.pi)
         assert values["outside_radius"] == pytest.approx(values["pitch_diameter"] / 2 - 0.5715)
         assert values["belt_depth"] == 15.5
-        assert values["assembled_depth"] == 17.5
+        assert values["assembled_depth"] == 17.5 + values.get("hub_height", 0)
     # Neither width nor tooth count depends on the initial populated examples.
     values = timing_pulley.dimensions(belt_profile="htd5m", number_of_teeth=48, depth=25)
     assert values["belt_depth"] == 25.5
@@ -721,7 +794,7 @@ def test_htd5m_profiles_and_future_sizes():
 def test_htd5m_portable_pipeline(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
     paths = working.main(filter="htd5m", modes=["3dpr", "true"])
-    assert len(paths) == 17  # Five pulley pairs, metal reference, three buckle pairs.
+    assert len(paths) == 90  # 39 pulley pairs, six metal references and three buckle pairs.
     for filename in paths:
         path = Path(filename)
         contents = path.read_text()
@@ -741,13 +814,14 @@ def test_htd5m_prints_and_assembled_belt_channel(render, item):
     parameters = copy.deepcopy(item["oobb_details"])
     values = timing_pulley.dimensions(**parameters)
     mesh = render(parameters)
-    assert len(mesh.split()) == 2
-    assert mesh.bounds[:, 2] == pytest.approx([0, 8.75], abs=1e-5)
+    assert len(mesh.split()) == (2 if values["split"] else 1)
+    height = values["upper_half_depth"] if values["split"] else values["assembled_depth"]
+    assert mesh.bounds[:, 2] == pytest.approx([0, height], abs=1e-5)
     check_oobb_through_holes(mesh, values)
     parameters["layout"] = "assembled"
     assembled = render(parameters, "true")
     assert len(assembled.split()) == 1
-    assert assembled.bounds[:, 2] == pytest.approx([-8.75, 8.75], abs=1e-5)
+    assert assembled.bounds[:, 2] == pytest.approx([-8.75, 8.75 + values.get("hub_height", 0)], abs=1e-5)
     radius = values["outside_radius"] + 0.5
     x = y = -radius / math.sqrt(2)
     for z in [-7.6, 0, 7.6]:

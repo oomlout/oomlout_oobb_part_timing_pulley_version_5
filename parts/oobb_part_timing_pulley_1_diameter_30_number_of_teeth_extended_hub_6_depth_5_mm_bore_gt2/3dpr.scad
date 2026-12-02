@@ -1,0 +1,75 @@
+$fn = 50;
+
+use <pulley_gt2.scad>;
+
+difference() {
+	union() {
+		translate(v = [0, 0, 0]) {
+			rotate(a = [0, 0, 0]) {
+				difference() {
+					union() {
+						translate(v = [0, 0, 16.25]) {
+							rotate(a = [180, 0, 0]) {
+								difference() {
+									union() {
+										translate(v = [0, 0, -3.25]) {
+											pulley_gt2(depth = 6.5, number_of_teeth = 30, tooth_depth_clearance = 0.0, tooth_width_clearance = 0.2);
+										}
+										translate(v = [0, 0, -4.25]) {
+											cylinder(h = 1.0, r = 10.295296585513722);
+										}
+										translate(v = [0, 0, 3.25]) {
+											cylinder(h = 1.0, r = 10.295296585513722);
+										}
+										translate(v = [0, 0, 4.25]) {
+											cylinder(h = 12, r = 13.5);
+										}
+									}
+									union() {
+										translate(v = [5.75, 0, 10.25]) {
+											rotate(a = [0, -90, 0]) {
+												difference() {
+													union() {
+														translate(v = [0, 0, -1.5]) {
+															linear_extrude(height = 3) {
+																polygon(points = [[3.4619999999999997, 0.0], [1.7310000000000003, 2.9981799479017264], [-1.7309999999999992, 2.9981799479017264], [-3.4619999999999997, 4.2397272186481365e-16], [-1.7310000000000014, -2.998179947901726], [1.7309999999999977, -2.9981799479017277]]);
+															}
+														}
+													}
+													union();
+												}
+											}
+										}
+										translate(v = [4.21, -3.0381799479017264, 10.25]) {
+											cube(size = [3.08, 6.076359895803453, 12]);
+										}
+										translate(v = [0, 0, 10.25]) {
+											rotate(a = [0, 90, 0]) {
+												cylinder(h = 11.85, r = 1.8);
+											}
+										}
+										translate(v = [10.05, 0, 10.25]) {
+											rotate(a = [0, 90, 0]) {
+												cylinder(h = 1.8, r1 = 1.8, r2 = 3.6);
+											}
+										}
+										translate(v = [11.85, 0, 10.25]) {
+											rotate(a = [0, 90, 0]) {
+												cylinder(h = 2.6500000000000004, r = 3.6);
+											}
+										}
+										translate(v = [0, 0, -5.25]) {
+											cylinder(h = 22.5, r = 2.625);
+										}
+									}
+								}
+							}
+						}
+					}
+					union();
+				}
+			}
+		}
+	}
+	union();
+}

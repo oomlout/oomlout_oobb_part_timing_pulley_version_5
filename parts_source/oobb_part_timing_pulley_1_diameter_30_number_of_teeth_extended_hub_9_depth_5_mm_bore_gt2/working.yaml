@@ -1,0 +1,118 @@
+assembled_dimensions:
+  additional_tooth_depth: 0.0
+  additional_tooth_width: 0.2
+  allen_key_access_diameter: 0
+  allen_key_access_z: 0
+  assembled_depth: 23.5
+  bearing_axial_clearance: 0.2
+  bearing_radial_clearance: 0.15
+  belt_bottom: -4.75
+  belt_center: 0
+  belt_depth: 9.5
+  belt_profile: gt2
+  belt_top: 4.75
+  bottom: -5.75
+  centre_hole_diameter: 5.25
+  centre_keepout: 13.5
+  coupler: {}
+  coupler_axial_clearance: 0.2
+  coupler_mount_rotation: 0
+  coupler_radial_clearance: 0.2
+  depth: 9.0
+  flange_depth: 1.0
+  flange_radius: 10.295296585513722
+  head_seat_x: 11.85
+  hub_height: 12
+  hub_radius: 13.5
+  joining_head_radius: 3.6
+  joining_positions: []
+  joining_rotation: 45.0
+  layout: print
+  lower_half_depth: 5.75
+  minimum_web: 1.0
+  mounting_head_radius: 3.6
+  mounting_positions: []
+  mounting_radius_name: m3
+  number_of_teeth: 30
+  nut_depth: 3
+  nut_x: 5.75
+  oobb_hole_minimum_web: 0.3
+  oobb_hole_positions: []
+  oobb_holes: true
+  oobb_holes_excluded:
+  - position:
+    - -7.5
+    - 0.0
+    radius: 1.8
+    radius_name: m3
+    reason: tooth_root
+  - position:
+    - 0.0
+    - -7.5
+    radius: 1.8
+    radius_name: m3
+    reason: tooth_root
+  - position:
+    - 0.0
+    - 7.5
+    radius: 1.8
+    radius_name: m3
+    reason: tooth_root
+  - position:
+    - 7.5
+    - 0.0
+    radius: 1.8
+    radius_name: m3
+    reason: tooth_root
+  outside_radius: 9.295296585513722
+  pitch: 2
+  pitch_diameter: 19.098593171027442
+  print_hub_down: true
+  print_spacing: 30.590593171027443
+  root_radius: 8.395296585513721
+  screw_z: 11.75
+  shaft_bore: 5.0
+  shaft_diameter: 5.25
+  shared_joining_fasteners: false
+  split: false
+  split_z: 0
+  style: extended_hub
+  top: 5.75
+  upper_half_depth: 17.75
+belt_profile: gt2
+depth: 9
+description: GT2 30 teeth, 9 mm belt, extended hub, 5 mm shaft
+diameter: 1
+id: oobb_part_timing_pulley_1_diameter_30_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2
+joining_rotation: 45
+layout: print
+number_of_teeth: 30
+oobb_details:
+  belt_profile: gt2
+  depth: 9
+  diameter: 1
+  joining_rotation: 45
+  layout: print
+  number_of_teeth: 30
+  oobb_holes: true
+  oobb_name: timing_pulley
+  shaft_bore: 5
+  style: extended_hub
+oobb_holes: true
+shaft_bore: 5
+style: extended_hub
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: timing_pulley
+taxonomy_4: 1_diameter
+taxonomy_5: 30_number_of_teeth
+taxonomy_6: extended_hub
+taxonomy_7: 9_depth
+taxonomy_8: 5_mm_bore
+taxonomy_9: gt2

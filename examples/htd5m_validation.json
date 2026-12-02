@@ -1,14 +1,108 @@
 {
-  "part_count": 5,
+  "part_count": 39,
   "checks": [
-    "OpenSCAD hardwarnings",
     "watertight",
     "positive volume",
-    "two connected print halves",
+    "expected connected parts",
     "print bed Z=0",
-    "OOBB through holes"
+    "OOBB grid holes open at both faces and through the interior",
+    "assembled pulley mesh and height",
+    "shaft-lock nut, screw, bore and driver clearance on print meshes"
   ],
   "parts": [
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_10_number_of_teeth_basic_15_depth_htd5m",
+      "watertight": true,
+      "connected_parts": 1,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 0,
+        "m6": 0
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 1507.312,
+      "bounds_mm": [
+        [
+          -8.38625,
+          -8.3697,
+          0.0
+        ],
+        [
+          8.38625,
+          8.3697,
+          17.5
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_10_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 1,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 12,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 20.75,
+      "oobb_holes_per_pulley": {
+        "m3": 0,
+        "m6": 0
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 7992.923,
+      "bounds_mm": [
+        [
+          -13.5,
+          -13.47336,
+          0.0
+        ],
+        [
+          13.5,
+          13.47336,
+          29.5
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_1_diameter_10_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 1,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 12,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 20.75,
+      "oobb_holes_per_pulley": {
+        "m3": 0,
+        "m6": 0
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 8244.325,
+      "bounds_mm": [
+        [
+          -14.0,
+          -13.97237,
+          0.0
+        ],
+        [
+          14.0,
+          13.97237,
+          29.5
+        ]
+      ]
+    },
     {
       "id": "oobb_part_timing_pulley_2_diameter_20_number_of_teeth_basic_15_depth_htd5m",
       "watertight": true,
@@ -16,6 +110,7 @@
       "nominal_belt_width_mm": 15,
       "belt_channel_width_mm": 15.5,
       "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
       "shared_coupler_joining_screws": false,
       "split_z_mm": 0,
       "lower_half_depth_mm": 8.75,
@@ -40,12 +135,106 @@
       ]
     },
     {
+      "id": "oobb_part_timing_pulley_2_diameter_20_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 1,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 12,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 20.75,
+      "oobb_holes_per_pulley": {
+        "m3": 0,
+        "m6": 0
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 17142.221,
+      "bounds_mm": [
+        [
+          -16.34399,
+          -16.31174,
+          0.0
+        ],
+        [
+          16.34399,
+          16.31174,
+          29.5
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_20_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 1,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 12,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 20.75,
+      "oobb_holes_per_pulley": {
+        "m3": 0,
+        "m6": 0
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 17393.623,
+      "bounds_mm": [
+        [
+          -16.34399,
+          -16.31174,
+          0.0
+        ],
+        [
+          16.34399,
+          16.31174,
+          29.5
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_20_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": true,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 0,
+        "m6": 0
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 7496.631,
+      "bounds_mm": [
+        [
+          -16.34399,
+          -16.31174,
+          0.0
+        ],
+        [
+          59.03198,
+          16.31174,
+          8.75
+        ]
+      ]
+    },
+    {
       "id": "oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m",
       "watertight": true,
       "connected_parts": 2,
       "nominal_belt_width_mm": 15,
       "belt_channel_width_mm": 15.5,
       "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
       "shared_coupler_joining_screws": false,
       "split_z_mm": 0,
       "lower_half_depth_mm": 8.75,
@@ -70,12 +259,323 @@
       ]
     },
     {
+      "id": "oobb_part_timing_pulley_2_diameter_24_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 1,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 12,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 20.75,
+      "oobb_holes_per_pulley": {
+        "m3": 0,
+        "m6": 0
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 22749.411,
+      "bounds_mm": [
+        [
+          -19.52709,
+          -19.48856,
+          0.0
+        ],
+        [
+          19.52709,
+          19.48856,
+          29.5
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_24_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 1,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 12,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 20.75,
+      "oobb_holes_per_pulley": {
+        "m3": 0,
+        "m6": 0
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 23000.813,
+      "bounds_mm": [
+        [
+          -19.52709,
+          -19.48856,
+          0.0
+        ],
+        [
+          19.52709,
+          19.48856,
+          29.5
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_2_diameter_24_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": true,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 0,
+        "m6": 0
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 13063.646,
+      "bounds_mm": [
+        [
+          -19.52709,
+          -19.48856,
+          0.0
+        ],
+        [
+          68.58128,
+          19.48856,
+          8.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_28_number_of_teeth_basic_15_depth_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 12,
+        "m6": 4
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 17494.646,
+      "bounds_mm": [
+        [
+          -22.71019,
+          -22.66538,
+          0.0
+        ],
+        [
+          78.13058,
+          22.66538,
+          8.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_28_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 1,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 12,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 20.75,
+      "oobb_holes_per_pulley": {
+        "m3": 8,
+        "m6": 0
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 28048.809,
+      "bounds_mm": [
+        [
+          -22.71019,
+          -22.66538,
+          0.0
+        ],
+        [
+          22.71019,
+          22.66538,
+          29.5
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_28_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 1,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 12,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 20.75,
+      "oobb_holes_per_pulley": {
+        "m3": 8,
+        "m6": 0
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 28300.211,
+      "bounds_mm": [
+        [
+          -22.71019,
+          -22.66538,
+          0.0
+        ],
+        [
+          22.71019,
+          22.66538,
+          29.5
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_28_number_of_teeth_idler_bearing_606_15_depth_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 8,
+        "m6": 4
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 16056.272,
+      "bounds_mm": [
+        [
+          -22.71019,
+          -22.66538,
+          0.0
+        ],
+        [
+          78.13058,
+          22.66538,
+          8.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_28_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": true,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 8,
+        "m6": 4
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 16083.545,
+      "bounds_mm": [
+        [
+          -22.71019,
+          -22.66538,
+          0.0
+        ],
+        [
+          78.13058,
+          22.66538,
+          8.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_28_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 8,
+        "m6": 3
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 18746.572,
+      "bounds_mm": [
+        [
+          -22.71019,
+          -22.66538,
+          0.0
+        ],
+        [
+          78.13058,
+          22.66538,
+          8.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_3_diameter_28_number_of_teeth_split_grub_15_depth_6_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 8,
+        "m6": 3
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 18594.294,
+      "bounds_mm": [
+        [
+          -22.71019,
+          -22.66538,
+          0.0
+        ],
+        [
+          78.13058,
+          22.66538,
+          8.75
+        ]
+      ]
+    },
+    {
       "id": "oobb_part_timing_pulley_4_diameter_36_number_of_teeth_basic_15_depth_htd5m",
       "watertight": true,
       "connected_parts": 2,
       "nominal_belt_width_mm": 15,
       "belt_channel_width_mm": 15.5,
       "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
       "shared_coupler_joining_screws": false,
       "split_z_mm": 0,
       "lower_half_depth_mm": 8.75,
@@ -100,12 +600,75 @@
       ]
     },
     {
+      "id": "oobb_part_timing_pulley_4_diameter_36_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 12,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 20.75,
+      "oobb_holes_per_pulley": {
+        "m3": 12,
+        "m6": 0
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 43079.159,
+      "bounds_mm": [
+        [
+          -29.07639,
+          -29.01901,
+          0.0
+        ],
+        [
+          97.22917,
+          29.01901,
+          20.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_4_diameter_36_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 12,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 20.75,
+      "oobb_holes_per_pulley": {
+        "m3": 12,
+        "m6": 0
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 43330.561,
+      "bounds_mm": [
+        [
+          -29.07639,
+          -29.01901,
+          0.0
+        ],
+        [
+          97.22917,
+          29.01901,
+          20.75
+        ]
+      ]
+    },
+    {
       "id": "oobb_part_timing_pulley_4_diameter_36_number_of_teeth_idler_bearing_606_15_depth_htd5m",
       "watertight": true,
       "connected_parts": 2,
       "nominal_belt_width_mm": 15,
       "belt_channel_width_mm": 15.5,
       "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
       "shared_coupler_joining_screws": false,
       "split_z_mm": 0,
       "lower_half_depth_mm": 8.75,
@@ -136,6 +699,7 @@
       "nominal_belt_width_mm": 15,
       "belt_channel_width_mm": 15.5,
       "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
       "shared_coupler_joining_screws": true,
       "split_z_mm": 0,
       "lower_half_depth_mm": 8.75,
@@ -155,6 +719,502 @@
         [
           97.22917,
           29.01901,
+          8.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 11,
+        "m6": 7
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 32614.242,
+      "bounds_mm": [
+        [
+          -29.07639,
+          -29.01901,
+          0.0
+        ],
+        [
+          97.22917,
+          29.01901,
+          8.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_6_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 11,
+        "m6": 7
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 32461.964,
+      "bounds_mm": [
+        [
+          -29.07639,
+          -29.01901,
+          0.0
+        ],
+        [
+          97.22917,
+          29.01901,
+          8.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_5_diameter_48_number_of_teeth_basic_15_depth_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 44,
+        "m6": 12
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 57484.252,
+      "bounds_mm": [
+        [
+          -38.62569,
+          -38.54947,
+          0.0
+        ],
+        [
+          125.87706,
+          38.54947,
+          8.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_5_diameter_48_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 12,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 20.75,
+      "oobb_holes_per_pulley": {
+        "m3": 40,
+        "m6": 4
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 69313.915,
+      "bounds_mm": [
+        [
+          -38.62569,
+          -38.54947,
+          0.0
+        ],
+        [
+          125.87706,
+          38.54947,
+          20.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_5_diameter_48_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 12,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 20.75,
+      "oobb_holes_per_pulley": {
+        "m3": 40,
+        "m6": 4
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 69565.317,
+      "bounds_mm": [
+        [
+          -38.62569,
+          -38.54947,
+          0.0
+        ],
+        [
+          125.87706,
+          38.54947,
+          20.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_5_diameter_48_number_of_teeth_idler_bearing_606_15_depth_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 40,
+        "m6": 12
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 56045.879,
+      "bounds_mm": [
+        [
+          -38.62569,
+          -38.54947,
+          0.0
+        ],
+        [
+          125.87706,
+          38.54947,
+          8.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_5_diameter_48_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": true,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 39,
+        "m6": 12
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 56128.152,
+      "bounds_mm": [
+        [
+          -38.62569,
+          -38.54947,
+          0.0
+        ],
+        [
+          125.87706,
+          38.54947,
+          8.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_5_diameter_48_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 39,
+        "m6": 10
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 59331.048,
+      "bounds_mm": [
+        [
+          -38.62569,
+          -38.54947,
+          0.0
+        ],
+        [
+          125.87706,
+          38.54947,
+          8.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_5_diameter_48_number_of_teeth_split_grub_15_depth_6_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 39,
+        "m6": 10
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 59178.77,
+      "bounds_mm": [
+        [
+          -38.62569,
+          -38.54947,
+          0.0
+        ],
+        [
+          125.87706,
+          38.54947,
+          8.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_56_number_of_teeth_basic_15_depth_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 64,
+        "m6": 20
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 77216.868,
+      "bounds_mm": [
+        [
+          -44.99188,
+          -44.9031,
+          0.0
+        ],
+        [
+          144.97565,
+          44.9031,
+          8.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_56_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 12,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 20.75,
+      "oobb_holes_per_pulley": {
+        "m3": 60,
+        "m6": 12
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 89046.53,
+      "bounds_mm": [
+        [
+          -44.99188,
+          -44.9031,
+          0.0
+        ],
+        [
+          144.97565,
+          44.9031,
+          20.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_56_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 12,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 20.75,
+      "oobb_holes_per_pulley": {
+        "m3": 60,
+        "m6": 12
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 89297.932,
+      "bounds_mm": [
+        [
+          -44.99188,
+          -44.9031,
+          0.0
+        ],
+        [
+          144.97565,
+          44.9031,
+          20.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_56_number_of_teeth_idler_bearing_606_15_depth_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 60,
+        "m6": 20
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 75778.494,
+      "bounds_mm": [
+        [
+          -44.99188,
+          -44.9031,
+          0.0
+        ],
+        [
+          144.97565,
+          44.9031,
+          8.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_56_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": true,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 58,
+        "m6": 20
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 75958.542,
+      "bounds_mm": [
+        [
+          -44.99188,
+          -44.9031,
+          0.0
+        ],
+        [
+          144.97565,
+          44.9031,
+          8.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_56_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 58,
+        "m6": 18
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 79176.616,
+      "bounds_mm": [
+        [
+          -44.99188,
+          -44.9031,
+          0.0
+        ],
+        [
+          144.97565,
+          44.9031,
+          8.75
+        ]
+      ]
+    },
+    {
+      "id": "oobb_part_timing_pulley_6_diameter_56_number_of_teeth_split_grub_15_depth_6_mm_bore_htd5m",
+      "watertight": true,
+      "connected_parts": 2,
+      "nominal_belt_width_mm": 15,
+      "belt_channel_width_mm": 15.5,
+      "assembled_body_depth_mm": 17.5,
+      "hub_height_mm": 0,
+      "shared_coupler_joining_screws": false,
+      "split_z_mm": 0,
+      "lower_half_depth_mm": 8.75,
+      "upper_half_depth_mm": 8.75,
+      "oobb_holes_per_pulley": {
+        "m3": 58,
+        "m6": 18
+      },
+      "joining_rotation_degrees": 45.0,
+      "volume_mm3": 79024.338,
+      "bounds_mm": [
+        [
+          -44.99188,
+          -44.9031,
+          0.0
+        ],
+        [
+          144.97565,
+          44.9031,
           8.75
         ]
       ]
