@@ -84,4 +84,4 @@ A filtered run, `python working_3mf.py --filter <id-fragment> --slice`, refreshe
 
 ## Coupler assembly books
 
-`python working_coupler_books.py` builds the illustrated coupler books from the source placement and hardware specification; use `--filter <id-fragment>` for a single design. The normal catalogue build runs this stage before generating README links. The HTD5M draw-tensioner book remains in ignored `build/draft_books/`: its specified M3 × 55 socket screw has no verified OOMP record. Do not publish that draft until the missing hardware record or an explicitly accepted exception resolves it.
+`python working_coupler_books.py` builds the illustrated coupler books from the source placement and hardware specification; use `--filter <id-fragment>` for a single design. The normal catalogue build runs this stage before generating README links. The HTD5M draw-tensioner book links directly to the published M3 × 55 socket screw record; short-link publication is handled separately.

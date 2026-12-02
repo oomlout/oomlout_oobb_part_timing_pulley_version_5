@@ -72,8 +72,8 @@ def main(**kwargs):
 
 
 def build(folder,part):
-    ident=part['id'];v=part['assembled_dimensions'];style=v['style'];draw=style=='draw_tensioner';unresolved=draw and v['draw_screw_length']==55
-    output=(ROOT/'build/draft_books'/ident) if unresolved else folder/'assembly';raw=output/'render/raw';cache=ROOT/'build/coupler_books'/ident
+    ident=part['id'];v=part['assembled_dimensions'];style=v['style'];draw=style=='draw_tensioner'
+    output=folder/'assembly';raw=output/'render/raw';cache=ROOT/'build/coupler_books'/ident
     cache.mkdir(parents=True,exist_ok=True);raw.mkdir(parents=True,exist_ok=True)
     checks=json.loads((ROOT/'source_file/coupler_assembly_oomp_checks.json').read_bytes())
     size=v['screw_size'];diameter=int(size[1:]);clamp_length=int(v['clamp_screw_length']);count=2 if style in ('draw_tensioner','fold_back_independent') else 1
@@ -82,11 +82,11 @@ def build(folder,part):
                  'nut':(size.upper()+' nut',4 if draw else count,'hardware_nut_'+size,False),
                  'clamp_screw':(f'{size.upper()} × {clamp_length} countersunk',count,f'hardware_screw_countersunk_hex_head_black_{size}_diameter_{clamp_length}_mm_length',False)}
     if draw:definitions['draw_screw']=(f"M3 × {int(v['draw_screw_length'])} socket",2,
-                                      'unresolved_m3_socket_55_mm' if unresolved else 'hardware_screw_socket_cap_hex_head_black_m3_diameter_50_mm_length',False)
+                                      f'hardware_screw_socket_cap_hex_head_black_m3_diameter_{int(v["draw_screw_length"])}_mm_length',False)
     parts={}
     for key,(name,quantity,pid,printed) in definitions.items():
         item=dict(key=key,id=pid,name=name,quantity=quantity)
-        if key=='draw_screw' and unresolved:item['unresolved']='No verified OOMP record found for the specified M3 × 55 socket screw.'
+        if key=='draw_screw' and v['draw_screw_length']==55:item['identity_source']='https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/'+pid
         elif not printed:
             c=checks[pid]
             if not c['short_verified']:raise ValueError('Unverified hardware '+pid)
@@ -148,7 +148,6 @@ def build(folder,part):
              'Check belt fit, fastener clearances and grip before applying load.',
              'Physical strength and long-term tension are untested.', 'AI-generated CAD images and instructions. Errors possible.']
     if draw:details.insert(3,'Adjust both draw screws in equal increments; keep the gap within 2–10 mm.')
-    if unresolved:details.insert(3,'Draft: the specified M3 × 55 socket screw has no verified OOMP record.')
     book=dict(cover_title=title,cover_subtitle=f"{v['belt_profile'].upper()} / {v['belt_width']:g} mm belt",logo_svg='source_file/assembly/oomlout-logo.svg',logo_symbol_subpaths=3,
               project_url=REPO,project_name=ident,details_title='Print and assembly',details=details,summary_title='Printed pieces',hardware_title='Fasteners',
               summary_step=True,summary_view='book_cover',signature_pages=4,viewer_layout='a4-landscape-four-step',viewer_start='page-01')
@@ -175,7 +174,7 @@ def build(folder,part):
     for n in range(1,len(steps)+1):
         with Image.open(output/'cards'/f'step_{n:02}.png') as im:
             im=im.convert('RGB');im.thumbnail((480,480),Image.Resampling.LANCZOS);im.save(thumbs/f'step_{n:02}.png')
-    print('Built',ident,'with',len(steps),'steps and',len(objects),'physical items', 'DRAFT' if unresolved else '',flush=True)
+    print('Built',ident,'with',len(steps),'steps and',len(objects),'physical items',flush=True)
 
 
 if __name__=='__main__':
