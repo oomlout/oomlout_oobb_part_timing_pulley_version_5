@@ -342,6 +342,8 @@ name_proper: Oobb Part Timing Pulley 1 Diameter 30 Number Of Teeth Basic 9 Depth
 
 Choose the belt profile and pulley or coupler style. Print layouts and nominal assembled views are alternatives, not additional hardware.
 
+- One pulley
+
 ### Print plates
 
 Bambu Lab P1S · 0.4 mm nozzle · PLA
@@ -357,6 +359,11 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 ## Assembly
 
 Use the existing project guide for the applicable pulley or coupler assembly. Check the belt, shaft and fastener specifications in the selected part’s metadata.
+
+1. Use the 6.5 mm centre bore for M6 clearance. Check the mounting grid and secure the pulley to its support before fitting the belt.
+2. Align the 9 mm GT2 belt and rotate by hand. Check tracking and clearance before applying load.
+
+[Shaft lock and section views](../../../../../../../../../examples/pulley_size_review/README.md)
 
 [Project guide and existing assembly notes](../../../../../../../../../PROJECT_GUIDE.md)
 <!-- oobb-presentation:end -->

@@ -1,0 +1,19 @@
+id: oobb_part_timing_pulley_2_diameter_20_number_of_teeth_basic_15_depth_htd5m
+order: 38
+component: timing_pulley
+design:
+  number_of_teeth: 20
+  depth: 15
+  style: basic
+  shaft_diameter: 6.5
+  belt_clearance: 0.5
+  flange_depth: 1
+  flange_extension: 1
+  minimum_web: 1
+  additional_tooth_width: 0.2
+  additional_tooth_depth: 0
+  oobb_holes: true
+  oobb_hole_minimum_web: 0.3
+  joining_rotation: 45
+  layout: print
+  belt_profile: htd5m

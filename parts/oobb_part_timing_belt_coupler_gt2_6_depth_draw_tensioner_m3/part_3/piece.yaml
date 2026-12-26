@@ -1,0 +1,19 @@
+parent: oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3
+index: 3
+role: left_clamp_jaw
+name: Left clamp jaw
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/1obocw_3
+  bip: https://oom.lt/bip/cliff_movie_coast_globe_3
+  md5: https://oom.lt/md5/2af21c_3
+  oomp: https://oom.lt/oomp/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3_3
+bom_key: jaw
+origin_mm:
+- -22.519999742507935
+- -54.92500114440918
+- 0.0
+source: parts/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3/3dpr.stl
+source_sha256: 38243cc2e4d1fedbde8f2705081b07fc17b73bd4da3171d0f68df6d599baaa15
+stl_sha256: ca117fe644cf8beaa4141cf9c14591a4047e9610ee1db328650547f72b8fe970

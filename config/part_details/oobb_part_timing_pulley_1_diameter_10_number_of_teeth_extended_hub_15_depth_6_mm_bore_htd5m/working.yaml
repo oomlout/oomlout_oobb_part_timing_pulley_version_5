@@ -1,0 +1,12 @@
+id: oobb_part_timing_pulley_1_diameter_10_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m
+order: 123
+component: timing_pulley
+design:
+  belt_profile: htd5m
+  number_of_teeth: 10
+  depth: 15
+  style: extended_hub
+  shaft_bore: 6
+  layout: print
+  oobb_holes: true
+  joining_rotation: 45

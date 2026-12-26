@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_4_diameter_36_number_of_teeth_idler_bearing_606_15_depth_htd5m
+index: 2
+role: upper_pulley_half
+name: Upper pulley half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/hxb7vk_2
+  bip: https://oom.lt/bip/art_blade_vault_say_2
+  md5: https://oom.lt/md5/0cc2e3_2
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_idler_bearing_606_15_depth_htd5m_2
+bom_key: pulley
+origin_mm:
+- 68.15278053283691
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_idler_bearing_606_15_depth_htd5m/3dpr.stl
+source_sha256: 00986e5a447e788fb5e45a7b46a5033fa40c8ac9b89cf73ff81c538a67c86fcc
+stl_sha256: aa49730ddc98d37490d6d1c9a06b58806acc4de927e11d63a58f4b28510eab46

@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_6_diameter_56_number_of_teeth_idler_bearing_606_15_depth_htd5m
+index: 1
+role: lower_pulley_half
+name: Lower pulley half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/27g33p_1
+  bip: https://oom.lt/bip/decade_just_strong_matrix_1
+  md5: https://oom.lt/md5/388f2f_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_6_diameter_56_number_of_teeth_idler_bearing_606_15_depth_htd5m_1
+bom_key: pulley
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_6_diameter_56_number_of_teeth_idler_bearing_606_15_depth_htd5m/3dpr.stl
+source_sha256: 832e5ff3d7d73523ec6ddc11da6324696542ee6c03700593a0779339eb94d512
+stl_sha256: 78d0d1c12bf6423d3b2955ffe9aa4b3d805a0ac11fec4ee4d85586f791aa9e69

@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_6_depth_gt2
+index: 1
+role: lower_pulley_half
+name: Lower pulley half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6ocs2g_1
+  bip: https://oom.lt/bip/prison_tortoise_loyal_junk_1
+  md5: https://oom.lt/md5/ab1cb2_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_6_depth_gt2_1
+bom_key: pulley
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_basic_6_depth_gt2/3dpr.stl
+source_sha256: 4ec058368b6ba2d0d5f796c557e2bf7380870b7a4ef2bdc52d44d93eb7de51e3
+stl_sha256: 0325a0c90c9df845cd1a76067c4e5e93422029362ec9fc40183bb45baba28c54

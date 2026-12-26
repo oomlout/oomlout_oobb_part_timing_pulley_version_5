@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_6_diameter_56_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m
+index: 1
+role: lower_pulley_half
+name: Lower pulley half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/29dmqo_1
+  bip: https://oom.lt/bip/delay_key_mean_wool_1
+  md5: https://oom.lt/md5/39ef42_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_6_diameter_56_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m_1
+bom_key: pulley
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_6_diameter_56_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/3dpr.stl
+source_sha256: 6169558e25e563cbd5a064434d71529dcd0089a2ed0972a25602065d28458565
+stl_sha256: 05401c6f4e2d4f34171a603f15bb19ed1b56f8e0b41216c6bfd4b67fd0c81dbd

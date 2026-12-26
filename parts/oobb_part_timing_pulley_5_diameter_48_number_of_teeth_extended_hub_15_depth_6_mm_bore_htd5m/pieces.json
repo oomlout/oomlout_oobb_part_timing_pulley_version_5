@@ -1,0 +1,48 @@
+[
+  {
+    "parent": "oobb_part_timing_pulley_5_diameter_48_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m",
+    "index": 1,
+    "role": "lower_pulley_half",
+    "name": "Lower pulley half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1l1twb_1",
+      "bip": "https://oom.lt/bip/chuckle_umbrella_bachelor_page_1",
+      "md5": "https://oom.lt/md5/289d84_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_timing_pulley_5_diameter_48_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m_1"
+    },
+    "bom_key": "pulley",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_timing_pulley_5_diameter_48_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m/3dpr.stl",
+    "source_sha256": "f1eadf2fe8a050272cee4943d75c881c83c660e3a2f02693d10e8ae1b1d43a2f",
+    "stl_sha256": "ad57ca4d793100275cea27c5db19e6a2b3a31f9d42a7d096dfd2fa42605feea7"
+  },
+  {
+    "parent": "oobb_part_timing_pulley_5_diameter_48_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m",
+    "index": 2,
+    "role": "upper_pulley_half",
+    "name": "Upper pulley half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1l1twb_2",
+      "bip": "https://oom.lt/bip/chuckle_umbrella_bachelor_page_2",
+      "md5": "https://oom.lt/md5/289d84_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_timing_pulley_5_diameter_48_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m_2"
+    },
+    "bom_key": "pulley",
+    "origin_mm": [
+      87.25137329101562,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_timing_pulley_5_diameter_48_number_of_teeth_extended_hub_15_depth_6_mm_bore_htd5m/3dpr.stl",
+    "source_sha256": "f1eadf2fe8a050272cee4943d75c881c83c660e3a2f02693d10e8ae1b1d43a2f",
+    "stl_sha256": "3805e86f035af95d8926f8bab8eeec1e8c3b4b2abd74b07cdec2219d0b847fbc"
+  }
+]

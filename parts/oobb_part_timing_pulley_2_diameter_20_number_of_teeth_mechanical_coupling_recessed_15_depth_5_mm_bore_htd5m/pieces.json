@@ -1,0 +1,48 @@
+[
+  {
+    "parent": "oobb_part_timing_pulley_2_diameter_20_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m",
+    "index": 1,
+    "role": "lower_pulley_half",
+    "name": "Lower pulley half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/wlssoz_1",
+      "bip": "https://oom.lt/bip/blame_real_burger_cute_1",
+      "md5": "https://oom.lt/md5/17365c_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_timing_pulley_2_diameter_20_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m_1"
+    },
+    "bom_key": "pulley",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_timing_pulley_2_diameter_20_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/3dpr.stl",
+    "source_sha256": "3957b7ecd08f6dcc834cac2e6e2cc9de245fe9e5487208ae0617d25dafc50a34",
+    "stl_sha256": "7bbd267758424c0ea4ba8caacfcee89b35bba2ca24e124cde2fa1ca5df16fa6b"
+  },
+  {
+    "parent": "oobb_part_timing_pulley_2_diameter_20_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m",
+    "index": 2,
+    "role": "upper_pulley_half",
+    "name": "Upper pulley half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/wlssoz_2",
+      "bip": "https://oom.lt/bip/blame_real_burger_cute_2",
+      "md5": "https://oom.lt/md5/17365c_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_timing_pulley_2_diameter_20_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m_2"
+    },
+    "bom_key": "pulley",
+    "origin_mm": [
+      42.68798828125,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_timing_pulley_2_diameter_20_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/3dpr.stl",
+    "source_sha256": "3957b7ecd08f6dcc834cac2e6e2cc9de245fe9e5487208ae0617d25dafc50a34",
+    "stl_sha256": "f2a18b75af5100e8a44317def552868f1f20d33dd1bb0b8b465ec95536cb0200"
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "parent": "oobb_part_timing_pulley_4_diameter_96_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2",
+    "index": 1,
+    "role": "lower_pulley_half",
+    "name": "Lower pulley half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3hkuoa_1",
+      "bip": "https://oom.lt/bip/floor_custom_attend_gadget_1",
+      "md5": "https://oom.lt/md5/5966d0_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2_1"
+    },
+    "bom_key": "pulley",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2/3dpr.stl",
+    "source_sha256": "c263b8c4fe13502c0e2a299fdefce42e1e8f3ba91c1ccc9c99a40c20fa767bb1",
+    "stl_sha256": "a021adbcb643bc78f8090f9d324e4790d359bcc880065526818a43cf5eb60ffd"
+  },
+  {
+    "parent": "oobb_part_timing_pulley_4_diameter_96_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2",
+    "index": 2,
+    "role": "upper_pulley_half",
+    "name": "Upper pulley half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3hkuoa_2",
+      "bip": "https://oom.lt/bip/floor_custom_attend_gadget_2",
+      "md5": "https://oom.lt/md5/5966d0_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2_2"
+    },
+    "bom_key": "pulley",
+    "origin_mm": [
+      72.60749816894531,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_extended_hub_6_depth_5_mm_bore_gt2/3dpr.stl",
+    "source_sha256": "c263b8c4fe13502c0e2a299fdefce42e1e8f3ba91c1ccc9c99a40c20fa767bb1",
+    "stl_sha256": "82222c68b27311f7f8efcf8ece58bcc8f5179f5de782e42abf011b208583b0c7"
+  }
+]

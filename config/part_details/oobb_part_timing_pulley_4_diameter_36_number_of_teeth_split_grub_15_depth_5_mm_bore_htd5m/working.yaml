@@ -1,0 +1,12 @@
+id: oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m
+order: 116
+component: timing_pulley
+design:
+  belt_profile: htd5m
+  number_of_teeth: 36
+  depth: 15
+  style: split_grub
+  shaft_bore: 5
+  layout: print
+  oobb_holes: true
+  joining_rotation: 45

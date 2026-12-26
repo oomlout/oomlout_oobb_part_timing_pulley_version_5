@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_6_diameter_56_number_of_teeth_basic_15_depth_htd5m
+index: 1
+role: lower_pulley_half
+name: Lower pulley half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/52io5v_1
+  bip: https://oom.lt/bip/limit_lens_gate_kidney_1
+  md5: https://oom.lt/md5/81f005_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_6_diameter_56_number_of_teeth_basic_15_depth_htd5m_1
+bom_key: pulley
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_6_diameter_56_number_of_teeth_basic_15_depth_htd5m/3dpr.stl
+source_sha256: fb26f7b64ec4059faf620b7c303ecf7aeb66b8fe15ea93bf7a0c20bbf77b062c
+stl_sha256: c0d3948af8358607120dae4f4758ba7e8cad3b9a5c3c28951486634bc4cd2079

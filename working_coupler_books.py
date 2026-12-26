@@ -152,23 +152,25 @@ def build(folder,part):
               project_url=REPO,project_name=ident,details_title='Print and assembly',details=details,summary_title='Printed pieces',hardware_title='Fasteners',
               summary_step=True,summary_view='book_cover',signature_pages=4,viewer_layout='a4-landscape-four-step',viewer_start='page-01')
     deps=[folder/'working.yaml',folder/'3dpr.stl',folder/'true.stl',ROOT/'working_coupler_books.py',ROOT/'working_3mf.py',ROOT/'action_belt_coupler_layouts.py',ROOT/'PROJECT_GUIDE.md',ROOT/'source_file/oobb_components/oobb_timing_belt_coupler/working.py',ROOT/'source_file/coupler_assembly_oomp_checks.json',ROOT/'source_file/assembly/oomlout-logo.svg']
-    deps += [TOOLS/x for x in ('render.py','style.json','assembly_booklet.py','assembly_book_sheets.py','assembly_book_pages.py','assembly_viewer.py','assembly_viewer.html','layout.py')]
+    deps += [TOOLS/x for x in ('render.py','style.json','assembly_booklet.py','assembly_book_sheets.py','assembly_book_pages.py','assembly_viewer.py','layout.py')]
     hashes={p.relative_to(ROOT).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in deps}
     data=dict(style=json.loads((TOOLS/'style.json').read_bytes()),parts=parts,source_hashes=hashes,printed_keys=['body','jaw'],configuration_title=title,
               steps=steps,physical_item_count=len(objects),source_sha256=hashes[f'parts/{ident}/3dpr.stl'],book=book)
     exe=shutil.which('blender')
-    if not exe:raise FileNotFoundError('Blender is required')
     cachefile=cache/'render_hashes.json';prior=json.loads(cachefile.read_bytes()) if cachefile.is_file() else {};worker=hashlib.sha256((TOOLS/'render.py').read_bytes()).hexdigest()
     def digest(j):return hashlib.sha256((worker+json.dumps(j,sort_keys=True)+''.join(hashlib.sha256(Path(x[0]).read_bytes()).hexdigest() for x in j['objects'])).encode()).hexdigest()
     current={j['target']:digest(j) for j in jobs};pending=[j for j in jobs if prior.get(j['target'])!=current[j['target']] or not Path(j['target']).is_file()]
     if pending:
+        import os
+        if os.environ.get("OOBB_CACHED_VIEWS_ONLY") == "1":
+            raise ValueError(f"{len(pending)} views need rendering for {ident}")
+        if not exe:
+            raise FileNotFoundError("Blender is required for changed assembly views")
         spec=cache/'jobs.json';spec.write_text(json.dumps(pending),encoding='utf-8')
         with (cache/'render.log').open('w',encoding='utf-8') as log:subprocess.run([exe,'--background','--python-exit-code','1','--python',str(TOOLS/'render.py'),'--',str(spec)],stdout=log,stderr=subprocess.STDOUT,check=True)
     cachefile.write_text(json.dumps(current,indent=2),encoding='utf-8')
-    assembly_booklet.publish(output=output,data=data);assembly_booklet.review_outputs(output=output,data=data);assembly_viewer.publish(output=output,data=data)
-    with (output/'parts.csv').open('w',newline='',encoding='utf-8') as stream:
-        writer=csv.writer(stream);writer.writerow(['part','quantity','id','md5','md5_6_alpha','short_url','identity_source'])
-        for p in parts.values():writer.writerow([p['name'],p['quantity'],p['id'],p.get('md5',''),p.get('md5_6_alpha',''),p.get('short_url',''),p.get('identity_source','')])
+    import working_pieces
+    working_pieces.publish(output, data)
     from PIL import Image
     thumbs=output/'thumbnails';thumbs.mkdir(exist_ok=True)
     for n in range(1,len(steps)+1):

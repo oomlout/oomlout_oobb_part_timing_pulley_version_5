@@ -1,0 +1,19 @@
+parent: oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3
+index: 3
+role: left_clamp_jaw
+name: Left clamp jaw
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/26l70n_3
+  bip: https://oom.lt/bip/dawn_nose_act_fire_3
+  md5: https://oom.lt/md5/37f2cc_3
+  oomp: https://oom.lt/oomp/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3_3
+bom_key: jaw
+origin_mm:
+- -38.31000065803528
+- -68.14999961853027
+- 0.0
+source: parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/3dpr.stl
+source_sha256: f824afc19a0caf9f1b31eefe2707695e09f49dd01ea7ec75d7f34ad01cf29a92
+stl_sha256: cfe9ebc01210db761527cd69f6409ff090648aeb5832029cef16f4937ad046d8

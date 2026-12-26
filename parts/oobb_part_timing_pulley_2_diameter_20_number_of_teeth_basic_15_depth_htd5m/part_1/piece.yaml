@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_2_diameter_20_number_of_teeth_basic_15_depth_htd5m
+index: 1
+role: lower_pulley_half
+name: Lower pulley half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/5lxq3y_1
+  bip: https://oom.lt/bip/more_blind_spoil_believe_1
+  md5: https://oom.lt/md5/8fc2fb_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_2_diameter_20_number_of_teeth_basic_15_depth_htd5m_1
+bom_key: pulley
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_2_diameter_20_number_of_teeth_basic_15_depth_htd5m/3dpr.stl
+source_sha256: 6b2da35497b6790112db25495ee419d1456673b76c7a0446b3e06c479489a404
+stl_sha256: ed00f2712fdd0daff7b729c16b81ba09e6f1827f35b66e8cfa7818484fbc3a04

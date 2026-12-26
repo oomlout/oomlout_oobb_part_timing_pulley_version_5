@@ -1,0 +1,94 @@
+[
+  {
+    "parent": "oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3",
+    "index": 1,
+    "role": "left_tensioner_body",
+    "name": "Left tensioner body",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1obocw_1",
+      "bip": "https://oom.lt/bip/cliff_movie_coast_globe_1",
+      "md5": "https://oom.lt/md5/2af21c_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3_1"
+    },
+    "bom_key": "body",
+    "origin_mm": [
+      -22.31999969482422,
+      5.749999761581421,
+      0.0
+    ],
+    "source": "parts/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3/3dpr.stl",
+    "source_sha256": "38243cc2e4d1fedbde8f2705081b07fc17b73bd4da3171d0f68df6d599baaa15",
+    "stl_sha256": "641c1fe9a2d4a3ae7496cf703f02b3a0f20af1a5041b3542d745fea6e3d5b9dc"
+  },
+  {
+    "parent": "oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3",
+    "index": 2,
+    "role": "right_tensioner_body",
+    "name": "Right tensioner body",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1obocw_2",
+      "bip": "https://oom.lt/bip/cliff_movie_coast_globe_2",
+      "md5": "https://oom.lt/md5/2af21c_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3_2"
+    },
+    "bom_key": "body",
+    "origin_mm": [
+      22.31999969482422,
+      -5.749999761581421,
+      0.0
+    ],
+    "source": "parts/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3/3dpr.stl",
+    "source_sha256": "38243cc2e4d1fedbde8f2705081b07fc17b73bd4da3171d0f68df6d599baaa15",
+    "stl_sha256": "2a793771a35af732fa59012a073c2ec5d5d8a53a916db90c3adce67bd1c08a6c"
+  },
+  {
+    "parent": "oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3",
+    "index": 3,
+    "role": "left_clamp_jaw",
+    "name": "Left clamp jaw",
+    "folder": "part_3",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1obocw_3",
+      "bip": "https://oom.lt/bip/cliff_movie_coast_globe_3",
+      "md5": "https://oom.lt/md5/2af21c_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3_3"
+    },
+    "bom_key": "jaw",
+    "origin_mm": [
+      -22.519999742507935,
+      -54.92500114440918,
+      0.0
+    ],
+    "source": "parts/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3/3dpr.stl",
+    "source_sha256": "38243cc2e4d1fedbde8f2705081b07fc17b73bd4da3171d0f68df6d599baaa15",
+    "stl_sha256": "ca117fe644cf8beaa4141cf9c14591a4047e9610ee1db328650547f72b8fe970"
+  },
+  {
+    "parent": "oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3",
+    "index": 4,
+    "role": "right_clamp_jaw",
+    "name": "Right clamp jaw",
+    "folder": "part_4",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1obocw_4",
+      "bip": "https://oom.lt/bip/cliff_movie_coast_globe_4",
+      "md5": "https://oom.lt/md5/2af21c_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3_4"
+    },
+    "bom_key": "jaw",
+    "origin_mm": [
+      22.519999742507935,
+      54.92500114440918,
+      0.0
+    ],
+    "source": "parts/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3/3dpr.stl",
+    "source_sha256": "38243cc2e4d1fedbde8f2705081b07fc17b73bd4da3171d0f68df6d599baaa15",
+    "stl_sha256": "81b6744dee613d5527cd82e8f68c0716bbd36e065d4b21872a3e2ff6149899eb"
+  }
+]

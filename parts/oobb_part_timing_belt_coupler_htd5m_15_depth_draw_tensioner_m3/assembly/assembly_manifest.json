@@ -45,13 +45,45 @@
       "key": "body",
       "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/body",
       "name": "Coupler body",
-      "quantity": 2
+      "quantity": 2,
+      "pieces": [
+        {
+          "index": 1,
+          "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_1",
+          "name": "Left tensioner body",
+          "url": "https://github.com/oomlout/oomlout_oobb_part_timing_pulley_version_5/tree/main/parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_1",
+          "code": "https://oom.lt/a/26l70n_1"
+        },
+        {
+          "index": 2,
+          "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_2",
+          "name": "Right tensioner body",
+          "url": "https://github.com/oomlout/oomlout_oobb_part_timing_pulley_version_5/tree/main/parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_2",
+          "code": "https://oom.lt/a/26l70n_2"
+        }
+      ]
     },
     "jaw": {
       "key": "jaw",
       "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/jaw",
       "name": "Clamp jaw",
-      "quantity": 2
+      "quantity": 2,
+      "pieces": [
+        {
+          "index": 3,
+          "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_3",
+          "name": "Left clamp jaw",
+          "url": "https://github.com/oomlout/oomlout_oobb_part_timing_pulley_version_5/tree/main/parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_3",
+          "code": "https://oom.lt/a/26l70n_3"
+        },
+        {
+          "index": 4,
+          "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_4",
+          "name": "Right clamp jaw",
+          "url": "https://github.com/oomlout/oomlout_oobb_part_timing_pulley_version_5/tree/main/parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_4",
+          "code": "https://oom.lt/a/26l70n_4"
+        }
+      ]
     },
     "nut": {
       "key": "nut",
@@ -85,7 +117,7 @@
     "parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/working.yaml": "5f6e500bfa913d30066a3fd481640c2b538bb766e7bf1bbd36edef66faf288ad",
     "parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/3dpr.stl": "f824afc19a0caf9f1b31eefe2707695e09f49dd01ea7ec75d7f34ad01cf29a92",
     "parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/true.stl": "db52760b3efdad1c763cd9802ab65c775c0bbd4c980c9f29898aeb4f2eb84517",
-    "working_coupler_books.py": "ec6ccd69db5017c2a6164ac79818f4791cb0424a16989136d840a7bff57b98dc",
+    "working_coupler_books.py": "2177413d9ca3960c796be92f48e098b3a9667de3ce1f3053eabb2a2afb196933",
     "working_3mf.py": "fed3757a3454de4fa47007b09e21f01c1886a51107105bbdfdf25a063358fdef",
     "action_belt_coupler_layouts.py": "20f2fd6483614115e74126c2351cbd40b862558e77f65876c229d7d67d5d9fbd",
     "PROJECT_GUIDE.md": "eaf34a22c6db2b11f71ec8dbcf3248309cd6de2b54b27f9561275ffea99e7dbe",
@@ -94,12 +126,16 @@
     "source_file/assembly/oomlout-logo.svg": "f4e85602791944376889a7337718986695f4ee0fd99dfd3bf0ae73445ebdc3ef",
     "components/pulley_book/render.py": "f5dea187a73b3d7b5ab3afd3c1eedfe40c7145ddf4c829b1dc314bed69c48523",
     "components/pulley_book/style.json": "056dee42001ad11bb8fa96c0adec72d9a5b7f1d207ad524573d1b40717110605",
-    "components/pulley_book/assembly_booklet.py": "44e05690b99c04a8cca542060d84bfc419088973a23ab3c5ea7d91831808100d",
-    "components/pulley_book/assembly_book_sheets.py": "1d4687c3899842b119238d649d927248349a3d36cd2153a51dea3b3b52d603d8",
+    "components/pulley_book/assembly_booklet.py": "86cff9ecdd17ec27eb86f2923a716c6614bb4e994e4906fa3e98a8cc85e38e3f",
+    "components/pulley_book/assembly_book_sheets.py": "e706bb670902f3d3b742560deda46c2f9c955e3a05ebfba63896a77ebcd38712",
     "components/pulley_book/assembly_book_pages.py": "27b88518d3952c0c49505f22e83b645fd7ea8444160a0385e039877f92ab9369",
-    "components/pulley_book/assembly_viewer.py": "e999b0d392d4193eca6b8583f8c9d956454e2926eed5a5ba59c55a41c21b9a86",
-    "components/pulley_book/assembly_viewer.html": "b25738f672db2c7bb3c71d7bff5e6332871fbefb8fc8e6fa8a1128284c6906e2",
-    "components/pulley_book/layout.py": "fba1f1904874007b2435447f7d434dc416585682cf74d45b771d0fb624ec6f09"
+    "components/pulley_book/assembly_viewer.py": "c6de02b0ab69b1e89277fc4be1a64a00856edc50c1a78608eda84f5bd2c81165",
+    "components/pulley_book/layout.py": "fba1f1904874007b2435447f7d434dc416585682cf74d45b771d0fb624ec6f09",
+    "working_pieces.py": "482e2eea4d5fa57610cd93213d4b65bb0fcead5de0e68e3d9375b275037443e2",
+    "working_populate.py": "e67c2fcd73529036acc7e38b7804fd60939cbd158c6303788adb739eee6a76ae",
+    "config/part_details/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/working.yaml": "703ac8db80e060eb37fca9fc8d0f841b3204e5c7d8c244db9238f06636edcd1c",
+    "presentation/scripts/lib/assembly_offline.py": "34c8f79a4f612a3f526c4c4983176810b74e2b788aa5164ddf6bde93092f6b04",
+    "presentation/templates/assembly_page_viewer.html": "025d6f0d9be4100846e8f6c67496d22a947685113333d4dd6d91f9262973744d"
   },
   "printed_keys": [
     "body",
@@ -114,6 +150,24 @@
       "loose_parts": {
         "body": 2,
         "nut": 2
+      },
+      "pieces": {
+        "body": [
+          {
+            "index": 1,
+            "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_1",
+            "name": "Left tensioner body",
+            "url": "https://github.com/oomlout/oomlout_oobb_part_timing_pulley_version_5/tree/main/parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_1",
+            "code": "https://oom.lt/a/26l70n_1"
+          },
+          {
+            "index": 2,
+            "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_2",
+            "name": "Right tensioner body",
+            "url": "https://github.com/oomlout/oomlout_oobb_part_timing_pulley_version_5/tree/main/parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_2",
+            "code": "https://oom.lt/a/26l70n_2"
+          }
+        ]
       }
     },
     {
@@ -122,7 +176,8 @@
       "action": "Start the two opposed draw screws and set the gaps evenly; leave them loose.",
       "loose_parts": {
         "draw_screw": 2
-      }
+      },
+      "pieces": {}
     },
     {
       "key": "step_03",
@@ -131,6 +186,24 @@
       "loose_parts": {
         "jaw": 2,
         "nut": 2
+      },
+      "pieces": {
+        "jaw": [
+          {
+            "index": 3,
+            "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_3",
+            "name": "Left clamp jaw",
+            "url": "https://github.com/oomlout/oomlout_oobb_part_timing_pulley_version_5/tree/main/parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_3",
+            "code": "https://oom.lt/a/26l70n_3"
+          },
+          {
+            "index": 4,
+            "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_4",
+            "name": "Right clamp jaw",
+            "url": "https://github.com/oomlout/oomlout_oobb_part_timing_pulley_version_5/tree/main/parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_4",
+            "code": "https://oom.lt/a/26l70n_4"
+          }
+        ]
       }
     },
     {
@@ -139,7 +212,8 @@
       "action": "Fit the two transverse clamp screws. Tighten the draw screws alternately and keep the gaps equal.",
       "loose_parts": {
         "clamp_screw": 2
-      }
+      },
+      "pieces": {}
     }
   ],
   "physical_item_count": 12,
@@ -167,7 +241,8 @@
     "summary_view": "book_cover",
     "signature_pages": 4,
     "viewer_layout": "a4-landscape-four-step",
-    "viewer_start": "page-01"
+    "viewer_start": "page-01",
+    "holder_url": "https://github.com/oomlout/oomlout_oobb_part_timing_pulley_version_5/tree/main/parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3"
   },
   "summary_inventory": {
     "printed": [
@@ -175,13 +250,45 @@
         "key": "body",
         "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/body",
         "name": "Coupler body",
-        "quantity": 2
+        "quantity": 2,
+        "pieces": [
+          {
+            "index": 1,
+            "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_1",
+            "name": "Left tensioner body",
+            "url": "https://github.com/oomlout/oomlout_oobb_part_timing_pulley_version_5/tree/main/parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_1",
+            "code": "https://oom.lt/a/26l70n_1"
+          },
+          {
+            "index": 2,
+            "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_2",
+            "name": "Right tensioner body",
+            "url": "https://github.com/oomlout/oomlout_oobb_part_timing_pulley_version_5/tree/main/parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_2",
+            "code": "https://oom.lt/a/26l70n_2"
+          }
+        ]
       },
       {
         "key": "jaw",
         "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/jaw",
         "name": "Clamp jaw",
-        "quantity": 2
+        "quantity": 2,
+        "pieces": [
+          {
+            "index": 3,
+            "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_3",
+            "name": "Left clamp jaw",
+            "url": "https://github.com/oomlout/oomlout_oobb_part_timing_pulley_version_5/tree/main/parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_3",
+            "code": "https://oom.lt/a/26l70n_3"
+          },
+          {
+            "index": 4,
+            "id": "oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_4",
+            "name": "Right clamp jaw",
+            "url": "https://github.com/oomlout/oomlout_oobb_part_timing_pulley_version_5/tree/main/parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_4",
+            "code": "https://oom.lt/a/26l70n_4"
+          }
+        ]
       }
     ],
     "hardware": [

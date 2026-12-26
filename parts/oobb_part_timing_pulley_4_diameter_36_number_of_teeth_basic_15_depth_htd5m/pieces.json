@@ -1,0 +1,48 @@
+[
+  {
+    "parent": "oobb_part_timing_pulley_4_diameter_36_number_of_teeth_basic_15_depth_htd5m",
+    "index": 1,
+    "role": "lower_pulley_half",
+    "name": "Lower pulley half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5t0jly_1",
+      "bip": "https://oom.lt/bip/network_gym_ghost_donor_1",
+      "md5": "https://oom.lt/md5/94cd01_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_basic_15_depth_htd5m_1"
+    },
+    "bom_key": "pulley",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_basic_15_depth_htd5m/3dpr.stl",
+    "source_sha256": "eda5c6f79b065d11c532be023aee1ec53ffe828543a16ccbb8f1e6fe66c0862c",
+    "stl_sha256": "2dcf0ece9404a70f6fd568ae1b529bff7c6a773751507d8e956ed7ddeda49e52"
+  },
+  {
+    "parent": "oobb_part_timing_pulley_4_diameter_36_number_of_teeth_basic_15_depth_htd5m",
+    "index": 2,
+    "role": "upper_pulley_half",
+    "name": "Upper pulley half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5t0jly_2",
+      "bip": "https://oom.lt/bip/network_gym_ghost_donor_2",
+      "md5": "https://oom.lt/md5/94cd01_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_basic_15_depth_htd5m_2"
+    },
+    "bom_key": "pulley",
+    "origin_mm": [
+      68.15278053283691,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_basic_15_depth_htd5m/3dpr.stl",
+    "source_sha256": "eda5c6f79b065d11c532be023aee1ec53ffe828543a16ccbb8f1e6fe66c0862c",
+    "stl_sha256": "2e97ab0e620406887b6888c51fd7d260c22ba0f9ab93c20c882566d3a59e7cfc"
+  }
+]

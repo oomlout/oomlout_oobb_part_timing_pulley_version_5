@@ -1,0 +1,26 @@
+id: oobb_part_timing_pulley_2_diameter_20_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m
+order: 48
+component: timing_pulley
+design:
+  number_of_teeth: 20
+  depth: 15
+  style: mechanical_coupling_recessed
+  coupler_bore: 5
+  coupler_oomp_id: mechanical_coupler_flange_name_5_mm_bore
+  coupler_source: C:/od/OneDrive/docs/oomp_mechanical_coupler/source_file/dimension/flange/dimension.csv
+  coupler_radial_clearance: 0.2
+  coupler_axial_clearance: 0.2
+  coupler_grub_screw_from_flange: 5
+  coupler_mount_rotation: 45
+  joining_rotation: 0
+  allen_key_access_diameter: 4
+  belt_clearance: 0.5
+  flange_depth: 1
+  flange_extension: 1
+  minimum_web: 1
+  oobb_holes: true
+  oobb_hole_minimum_web: 0.3
+  layout: print
+  belt_profile: htd5m
+  additional_tooth_width: 0.2
+  additional_tooth_depth: 0

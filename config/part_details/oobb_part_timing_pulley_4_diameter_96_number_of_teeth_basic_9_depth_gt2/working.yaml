@@ -1,0 +1,19 @@
+id: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_basic_9_depth_gt2
+order: 20
+component: timing_pulley
+design:
+  number_of_teeth: 96
+  depth: 9
+  style: basic
+  shaft_diameter: 6.5
+  belt_clearance: 0.5
+  flange_depth: 1
+  flange_extension: 1
+  minimum_web: 1
+  additional_tooth_width: 0.2
+  additional_tooth_depth: 0
+  oobb_holes: true
+  oobb_hole_minimum_web: 0.3
+  joining_rotation: 45
+  layout: print
+  belt_profile: gt2

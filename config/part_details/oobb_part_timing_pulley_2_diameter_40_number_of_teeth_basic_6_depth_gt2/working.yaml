@@ -1,0 +1,20 @@
+id: oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_6_depth_gt2
+order: 11
+component: timing_pulley
+design:
+  number_of_teeth: 40
+  depth: 6
+  style: basic
+  shaft_diameter: 6.5
+  belt_clearance: 0.5
+  flange_depth: 1
+  flange_extension: 1
+  minimum_web: 0.45
+  additional_tooth_width: 0.2
+  additional_tooth_depth: 0
+  oobb_holes: true
+  oobb_hole_minimum_web: 0.3
+  joining_rotation: 45
+  layout: print
+  legacy_source: C:/gh/oomlout_oobb_version_4/oobb_make_sets.py:get_pulleys
+  belt_profile: gt2

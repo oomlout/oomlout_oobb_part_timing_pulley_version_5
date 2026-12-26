@@ -1,9 +1,22 @@
 # Catalogue build and maintenance
 
-The canonical catalogue is `parts/`; each `parts_source/<OOMP ID>/working.yaml`
-supplies its metadata and geometry parameters. The existing project geometry
-functions remain in `working_scad.py`. The refresh preserves the active catalogue,
-including local geometry changes, and never scans archived or legacy folders.
+Edit the design in `config/part_details/<OOMP ID>/working.yaml`. The order field
+keeps related sizes together. The populate stage calculates the taxonomy and
+the assembled dimensions from each definition. Recessed pulleys take the measured
+flange geometry from `source_file/dimension/flange/dimension.csv`. The shared
+coupler guides check their physical hardware against the definition.
+
+Run `python make_all.py --slice` or `python action_make_all.py --slice` to
+populate, materialise the records with `working_oomp`, generate the models and
+publisher files, then check the catalogue. The numbered STL files come from
+the same pieces as the printer layouts. Each numbered SCAD file imports the
+adjacent STL. Edit the parent definition to change the design.
+
+Use `python action_generate_readmes.py --markdown-only` for navigation and
+fitting notes on a fresh checkout. Without the flag this also regenerates the
+numbered pieces and offline books from matching cached assembly views. Run
+`python -m playwright install chromium` before `python action_check_viewers.py`.
+Use `--live` after deployment for hosted checks.
 
 Deliver builds through the individual files in `parts/`. Skip ZIP generation
 when building or sharing the catalogue.
@@ -11,20 +24,17 @@ when building or sharing the catalogue.
 ## Rebuild
 
 Install `requirements-catalogue.txt` in the project's configured Python environment.
-The existing OOBB library must also be importable. OpenSCAD and Blender are required;
-use `OPENSCAD_EXE` and `BLENDER_EXE` when they are not on PATH. Native projects retain
-their `solidcraft/config.json` helper and Python configuration.
-
-Run `python catalogue.py build` (or the project's make-all entry). All active source
+Install the OOBB library and put Blender and OpenSCAD on PATH.
+The direct command `python catalogue.py build` uses existing records in
+`parts_source` unless you add `--populate`. All active source
 records are merged synchronously, CAD is generated using the project's recipes,
 STLs are exported with checked subprocess results, previews are completed, and only
 then are READMEs/navigation generated and validated. A failed export or render
 fails the build. OpenSCAD STLs remain enabled where they are the production source.
-The timing-belt storage adapter uses its native recipe and avoids duplicate STL export.
 
 Use `--filter <OOMP-ID-substring>` for a focused build; unchanged parts stay in the
 catalogue. Use `--populate` explicitly to regenerate the source catalogue definitions.
-Use `--native` to additionally run an available native adapter. Legacy Roboclick/
+Legacy Roboclick/
 CorelDraw actions are opt-in with `--legacy-actions`; make-all does not launch desktop
 automation by default. Existing labels and specialised examples are preserved.
 

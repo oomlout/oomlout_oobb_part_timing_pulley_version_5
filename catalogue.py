@@ -102,16 +102,27 @@ def page(part, source, destination, cfg):
     fence = '`' * max(3, max((len(m[0])+1 for m in re.finditer(r'`+', metadata)), default=3))
     lines += ['', '<details>', '<summary>Full part details: all working.yaml fields</summary>', '', fence+'yaml', metadata, fence, '', '</details>', '',
               '## Parts', '', ('Purchased hardware; no printable mesh is generated for this record.' if purchased else cfg['parts']), '']
+    import working_instructions as instructions
+    steps = []
+    if detail.get("oobb_name") == "timing_pulley" and "assembled_dimensions" in part:
+        items, steps = instructions.pulley(part)
+        lines.extend("- " + item for item in items)
+        lines.append("")
+    lines += instructions.links(source, destination, relative)
     if not purchased and (source/'plates.yaml').is_file():
         sys.path.insert(0,str(root/'components/print_profiles'))
         from print_project_readmes import render_part_print_summary
         lines += [render_part_print_summary(source,destination.parent,root), '']
     lines += ['## Assembly', '', ('Use the hardware specification above when sourcing this item.' if purchased else cfg['assembly']), '']
+    if steps:
+        lines.extend(f"{i}. {text}" for i,text in enumerate(steps,1))
+        lines += ["",f'[Shaft lock and section views]({relative(root/"examples/pulley_size_review/README.md",destination)})',""]
     if (root/'PROJECT_GUIDE.md').exists():
         lines += [f'[Project guide and existing assembly notes]({relative(root / "PROJECT_GUIDE.md", destination)})', '']
     manifest = assembly_manifest(source)
     if manifest:
-        lines += [f'[Open illustrated instructions]({hosted_viewer(part["id"])}) · '
+        lines += [f'[Offline HTML]({relative(source/"assembly/assembly_instructions.html",destination)}) · [Parts CSV]({relative(source/"assembly/parts.csv",destination)})', '',
+                  f'[Open illustrated instructions]({hosted_viewer(part["id"])}) · '
                   f'[Download PDF]({relative(source / "assembly/assembly_instructions.pdf", destination)})', '',
                   '| Part | Quantity | Reference |', '| --- | ---: | --- |']
         for item in manifest['parts'].values():
@@ -150,7 +161,7 @@ def navigation(root=ROOT):
         target=nav/leaf/'README.md'
         pages[target]=generated(target,page(part,source,target,cfg))
         pages[nav/leaf/'oomp_id.txt']=part['id']+'\n'
-        if part.get('oobb_details'):
+        if part.get('oobb_details') and (source/'3dpr.stl').is_file():
             mesh_copies[nav/leaf/'3dpr.stl']=source/'3dpr.stl'
         canonical=source/'README.md';pages[canonical]=generated(canonical,page(part,source,canonical,cfg))
     if any(a != b and a in b.parents for a in leaves for b in leaves):
@@ -182,6 +193,19 @@ def navigation(root=ROOT):
     if (root/'PROJECT_GUIDE.md').exists():lines+=['[Project guide and existing assembly notes](PROJECT_GUIDE.md)','']
     guides = [(source, part) for source, part in active if assembly_manifest(source)]
     if guides:
+        lines[lines.index("## Summary"):lines.index("## Summary")] = [
+            "[Pulley and coupler sizes](catalogue.md) · [Assembly guides](#assembly) · [Print projects](output/main/)", ""]
+        pages[root/"README_AI.md"] = (
+            "# Timing pulleys and couplers\n\nEdit a [part definition](config/part_details/) and preserve its full ID. "
+            "For a new design, give it a new folder, matching ID and unique order. Use the [local flange dimensions](source_file/dimension/flange/dimension.csv). "
+            "Run `python make_all.py --slice` for the complete catalogue. See the [rebuild guide](CATALOGUE_BUILD.md).\n")
+        for folder, part in active:
+            ident = part["id"]
+            pages[folder/"README_AI.md"] = (
+                f"# {ident}\n\n[Definition](../../config/part_details/{ident}/working.yaml) · [Materialised design](working.yaml) · "
+                "[Print plates](plates.yaml) · [Fitting instructions](README.md)\n\n"
+                "Depth gives the nominal belt width. Check the selected belt profile, hardware and orientation before printing. "
+                "Use the [catalogue workflow](../../README_AI.md). Physical fit and load capacity need separate tests.\n")
         lines += ['| Assembly | Instructions | PDF |', '| --- | --- | --- |']
         for source, part in guides:
             title = safe_text(part.get('name_proper') or part['id'].replace('_', ' ').title())
@@ -246,13 +270,14 @@ def openscad():
     if not exe:raise FileNotFoundError('Set OPENSCAD_EXE or add OpenSCAD to PATH')
     return exe
 
-def build(part_filter='', workers=2, native=False, legacy_actions=False, populate=False):
+def build(part_filter='', workers=2, native=False, legacy_actions=False, populate=False, slice_profiles=False):
     root=ROOT
     os.chdir(root)
     if populate:
-        import working_oomp_populate
-        working_oomp_populate.main(filter=part_filter)
-    sync_sources(root,part_filter)
+        import working_populate
+        working_populate.main(filter=part_filter)
+    import working_oomp
+    working_oomp.main(catalogue_only=True,root=root,filter=part_filter)
     import working_scad
     modes=config(root).get('modes',['3dpr'])
     working_scad.main(filter=part_filter,typ='fast',save_type='none',navigation=False,overwrite=True,modes=modes,oomp_run=False,generate_stl=False)
@@ -289,7 +314,10 @@ def build(part_filter='', workers=2, native=False, legacy_actions=False, populat
     import render_parts
     render_parts.main(part_filter=part_filter,workers=min(workers,2))
     import working_3mf
-    working_3mf.main(filter=part_filter)
+    working_3mf.main(filter=part_filter,slice_profiles=slice_profiles)
+    import working_pieces, action_documentation
+    working_pieces.main(filter=part_filter)
+    action_documentation.main()
     import working_coupler_books
     if any(part_filter in part['id'] and 'timing_belt_coupler' in part['id'] for _, part in records(root)):
         working_coupler_books.main(filter_text=part_filter)
@@ -315,6 +343,9 @@ def verify(root=ROOT):
             if sha(root/r[pathkey])!=r[hashkey]:raise ValueError('Stale artifact: '+r[pathkey])
         if not valid_png(root/r['image'],(1600,1000)):raise ValueError('Invalid PNG')
     pages=[root/'README.md',*(s/'README.md' for s,_ in parts),*(root/'navigation_oobb').rglob('README.md')]
+    pages.extend((root/"parts").glob("*/part_*/README.md"))
+    pages.extend((root/"parts").glob("*/README_AI.md"))
+    pages.extend(f for f in (root/"catalogue.md", root/"README_AI.md") if f.exists())
     links=0
     for p in pages:
         content=p.read_text(encoding='utf-8')
@@ -332,16 +363,17 @@ def verify(root=ROOT):
     print(json.dumps(result),flush=True)
     return result
 
-def cli():
+def cli(populate_default=False):
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command',choices=['build','docs','render','verify'],nargs='?',default='build')
     parser.add_argument('--filter',default='')
     parser.add_argument('--workers',type=int,default=2,choices=[1,2,3,4])
     parser.add_argument('--native',action='store_true')
     parser.add_argument('--legacy-actions',action='store_true')
-    parser.add_argument('--populate',action='store_true',help='Explicitly rerun the catalogue definition before building')
+    parser.add_argument('--slice',action='store_true',help='Slice the regenerated print projects')
+    parser.add_argument('--populate',action='store_true',default=populate_default,help='Explicitly rerun the catalogue definition before building')
     a=parser.parse_args()
-    if a.command=='build':build(a.filter,a.workers,a.native,a.legacy_actions,a.populate)
+    if a.command=='build':build(a.filter,a.workers,a.native,a.legacy_actions,a.populate,a.slice)
     elif a.command=='docs':navigation()
     elif a.command=='verify':verify()
     else:

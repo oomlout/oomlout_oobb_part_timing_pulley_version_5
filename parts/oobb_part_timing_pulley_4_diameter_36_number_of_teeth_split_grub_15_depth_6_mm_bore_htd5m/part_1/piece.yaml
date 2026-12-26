@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_6_mm_bore_htd5m
+index: 1
+role: lower_pulley_half
+name: Lower pulley half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/28nudd_1
+  bip: https://oom.lt/bip/defense_grant_fury_toy_1
+  md5: https://oom.lt/md5/396cb5_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_6_mm_bore_htd5m_1
+bom_key: pulley
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_split_grub_15_depth_6_mm_bore_htd5m/3dpr.stl
+source_sha256: 6b4facafe97ab5b988f3b3f7965d8bc9c84260b940c2f7caa0abd6c7e1e6e828
+stl_sha256: f54f72a86e2dea0c6d43d4140991a4c51daf4154e2a8b7735391c996471db6d8

@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_5_diameter_48_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m
+index: 2
+role: upper_pulley_half
+name: Upper pulley half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/6b12wt_2
+  bip: https://oom.lt/bip/payment_achieve_desert_winner_2
+  md5: https://oom.lt/md5/a1a038_2
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_5_diameter_48_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m_2
+bom_key: pulley
+origin_mm:
+- 87.25137329101562
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_5_diameter_48_number_of_teeth_split_grub_15_depth_5_mm_bore_htd5m/3dpr.stl
+source_sha256: b3c22576503282216e5e36ccdac284ffddd02da01f0b851439aac92eb6312e63
+stl_sha256: e13721f41c182d1e112a79a57200c64caf8d5431e2a9afe7e3e2c82f248d657d

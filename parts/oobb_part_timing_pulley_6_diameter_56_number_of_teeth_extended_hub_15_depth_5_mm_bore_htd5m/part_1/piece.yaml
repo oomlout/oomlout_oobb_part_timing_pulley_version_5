@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_6_diameter_56_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m
+index: 1
+role: lower_pulley_half
+name: Lower pulley half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/2bp0km_1
+  bip: https://oom.lt/bip/accuse_diet_code_guitar_1
+  md5: https://oom.lt/md5/01a7b4_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_6_diameter_56_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m_1
+bom_key: pulley
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_6_diameter_56_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m/3dpr.stl
+source_sha256: a2de5aa670491cfa2e3d7a671b671c66ee21f86cab9f4df927cfba124ddf8433
+stl_sha256: ee43f30dadb61be0d350f5f6d05d2154b9a796663279b5044cb39e1ec7f4716e

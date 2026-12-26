@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_4_diameter_36_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m
+index: 1
+role: lower_pulley_half
+name: Lower pulley half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/81cnld_1
+  bip: https://oom.lt/bip/social_verb_height_pave_1
+  md5: https://oom.lt/md5/cdfe51_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m_1
+bom_key: pulley
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_4_diameter_36_number_of_teeth_extended_hub_15_depth_5_mm_bore_htd5m/3dpr.stl
+source_sha256: 0f09227f3d7a6543f16ba05d647e8c9db2cc2e737322f3ebf94b4c5cad2db27d
+stl_sha256: 4146e8c2f43ff5d6011d5dd75aa286374b3af2ae9d5d942d13dacee124094680

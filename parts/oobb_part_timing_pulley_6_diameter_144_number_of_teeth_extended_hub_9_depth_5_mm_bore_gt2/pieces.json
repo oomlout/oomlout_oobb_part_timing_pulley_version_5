@@ -1,0 +1,48 @@
+[
+  {
+    "parent": "oobb_part_timing_pulley_6_diameter_144_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2",
+    "index": 1,
+    "role": "lower_pulley_half",
+    "name": "Lower pulley half",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/28f0hk_1",
+      "bip": "https://oom.lt/bip/deer_abandon_judge_barely_1",
+      "md5": "https://oom.lt/md5/394001_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2_1"
+    },
+    "bom_key": "pulley",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2/3dpr.stl",
+    "source_sha256": "5dd5e9c7c6674abbb6d6ef1b100141a636bae2978e301892f945204448008812",
+    "stl_sha256": "99468fa75e7084754651d888e48c2849820d5d5771937a0501b1e2b2f8747620"
+  },
+  {
+    "parent": "oobb_part_timing_pulley_6_diameter_144_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2",
+    "index": 2,
+    "role": "upper_pulley_half",
+    "name": "Upper pulley half",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/28f0hk_2",
+      "bip": "https://oom.lt/bip/deer_abandon_judge_barely_2",
+      "md5": "https://oom.lt/md5/394001_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2_2"
+    },
+    "bom_key": "pulley",
+    "origin_mm": [
+      103.16524314880371,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_timing_pulley_6_diameter_144_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2/3dpr.stl",
+    "source_sha256": "5dd5e9c7c6674abbb6d6ef1b100141a636bae2978e301892f945204448008812",
+    "stl_sha256": "a034d5fcf9b8675283be9c83edb4d3bbb7c0ed0b3a963ba79184186c066b92cd"
+  }
+]

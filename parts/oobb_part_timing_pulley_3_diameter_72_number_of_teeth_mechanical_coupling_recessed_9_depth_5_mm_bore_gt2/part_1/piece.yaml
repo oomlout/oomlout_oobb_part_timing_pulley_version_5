@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2
+index: 1
+role: lower_pulley_half
+name: Lower pulley half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/5gkoye_1
+  bip: https://oom.lt/bip/message_mix_private_future_1
+  md5: https://oom.lt/md5/8bf1c2_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2_1
+bom_key: pulley
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2/3dpr.stl
+source_sha256: beb3b87c415d64c128896d13c3a037351ce0acbd2b891024bd9ecb206151f542
+stl_sha256: f95fb9b2826cf56ee4b40332ac60eeb2a87282965a245ec3a06f72f4a8764b31

@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_2_diameter_60_number_of_teeth_split_grub_6_depth_6_mm_bore_gt2
+index: 1
+role: lower_pulley_half
+name: Lower pulley half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3ssk5z_1
+  bip: https://oom.lt/bip/gesture_believe_explain_feature_1
+  md5: https://oom.lt/md5/616295_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_split_grub_6_depth_6_mm_bore_gt2_1
+bom_key: pulley
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_split_grub_6_depth_6_mm_bore_gt2/3dpr.stl
+source_sha256: 3746d742964a8aa0b1adad03cd733ed0cde2bbd370e069c23817e04a11898b30
+stl_sha256: 87addddc8ae5d8e3f9325b0c8bedf5ee7d25149d7d18b1f9971fc0780a2c37fb

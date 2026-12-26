@@ -1,0 +1,19 @@
+parent: oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3
+index: 1
+role: coupler_body
+name: Coupler body
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/8r74au_1
+  bip: https://oom.lt/bip/there_chaos_loud_volume_1
+  md5: https://oom.lt/md5/e064ca_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3_1
+bom_key: body
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_belt_coupler_gt2_6_depth_fold_back_m3/3dpr.stl
+source_sha256: 078076cce4f7f7e6d69c1742c26394965d62adfe6351b6a2a33e6060586df4d7
+stl_sha256: 3f0d8647430d8e2e48e8a3cff2a8ccbe1e82f15cb9f07d89eb072e04b474afe1

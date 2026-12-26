@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m
+index: 2
+role: upper_pulley_half
+name: Upper pulley half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/41dslo_2
+  bip: https://oom.lt/bip/guide_absent_fix_turn_2
+  md5: https://oom.lt/md5/678015_2
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m_2
+bom_key: pulley
+origin_mm:
+- 49.054184913635254
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_2_diameter_24_number_of_teeth_basic_15_depth_htd5m/3dpr.stl
+source_sha256: 8b4d1bf7d61d44723a54046c7a5b2eefe788de473e550bbca46b94adf090fa14
+stl_sha256: 212c44a30e1d654aece9ecb90c22c17cd11882dbf406d32f39076b3b996e1834

@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_6_depth_gt2
+index: 1
+role: lower_pulley_half
+name: Lower pulley half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6wxwvd_1
+  bip: https://oom.lt/bip/raise_sniff_tenant_cable_1
+  md5: https://oom.lt/md5/b139af_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_6_depth_gt2_1
+bom_key: pulley
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_6_depth_gt2/3dpr.stl
+source_sha256: 728df021c7d26ab748a1123f94c8f8762f0b6be439ac2794a57f6ffaab1c191e
+stl_sha256: 1498d3dbd599371a8b6aae001e24896a88c8385d1dbd9e9668aaaf292e42415c

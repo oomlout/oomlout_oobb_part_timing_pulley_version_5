@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_3_diameter_28_number_of_teeth_split_grub_15_depth_6_mm_bore_htd5m
+index: 1
+role: lower_pulley_half
+name: Lower pulley half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/69i7fp_1
+  bip: https://oom.lt/bip/party_fashion_swamp_exotic_1
+  md5: https://oom.lt/md5/a08a6b_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_3_diameter_28_number_of_teeth_split_grub_15_depth_6_mm_bore_htd5m_1
+bom_key: pulley
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_3_diameter_28_number_of_teeth_split_grub_15_depth_6_mm_bore_htd5m/3dpr.stl
+source_sha256: c6b8250970f709978928a2238da279545e78617cfe99e0c7ea0d3a8c006a3c45
+stl_sha256: a70aa5b034aefac81bf4d47c50356e8b6f8f826a01cd3aae7ea833ae322365b5

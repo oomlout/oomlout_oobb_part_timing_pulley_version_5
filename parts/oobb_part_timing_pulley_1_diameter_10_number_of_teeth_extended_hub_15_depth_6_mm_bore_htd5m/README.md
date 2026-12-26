@@ -318,6 +318,9 @@ taxonomy_9_upper_length_5: HTD5M
 
 Choose the belt profile and pulley or coupler style. Print layouts and nominal assembled views are alternatives, not additional hardware.
 
+- One pulley
+- One M3 nut and one M3 × 10 mm countersunk hex-socket screw with a 90° head
+
 ### Print plates
 
 Bambu Lab P1S · 0.4 mm nozzle · PLA
@@ -333,6 +336,11 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 ## Assembly
 
 Use the existing project guide for the applicable pulley or coupler assembly. Check the belt, shaft and fastener specifications in the selected part’s metadata.
+
+1. Drop the nut on edge into the top slot. Insert the 6 mm shaft and tighten the side screw. Check its tip grips the shaft before the head seats.
+2. Align the 15 mm HTD5M belt and rotate by hand. Check tracking and clearance before applying load.
+
+[Shaft lock and section views](../../examples/pulley_size_review/README.md)
 
 [Project guide and existing assembly notes](../../PROJECT_GUIDE.md)
 <!-- oobb-presentation:end -->

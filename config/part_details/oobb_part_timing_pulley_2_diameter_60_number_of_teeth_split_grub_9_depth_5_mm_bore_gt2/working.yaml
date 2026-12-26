@@ -1,0 +1,12 @@
+id: oobb_part_timing_pulley_2_diameter_60_number_of_teeth_split_grub_9_depth_5_mm_bore_gt2
+order: 56
+component: timing_pulley
+design:
+  belt_profile: gt2
+  number_of_teeth: 60
+  depth: 9
+  style: split_grub
+  shaft_bore: 5
+  layout: print
+  oobb_holes: true
+  joining_rotation: 45

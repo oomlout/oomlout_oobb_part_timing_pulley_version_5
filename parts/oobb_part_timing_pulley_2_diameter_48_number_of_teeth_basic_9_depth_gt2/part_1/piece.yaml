@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_9_depth_gt2
+index: 1
+role: lower_pulley_half
+name: Lower pulley half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1gjoio_1
+  bip: https://oom.lt/bip/century_eagle_rough_uncle_1
+  md5: https://oom.lt/md5/2568a2_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_9_depth_gt2_1
+bom_key: pulley
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_2_diameter_48_number_of_teeth_basic_9_depth_gt2/3dpr.stl
+source_sha256: 30fbead9d37eb0e065d94f0e163bf2ceb3f7aa8159e014f0643f58d51c7f9b8e
+stl_sha256: 2200ca35da16231b397e2f5b93258b09325884af5b75daad28b14e2c5e8de693

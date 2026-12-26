@@ -1,0 +1,19 @@
+parent: oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4
+index: 3
+role: right_clamp_jaw
+name: Right clamp jaw
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/2n1i9n_3
+  bip: https://oom.lt/bip/dry_enrich_hip_good_3
+  md5: https://oom.lt/md5/43a961_3
+  oomp: https://oom.lt/oomp/oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4_3
+bom_key: jaw
+origin_mm:
+- 39.40999913215637
+- 39.39999961853027
+- 0.0
+source: parts/oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4/3dpr.stl
+source_sha256: d950558dd556c6ceca71c042c62f216e2fe52829213d9ca016548d6ad5194afa
+stl_sha256: 3b9acfddbb34f332a4b5867b6a6b8964373cef78d7c80549a5beb83f50518f60

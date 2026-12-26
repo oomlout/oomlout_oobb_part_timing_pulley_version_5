@@ -1,0 +1,22 @@
+id: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_idler_bearing_606_9_depth_gt2
+order: 28
+component: timing_pulley
+design:
+  number_of_teeth: 96
+  depth: 9
+  style: idler_bearing_606
+  bearing_size: '606'
+  bearing_inner_diameter: 6
+  bearing_outer_diameter: 17
+  bearing_depth: 6
+  bearing_radial_clearance: 0.15
+  bearing_axial_clearance: 0.2
+  belt_clearance: 0.5
+  flange_depth: 1
+  flange_extension: 1
+  minimum_web: 1
+  oobb_holes: true
+  oobb_hole_minimum_web: 0.3
+  joining_rotation: 45
+  layout: print
+  belt_profile: gt2

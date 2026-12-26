@@ -58,6 +58,14 @@ class CatalogueTests(unittest.TestCase):
         rows={p['id']:p for _,p in catalogue.records(self.root)}
         self.assertEqual(rows['sample_2']['oobb_details']['width'],99)
         self.assertEqual(rows['sample_10']['oobb_details']['width'],10)
+    def test_navigation_refreshes_an_available_mesh(self):
+        source = self.root / 'parts/sample_2/3dpr.stl'
+        leaf = self.root / 'navigation_oobb/oobb/part/2_width/3dpr.stl'
+        for data in (b'first', b'second'):
+            source.write_bytes(data)
+            catalogue.navigation(self.root)
+            self.assertEqual(data, leaf.read_bytes())
+
     def test_missing_printable_geometry_is_an_error(self):
         with self.assertRaisesRegex(ValueError,'Missing production mesh'):catalogue.sources(self.root)
     def test_purchased_hardware_needs_no_invented_mesh(self):

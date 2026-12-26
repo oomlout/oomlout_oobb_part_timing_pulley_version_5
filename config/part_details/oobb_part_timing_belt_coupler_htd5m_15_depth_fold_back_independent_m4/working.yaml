@@ -1,0 +1,19 @@
+id: oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4
+order: 141
+component: timing_belt_coupler
+design:
+  belt_profile: htd5m
+  depth: 15
+  style: fold_back_independent
+  overlap_teeth: 5
+  compression_gap: 0.5
+  layout: print
+hardware:
+  nut:
+    id: hardware_nut_m4
+    quantity: 2
+    name: M4 nut
+  clamp_screw:
+    id: hardware_screw_countersunk_hex_head_black_m4_diameter_25_mm_length
+    quantity: 2
+    name: M4 × 25 countersunk

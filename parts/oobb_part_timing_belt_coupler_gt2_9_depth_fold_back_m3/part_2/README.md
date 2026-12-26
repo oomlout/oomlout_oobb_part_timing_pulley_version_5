@@ -1,0 +1,16 @@
+# Clamp jaw
+
+[Complete design and assembly](../) · Piece 2 · Plate 1
+
+[<img src="3dpr.png" width="320" alt="Clamp jaw">](3dpr.png)
+
+[Printable STL](3dpr.stl) · [OpenSCAD source](3dpr.scad) · [Piece record](piece.yaml)
+
+Use the parent plate for the complete set. This file contains one piece in print orientation. Short links need the separate OOMP redirect index.
+
+| Code | Short link |
+| --- | --- |
+| Alpha (6 characters) | [oom.lt/a/3xq9gz_2](https://oom.lt/a/3xq9gz_2) |
+| BIP39 (4 words) | [oom.lt/bip/gossip_coyote_ball_faculty_2](https://oom.lt/bip/gossip_coyote_ball_faculty_2) |
+| MD5 | [oom.lt/md5/64e634_2](https://oom.lt/md5/64e634_2) |
+| OOMP | [oom.lt/oomp/oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_m3_2](https://oom.lt/oomp/oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_m3_2) |

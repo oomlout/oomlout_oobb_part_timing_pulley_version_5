@@ -1,0 +1,19 @@
+parent: oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4
+index: 1
+role: coupler_body
+name: Coupler body
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/2n1i9n_1
+  bip: https://oom.lt/bip/dry_enrich_hip_good_1
+  md5: https://oom.lt/md5/43a961_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4_1
+bom_key: body
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_belt_coupler_htd5m_15_depth_fold_back_independent_m4/3dpr.stl
+source_sha256: d950558dd556c6ceca71c042c62f216e2fe52829213d9ca016548d6ad5194afa
+stl_sha256: 544eb827b4eb8b53e38e8d172609afae193b409a066454e359214d974f3129e7

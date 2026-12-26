@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_basic_9_depth_gt2
+index: 2
+role: upper_pulley_half
+name: Upper pulley half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/5h2eya_2
+  bip: https://oom.lt/bip/middle_forward_observe_satoshi_2
+  md5: https://oom.lt/md5/8c4b7a_2
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_basic_9_depth_gt2_2
+bom_key: pulley
+origin_mm:
+- 72.60749816894531
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_basic_9_depth_gt2/3dpr.stl
+source_sha256: d5fd1f37f38bd0866d03e3f53a1d7d4ea12581c194848eca3018c21117a2c38b
+stl_sha256: cf43a5410dfd7d9b59f31715bbe1edf46342279d2d76ad2e17ae1e91ada3d995

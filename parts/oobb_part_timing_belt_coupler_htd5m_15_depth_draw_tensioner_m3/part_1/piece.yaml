@@ -1,0 +1,19 @@
+parent: oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3
+index: 1
+role: left_tensioner_body
+name: Left tensioner body
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/26l70n_1
+  bip: https://oom.lt/bip/dawn_nose_act_fire_1
+  md5: https://oom.lt/md5/37f2cc_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3_1
+bom_key: body
+origin_mm:
+- -38.11000061035156
+- 5.75
+- 0.0
+source: parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/3dpr.stl
+source_sha256: f824afc19a0caf9f1b31eefe2707695e09f49dd01ea7ec75d7f34ad01cf29a92
+stl_sha256: ea054b31d6711bb1fb0df75947b8f6fa24b9b62ade39cda4b52ac12a4db4bdc3

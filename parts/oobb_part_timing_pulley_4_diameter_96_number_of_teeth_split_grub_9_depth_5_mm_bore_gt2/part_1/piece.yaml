@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_split_grub_9_depth_5_mm_bore_gt2
+index: 1
+role: lower_pulley_half
+name: Lower pulley half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4qq5qg_1
+  bip: https://oom.lt/bip/kangaroo_first_room_success_1
+  md5: https://oom.lt/md5/798aee_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_split_grub_9_depth_5_mm_bore_gt2_1
+bom_key: pulley
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_split_grub_9_depth_5_mm_bore_gt2/3dpr.stl
+source_sha256: aaf4345e597a20b4c40d506b50f21bac36bd26e5dfd3b0bb0f183b90d1b2b157
+stl_sha256: 17f8bbf9e2323f04133288f2a5258a72061cb19b452c8448e2bbab6d5405198f

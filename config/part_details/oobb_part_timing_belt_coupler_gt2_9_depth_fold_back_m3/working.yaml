@@ -1,0 +1,19 @@
+id: oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_m3
+order: 137
+component: timing_belt_coupler
+design:
+  belt_profile: gt2
+  depth: 9
+  style: fold_back
+  overlap_teeth: 5
+  compression_gap: 0.5
+  layout: print
+hardware:
+  nut:
+    id: hardware_nut_m3
+    quantity: 1
+    name: M3 nut
+  clamp_screw:
+    id: hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length
+    quantity: 1
+    name: M3 × 16 countersunk

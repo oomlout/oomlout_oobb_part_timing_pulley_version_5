@@ -265,6 +265,14 @@ name_proper: Oobb Part Timing Belt Coupler Gt2 9 Depth Fold Back Independent M3
 
 Choose the belt profile and pulley or coupler style. Print layouts and nominal assembled views are alternatives, not additional hardware.
 
+### Individual printed pieces
+
+Piece | Description | Plate | File
+---|---|---:|---
+P1 | [Coupler body](part_1/) | 1 | [STL](part_1/3dpr.stl)
+P2 | [Left clamp jaw](part_2/) | 1 | [STL](part_2/3dpr.stl)
+P3 | [Right clamp jaw](part_3/) | 1 | [STL](part_3/3dpr.stl)
+
 ### Print plates
 
 Bambu Lab P1S · 0.4 mm nozzle · PLA
@@ -282,6 +290,8 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 Use the existing project guide for the applicable pulley or coupler assembly. Check the belt, shaft and fastener specifications in the selected part’s metadata.
 
 [Project guide and existing assembly notes](../../PROJECT_GUIDE.md)
+
+[Offline HTML](assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv)
 
 [Open illustrated instructions](https://oomlout.github.io/oomlout_oobb_part_timing_pulley_version_5/parts/oobb_part_timing_belt_coupler_gt2_9_depth_fold_back_independent_m3/assembly/assembly_instructions.html) · [Download PDF](assembly/assembly_instructions.pdf)
 

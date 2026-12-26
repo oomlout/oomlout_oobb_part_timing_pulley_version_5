@@ -1,0 +1,12 @@
+id: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_extended_hub_9_depth_5_mm_bore_gt2
+order: 104
+component: timing_pulley
+design:
+  belt_profile: gt2
+  number_of_teeth: 72
+  depth: 9
+  style: extended_hub
+  shaft_bore: 5
+  layout: print
+  oobb_holes: true
+  joining_rotation: 45

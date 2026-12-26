@@ -3,6 +3,8 @@
 
 AI-generated images and instructions. Errors possible.
 
+[Pulley and coupler sizes](catalogue.md) · [Assembly guides](#assembly) · [Print projects](output/main/)
+
 ## Summary
 
 Parametric timing pulleys, idlers and belt couplers with profile, tooth-count and style variants.

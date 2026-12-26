@@ -1,6 +1,8 @@
 part,quantity,id,md5,md5_6_alpha,short_url,identity_source
-Coupler body,2,oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/body,,,,
-Clamp jaw,2,oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/jaw,,,,
+P1 Left tensioner body,1,oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_1,,,https://oom.lt/a/26l70n_1,https://github.com/oomlout/oomlout_oobb_part_timing_pulley_version_5/tree/main/parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_1
+P2 Right tensioner body,1,oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_2,,,https://oom.lt/a/26l70n_2,https://github.com/oomlout/oomlout_oobb_part_timing_pulley_version_5/tree/main/parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_2
+P3 Left clamp jaw,1,oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_3,,,https://oom.lt/a/26l70n_3,https://github.com/oomlout/oomlout_oobb_part_timing_pulley_version_5/tree/main/parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_3
+P4 Right clamp jaw,1,oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_4,,,https://oom.lt/a/26l70n_4,https://github.com/oomlout/oomlout_oobb_part_timing_pulley_version_5/tree/main/parts/oobb_part_timing_belt_coupler_htd5m_15_depth_draw_tensioner_m3/part_4
 M3 nut,4,hardware_nut_m3,632d2f1cf592d38bafebf6dcced02499,3vb5b,https://oom.lt/a/3vb5b,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3
 M3 × 25 countersunk,2,hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length,e3cd4677d5af0362a39b031e37813ee4,8vzgm,https://oom.lt/a/8vzgm,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length
 M3 × 55 socket,2,hardware_screw_socket_cap_hex_head_black_m3_diameter_55_mm_length,,,,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_55_mm_length

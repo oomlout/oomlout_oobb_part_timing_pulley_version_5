@@ -370,6 +370,17 @@ name_proper: Oobb Part Timing Pulley 2 Diameter 40 Number Of Teeth Basic 9 Depth
 
 Choose the belt profile and pulley or coupler style. Print layouts and nominal assembled views are alternatives, not additional hardware.
 
+- One upper half and one lower half
+- 4 M3 countersunk joining screws and 4 M3 nuts
+- Choose joining screw lengths from the actual seats and captive nut depth. Nominal belt width is not the screw length.
+
+### Individual printed pieces
+
+Piece | Description | Plate | File
+---|---|---:|---
+P1 | [Lower pulley half](../../../../../../../../../parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_9_depth_gt2/part_1/) | 1 | [STL](../../../../../../../../../parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_9_depth_gt2/part_1/3dpr.stl)
+P2 | [Upper pulley half](../../../../../../../../../parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_9_depth_gt2/part_2/) | 1 | [STL](../../../../../../../../../parts/oobb_part_timing_pulley_2_diameter_40_number_of_teeth_basic_9_depth_gt2/part_2/3dpr.stl)
+
 ### Print plates
 
 Bambu Lab P1S · 0.4 mm nozzle · PLA
@@ -385,6 +396,12 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 ## Assembly
 
 Use the existing project guide for the applicable pulley or coupler assembly. Check the belt, shaft and fastener specifications in the selected part’s metadata.
+
+1. Match the teeth across the seam. Alternate the screw heads between faces to follow the countersinks. Seat the nuts and tighten opposite screws evenly.
+2. Use the 6.5 mm centre bore for M6 clearance. Check the mounting grid and secure the pulley to its support before fitting the belt.
+3. Align the 9 mm GT2 belt and rotate by hand. Check tracking and clearance before applying load.
+
+[Shaft lock and section views](../../../../../../../../../examples/pulley_size_review/README.md)
 
 [Project guide and existing assembly notes](../../../../../../../../../PROJECT_GUIDE.md)
 <!-- oobb-presentation:end -->

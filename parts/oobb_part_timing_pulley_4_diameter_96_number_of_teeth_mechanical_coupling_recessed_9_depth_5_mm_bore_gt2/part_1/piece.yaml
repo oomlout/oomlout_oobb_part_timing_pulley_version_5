@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2
+index: 1
+role: lower_pulley_half
+name: Lower pulley half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/5k8f7w_1
+  bip: https://oom.lt/bip/model_govern_vanish_essence_1
+  md5: https://oom.lt/md5/8e8ca3_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2_1
+bom_key: pulley
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_mechanical_coupling_recessed_9_depth_5_mm_bore_gt2/3dpr.stl
+source_sha256: c29bce6b1b32d477597ac8fde20562b277e5a41b3e9e0aae83df7ee45317612d
+stl_sha256: 21e57a0f1a6751ac0826f173f00d038317e9fe2dda463704979437deb9e6f20a

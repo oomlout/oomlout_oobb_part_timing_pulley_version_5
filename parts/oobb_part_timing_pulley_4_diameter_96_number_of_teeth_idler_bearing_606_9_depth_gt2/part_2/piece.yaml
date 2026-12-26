@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_4_diameter_96_number_of_teeth_idler_bearing_606_9_depth_gt2
+index: 2
+role: upper_pulley_half
+name: Upper pulley half
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/cdcfke_2
+  bip: https://oom.lt/bip/angle_inner_wrist_coffee_2
+  md5: https://oom.lt/md5/08ce8f_2
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_idler_bearing_606_9_depth_gt2_2
+bom_key: pulley
+origin_mm:
+- 72.60749816894531
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_4_diameter_96_number_of_teeth_idler_bearing_606_9_depth_gt2/3dpr.stl
+source_sha256: 837a22d946a26dc9f4382b467454f64845a86d60405bbfb5bee61548a33a0709
+stl_sha256: 78def3801be02b29830a923b33c1b4a77b8227a40d006648ff3be961cd70e6c3

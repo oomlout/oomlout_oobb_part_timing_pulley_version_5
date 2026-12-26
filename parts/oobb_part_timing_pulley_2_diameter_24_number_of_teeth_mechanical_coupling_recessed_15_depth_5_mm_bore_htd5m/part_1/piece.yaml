@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_2_diameter_24_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m
+index: 1
+role: lower_pulley_half
+name: Lower pulley half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/8betzw_1
+  bip: https://oom.lt/bip/steel_dirt_scare_century_1
+  md5: https://oom.lt/md5/d527d7_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_2_diameter_24_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m_1
+bom_key: pulley
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_2_diameter_24_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/3dpr.stl
+source_sha256: 31abf0530e5b5a2d7a38860f168ab0fe64b1e577542e94ad01240ccbca70c6c9
+stl_sha256: 8dd908ea38d479d0c21986581de3b7083a6d920f6fd4b469a6cb8620a9d65fde

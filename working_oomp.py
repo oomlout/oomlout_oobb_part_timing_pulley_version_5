@@ -7,6 +7,9 @@ import yaml
 
 
 def main(**kwargs):
+    if kwargs.get("catalogue_only"):
+        import catalogue
+        return catalogue.sync_sources(kwargs.get("root", catalogue.ROOT),kwargs.get("filter",""))
     parts = []
     for path in sorted(Path("parts_source").glob("*/working.yaml")):
         with path.open(encoding="utf-8") as handle:

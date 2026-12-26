@@ -438,6 +438,18 @@ taxonomy_9_upper_length_5: GT2
 
 Choose the belt profile and pulley or coupler style. Print layouts and nominal assembled views are alternatives, not additional hardware.
 
+- One upper half and one lower half
+- 4 M3 countersunk joining screws and 4 M3 nuts
+- One M3 nut and one M3 × 6 mm socket set screw for the shaft lock
+- Choose joining screw lengths from the actual seats and captive nut depth. Nominal belt width is not the screw length.
+
+### Individual printed pieces
+
+Piece | Description | Plate | File
+---|---|---:|---
+P1 | [Lower pulley half](../../../../../../../../../../parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_split_grub_6_depth_6_mm_bore_gt2/part_1/) | 1 | [STL](../../../../../../../../../../parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_split_grub_6_depth_6_mm_bore_gt2/part_1/3dpr.stl)
+P2 | [Upper pulley half](../../../../../../../../../../parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_split_grub_6_depth_6_mm_bore_gt2/part_2/) | 1 | [STL](../../../../../../../../../../parts/oobb_part_timing_pulley_2_diameter_60_number_of_teeth_split_grub_6_depth_6_mm_bore_gt2/part_2/3dpr.stl)
+
 ### Print plates
 
 Bambu Lab P1S · 0.4 mm nozzle · PLA
@@ -453,6 +465,13 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 ## Assembly
 
 Use the existing project guide for the applicable pulley or coupler assembly. Check the belt, shaft and fastener specifications in the selected part’s metadata.
+
+1. Set the shaft-lock nut on edge in the open half. Point the thread toward the rim.
+2. Match the teeth across the seam. Alternate the screw heads between faces to follow the countersinks. Seat the nuts and tighten opposite screws evenly.
+3. Fit the 6 mm shaft. Feed the set screw through the rim and tighten with a straight 1.5 mm hex key before wrapping the belt.
+4. Align the 6 mm GT2 belt and rotate by hand. Check tracking and clearance before applying load.
+
+[Shaft lock and section views](../../../../../../../../../../examples/pulley_size_review/README.md)
 
 [Project guide and existing assembly notes](../../../../../../../../../../PROJECT_GUIDE.md)
 <!-- oobb-presentation:end -->

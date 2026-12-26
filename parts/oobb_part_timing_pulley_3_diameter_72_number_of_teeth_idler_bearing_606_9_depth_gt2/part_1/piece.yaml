@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_9_depth_gt2
+index: 1
+role: lower_pulley_half
+name: Lower pulley half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/5uqb4m_1
+  bip: https://oom.lt/bip/noodle_collect_cage_emotion_1
+  md5: https://oom.lt/md5/9605b0_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_9_depth_gt2_1
+bom_key: pulley
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_idler_bearing_606_9_depth_gt2/3dpr.stl
+source_sha256: b95f86229b5a9835a1dad4bd1611fb8a88996d2271c0756d3ff51ceceefe4cf2
+stl_sha256: 10f715b3f7ebbd774224e11beefef34e10d779f3d375611c952e090cade8d4f0

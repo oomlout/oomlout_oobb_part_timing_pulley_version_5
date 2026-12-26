@@ -519,6 +519,17 @@ taxonomy_9_upper_length_5: HTD5M
 
 Choose the belt profile and pulley or coupler style. Print layouts and nominal assembled views are alternatives, not additional hardware.
 
+- One upper half and one lower half
+- One 5 mm bore flange coupler with 4 M3 countersunk fasteners and nuts
+- Choose joining screw lengths from the actual seats and captive nut depth. Nominal belt width is not the screw length.
+
+### Individual printed pieces
+
+Piece | Description | Plate | File
+---|---|---:|---
+P1 | [Lower pulley half](../../../../../../../../../../parts/oobb_part_timing_pulley_3_diameter_28_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/part_1/) | 1 | [STL](../../../../../../../../../../parts/oobb_part_timing_pulley_3_diameter_28_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/part_1/3dpr.stl)
+P2 | [Upper pulley half](../../../../../../../../../../parts/oobb_part_timing_pulley_3_diameter_28_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/part_2/) | 1 | [STL](../../../../../../../../../../parts/oobb_part_timing_pulley_3_diameter_28_number_of_teeth_mechanical_coupling_recessed_15_depth_5_mm_bore_htd5m/part_2/3dpr.stl)
+
 ### Print plates
 
 Bambu Lab P1S · 0.4 mm nozzle · PLA
@@ -534,6 +545,13 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 ## Assembly
 
 Use the existing project guide for the applicable pulley or coupler assembly. Check the belt, shaft and fastener specifications in the selected part’s metadata.
+
+1. Seat the flange in its recess. Line up the grub screw with the radial key passage.
+2. Align the teeth on both halves. The flange screws also join the halves. Fit the screws through the countersinks into the captive nuts and tighten evenly.
+3. Insert the shaft and tighten the coupler grub screw through the passage before fitting the belt.
+4. Align the 15 mm HTD5M belt and rotate by hand. Check tracking and clearance before applying load.
+
+[Shaft lock and section views](../../../../../../../../../../examples/pulley_size_review/README.md)
 
 [Project guide and existing assembly notes](../../../../../../../../../../PROJECT_GUIDE.md)
 <!-- oobb-presentation:end -->

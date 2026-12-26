@@ -1,0 +1,19 @@
+parent: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_split_grub_9_depth_5_mm_bore_gt2
+index: 1
+role: lower_pulley_half
+name: Lower pulley half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4bvoxw_1
+  bip: https://oom.lt/bip/humble_sister_immune_uphold_1
+  md5: https://oom.lt/md5/6ef931_1
+  oomp: https://oom.lt/oomp/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_split_grub_9_depth_5_mm_bore_gt2_1
+bom_key: pulley
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_split_grub_9_depth_5_mm_bore_gt2/3dpr.stl
+source_sha256: f9858ee4dae18e648a13207b3f486dda83e1bbd82e52d1171e055b7dda32d82e
+stl_sha256: eaff13bd13a8a7eb6a5017b949fcf4488b2c8bb8f5497ba27cfe4ed1bb7a430d
