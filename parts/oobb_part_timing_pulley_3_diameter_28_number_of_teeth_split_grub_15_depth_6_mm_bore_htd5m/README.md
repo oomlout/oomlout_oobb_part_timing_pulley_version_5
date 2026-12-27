@@ -2,6 +2,8 @@
 # Oobb Part Timing Pulley 3 Diameter 28 Number Of Teeth Split Grub 15 Depth 6 Mm Bore Htd5M
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

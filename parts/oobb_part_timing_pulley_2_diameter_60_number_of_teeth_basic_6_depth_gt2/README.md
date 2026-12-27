@@ -2,6 +2,8 @@
 # Oobb Part Timing Pulley 2 Diameter 60 Number Of Teeth Basic 6 Depth Gt2
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

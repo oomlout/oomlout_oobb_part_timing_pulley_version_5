@@ -2,6 +2,10 @@
 # Oobb Part Timing Pulley 3 Diameter 72 Number Of Teeth Basic 9 Depth Gt2
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
+**Before you print** — The example takes a 9 mm GT2 belt. Check that the belt runs in one plane and the flanges clear the support.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

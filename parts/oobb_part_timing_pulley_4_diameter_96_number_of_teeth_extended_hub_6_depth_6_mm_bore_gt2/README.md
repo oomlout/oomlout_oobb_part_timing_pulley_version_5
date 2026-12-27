@@ -2,6 +2,8 @@
 # Oobb Part Timing Pulley 4 Diameter 96 Number Of Teeth Extended Hub 6 Depth 6 Mm Bore Gt2
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

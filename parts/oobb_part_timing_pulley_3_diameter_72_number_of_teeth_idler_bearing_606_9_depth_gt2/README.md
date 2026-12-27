@@ -2,6 +2,8 @@
 # Oobb Part Timing Pulley 3 Diameter 72 Number Of Teeth Idler Bearing 606 9 Depth Gt2
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

@@ -11,3 +11,4 @@ rtree
 
 # OOBB studio presentation sheets
 Pillow
+-r showcase/requirements.txt

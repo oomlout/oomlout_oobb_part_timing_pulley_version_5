@@ -2,6 +2,8 @@
 # Oobb Part Timing Pulley 6 Diameter 144 Number Of Teeth Split Grub 9 Depth 5 Mm Bore Gt2
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

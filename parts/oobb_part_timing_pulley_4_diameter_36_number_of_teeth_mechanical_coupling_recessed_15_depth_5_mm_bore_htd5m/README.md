@@ -2,6 +2,8 @@
 # Oobb Part Timing Pulley 4 Diameter 36 Number Of Teeth Mechanical Coupling Recessed 15 Depth 5 Mm Bore Htd5M
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

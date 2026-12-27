@@ -47,7 +47,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — For a pulley, count the teeth and check belt clearance and the joining pattern. For a coupler, check the return path and fastener reach.
+**Check the result** — For a pulley, count the teeth and check belt clearance and the joining pattern. For a coupler, check the return path and fastener reach. The example takes a 9 mm GT2 belt. Check that the belt runs in one plane and the flanges clear the support.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [First of 2 indexed pieces](part_1/)
 <!-- workshop:end -->
