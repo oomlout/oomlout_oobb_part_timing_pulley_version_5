@@ -1,0 +1,49 @@
+{
+  "home": "README.md",
+  "id": "oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2",
+  "example": "a GT2 belt drive",
+  "purpose": "Choose a pulley by tooth count and belt width, then match the bore to the shaft. Use the couplers for the belt ends.",
+  "caption": "Two equal 72-tooth pulleys illustrate a 1∶1 drive with the belt between the flanges. OOMP M6 hex bolts locate the axes.",
+  "check": "The example takes a 9 mm GT2 belt. Check that the belt runs in one plane and the flanges clear the support.",
+  "verify": "For a pulley, count the teeth and check belt clearance and the joining pattern. For a coupler, check the return path and fastener reach.",
+  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
+  "source": "To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository root. This updates published files and can also refresh shared indexes.",
+  "photo": "",
+  "photo_path": null,
+  "links": [
+    [
+      "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2/",
+      "Example design"
+    ],
+    [
+      "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2/working.3mf",
+      "Print project"
+    ],
+    [
+      "parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2/3dpr.stl",
+      "Print layout"
+    ],
+    [
+      "navigation_oobb/",
+      "Browse sizes"
+    ]
+  ],
+  "mode": "design",
+  "image": "showcase/in-use.jpg",
+  "scene": "showcase/workshop.blend",
+  "render": [
+    "blender",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "--python-exit-code",
+    "1",
+    "-t",
+    "8",
+    "-P",
+    "showcase/studio.py"
+  ],
+  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.",
+  "extra": [],
+  "exclude": []
+}

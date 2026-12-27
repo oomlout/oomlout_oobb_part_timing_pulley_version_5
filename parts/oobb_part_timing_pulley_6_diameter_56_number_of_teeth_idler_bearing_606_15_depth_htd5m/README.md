@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # Oobb Part Timing Pulley 6 Diameter 56 Number Of Teeth Idler Bearing 606 15 Depth Htd5M
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 AI-generated images and instructions. Errors possible.
 
 ## Summary

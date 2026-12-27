@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # Oobb Part Timing Pulley 2 Diameter 60 Number Of Teeth Idler Bearing 606 9 Depth Gt2
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 AI-generated images and instructions. Errors possible.
 
 ## Summary

@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # Oobb Part Timing Pulley 2 Diameter 20 Number Of Teeth Mechanical Coupling Recessed 15 Depth 5 Mm Bore Htd5M
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 AI-generated images and instructions. Errors possible.
 
 ## Summary

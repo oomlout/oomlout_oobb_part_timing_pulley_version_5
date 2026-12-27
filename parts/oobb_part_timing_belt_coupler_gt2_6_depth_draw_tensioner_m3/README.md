@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # Oobb Part Timing Belt Coupler Gt2 6 Depth Draw Tensioner M3
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 AI-generated images and instructions. Errors possible.
 
 ## Summary

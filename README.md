@@ -1,6 +1,20 @@
 <!-- oobb-presentation:start -->
 # OOBB timing pulleys and couplers
 
+<!-- workshop:start -->
+Choose a pulley by tooth count and belt width, then match the bore to the shaft. Use the couplers for the belt ends.
+
+[Example design](parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2/) · [Print project](parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2/working.3mf) · [Print layout](parts/oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2/3dpr.stl) · [Browse sizes](navigation_oobb/)
+
+[![a GT2 belt drive](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*Two equal 72-tooth pulleys illustrate a 1∶1 drive with the belt between the flanges. OOMP M6 hex bolts locate the axes.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — The example takes a 9 mm GT2 belt. Check that the belt runs in one plane and the flanges clear the support.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 AI-generated images and instructions. Errors possible.
 
 [Pulley and coupler sizes](catalogue.md) · [Assembly guides](#assembly) · [Print projects](output/main/)
