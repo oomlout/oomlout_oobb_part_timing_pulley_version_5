@@ -2,7 +2,7 @@
 # Oobb Part Timing Belt Coupler Gt2 6 Depth Draw Tensioner M3
 
 <!-- workshop:start -->
-[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_timing_pulley_version_5/parts/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
@@ -372,7 +372,7 @@ Use the existing project guide for the applicable pulley or coupler assembly. Ch
 
 [Project guide and existing assembly notes](../../PROJECT_GUIDE.md)
 
-[Offline HTML](assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv)
+[Offline HTML](https://oomlout.github.io/oomlout_oobb_part_timing_pulley_version_5/parts/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3/assembly/assembly_instructions.html) · [Parts CSV](assembly/parts.csv)
 
 [Open illustrated instructions](https://oomlout.github.io/oomlout_oobb_part_timing_pulley_version_5/parts/oobb_part_timing_belt_coupler_gt2_6_depth_draw_tensioner_m3/assembly/assembly_instructions.html) · [Download PDF](assembly/assembly_instructions.pdf)
 

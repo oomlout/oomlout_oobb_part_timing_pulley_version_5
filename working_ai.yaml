@@ -1,6 +1,7 @@
 # Edit descriptions and links here. Dimensions belong in the design records.
 # Project paths start at the root. Part and AI links start at parts/<full-id>/.
 project:
+  guide_site: https://oomlout.github.io/oomlout_oobb_part_timing_pulley_version_5/
   title: OOBB timing pulleys and couplers
   featured: oobb_part_timing_pulley_3_diameter_72_number_of_teeth_basic_9_depth_gt2
   purpose: Choose a pulley by tooth count and belt width, then match the bore to the shaft. Use the couplers for
@@ -10,8 +11,8 @@ project:
     alt: a GT2 belt drive
     image: showcase/in-use.jpg
     file: showcase/workshop.blend
-    caption: Two equal 72-tooth pulleys illustrate a 1∶1 drive with the belt between the flanges. OOMP M6 hex bolts
-      locate the axes.
+    caption: Two 72-tooth GT2 pulleys give a 1∶1 drive on a 5 × 10 plate. The lower half of each pulley is turned
+      over so both flanges face out. The M3 countersunk screws enter from alternating faces.
   check: The example takes a 9 mm GT2 belt. Check that the belt runs in one plane and the flanges clear the support.
   links:
     - label: Example design
@@ -25,7 +26,7 @@ project:
   credits:
     - label: OOBB system
       url: https://github.com/oomlout/oomlout_oobb_version_5
-    - label: OOMP hardware sources
+    - label: Scene models and hardware
       path: showcase/SOURCES.md
   notice: AI-generated CAD illustration. Check physical fit before use.
 

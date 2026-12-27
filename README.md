@@ -8,11 +8,11 @@ Choose a pulley by tooth count and belt width, then match the bore to the shaft.
 
 [![a GT2 belt drive](showcase/in-use.jpg)](showcase/workshop.blend)
 
-*Two equal 72-tooth pulleys illustrate a 1∶1 drive with the belt between the flanges. OOMP M6 hex bolts locate the axes.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+*Two 72-tooth GT2 pulleys give a 1∶1 drive on a 5 × 10 plate. The lower half of each pulley is turned over so both flanges face out. The M3 countersunk screws enter from alternating faces.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
 
 **Before you print** — The example takes a 9 mm GT2 belt. Check that the belt runs in one plane and the flanges clear the support.
 
-[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [Scene models and hardware](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
 <!-- workshop:end -->
 
 AI-generated images and instructions. Errors possible.
